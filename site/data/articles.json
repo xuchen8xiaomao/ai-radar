@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-11-28T07:44:00.289518+00:00",
+  "updated_at": "2026-11-28T19:58:25.263550+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
     {
+      "id": "0911cae9dbb8d9b0448d",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 261 # Comments: 49",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-11-28T17:53:02+00:00"
+    },
+    {
+      "id": "e9d4642a1f7c3555a5a6",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may eve",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-11-28T17:45:40+00:00"
+    },
+    {
       "id": "37881cc6652cee739157",
       "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 154 # Comments: 118",
+      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 211 # Comments: 173",
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -24,7 +42,7 @@
     {
       "id": "117d78644729ba213d55",
       "title": "I'm Scared of AI",
-      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 210 # Comments: 246",
+      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 218 # Comments: 250",
       "url": "https://thesoapbox.email/archive/3",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -42,7 +60,7 @@
     {
       "id": "c774e08c060ae311c665",
       "title": "AI on brink of making online security useless, mathematicians fear",
-      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 119 # Comments: 158",
+      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 119 # Comments: 164",
       "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -51,7 +69,7 @@
     {
       "id": "a8f643349bc099825e7c",
       "title": "Group chat where your AI talks behind your back",
-      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 701 # Comments: 288",
+      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 727 # Comments: 292",
       "url": "https://construct22.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -717,7 +735,7 @@
     {
       "id": "aebfbe56731bd98a52c5",
       "title": "AI made self-hosting fun again",
-      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1114 # Comments: 515",
+      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1142 # Comments: 534",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -726,7 +744,7 @@
     {
       "id": "c07b74d3a070b84a2664",
       "title": "Tracking Diseases Cured by AI",
-      "summary": "Article URL: https://diseasescuredbyai.com/ Comments URL: https://news.ycombinator.com/item?id=50657307 Points: 321 # Comments: 197",
+      "summary": "Article URL: https://diseasescuredbyai.com/ Comments URL: https://news.ycombinator.com/item?id=50657307 Points: 325 # Comments: 199",
       "url": "https://diseasescuredbyai.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -762,7 +780,7 @@
     {
       "id": "9a36b64e1e928bff59aa",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 420 # Comments: 333",
+      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 422 # Comments: 333",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
       "source": "Hacker News AI",
       "category": "AI Agent",
@@ -1140,7 +1158,7 @@
     {
       "id": "1bfb90103b3c1d8e3d87",
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "https://archive.ph/pcUgy Comments URL: https://news.ycombinator.com/item?id=50647673 Points: 681 # Comments: 545",
+      "summary": "https://archive.ph/pcUgy Comments URL: https://news.ycombinator.com/item?id=50647673 Points: 686 # Comments: 548",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2148,7 +2166,7 @@
     {
       "id": "ee73c619e3bf0986096c",
       "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "summary": "Article URL: https://www.marginalia.nu/log/a_141_marginalia_update/ Comments URL: https://news.ycombinator.com/item?id=50638220 Points: 224 # Comments: 84",
+      "summary": "Article URL: https://www.marginalia.nu/log/a_141_marginalia_update/ Comments URL: https://news.ycombinator.com/item?id=50638220 Points: 226 # Comments: 84",
       "url": "https://www.marginalia.nu/log/a_141_marginalia_update",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2238,7 +2256,7 @@
     {
       "id": "8914c06692750e0f3f44",
       "title": "Tidal bans AI-generated music",
-      "summary": "Article URL: https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/ Comments URL: https://news.ycombinator.com/item?id=50630309 Points: 337 # Comments: 346",
+      "summary": "Article URL: https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/ Comments URL: https://news.ycombinator.com/item?id=50630309 Points: 337 # Comments: 348",
       "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3291,7 +3309,7 @@
     {
       "id": "0f779e7fa16290655eb2",
       "title": "Declare is a UI language for you and your AI",
-      "summary": "Article URL: https://davidtemkin.github.io/declarelang/ Comments URL: https://news.ycombinator.com/item?id=50622854 Points: 126 # Comments: 98",
+      "summary": "Article URL: https://davidtemkin.github.io/declarelang/ Comments URL: https://news.ycombinator.com/item?id=50622854 Points: 127 # Comments: 98",
       "url": "https://davidtemkin.github.io/declarelang",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13483,24 +13501,6 @@
       "url": "https://arxiv.org/abs/2611.13020",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-11-11T05:00:00+00:00"
-    },
-    {
-      "id": "1c427b1010bf37c524c9",
-      "title": "Understanding-First AI Engineering: Purposes, Reference Architecture, and Architectural Patterns for Human Understanding",
-      "summary": "arXiv:2611.13022v1 Announce Type: new Abstract: AI systems can produce reliable results without developing human understanding. However, human understanding remains valuable for shaping subsequent AI-supported work, forming preferences, governing collective choices and satisfying curiosity, even when human participation is unnecessary for",
-      "url": "https://arxiv.org/abs/2611.13022",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-11T05:00:00+00:00"
-    },
-    {
-      "id": "3b417cccfa2da3b23d07",
-      "title": "GRAP: Gender Rubric-Aware Probing for Analyzing Gender Bias in LLMs",
-      "summary": "arXiv:2611.13024v1 Announce Type: new Abstract: As LLMs increasingly mediate everyday interactions, subtle gender biases in open-ended responses pose growing societal risks. Existing probing methods have two key limitations: they rely on fixed-format tasks, such as pronoun resolution or occupation association, that alignment-tuned models ",
-      "url": "https://arxiv.org/abs/2611.13024",
-      "source": "arXiv AI",
-      "category": "研究论文",
       "published": "2026-11-11T05:00:00+00:00"
     }
   ]
