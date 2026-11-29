@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:58:25.263550+00:00",
+  "updated_at": "2026-11-29T07:21:07.146802+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
@@ -22,9 +22,27 @@
       "published": "2026-11-28T17:45:40+00:00"
     },
     {
+      "id": "bb7d17bdebf7d9e2a047",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 123 # Comments: 89",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-11-28T14:09:39+00:00"
+    },
+    {
+      "id": "26a48ef67e2ddeb13327",
+      "title": "datasette-charts-pie 0.1a0",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visuali",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-11-28T06:28:23+00:00"
+    },
+    {
       "id": "37881cc6652cee739157",
       "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 211 # Comments: 173",
+      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 222 # Comments: 181",
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -42,7 +60,7 @@
     {
       "id": "117d78644729ba213d55",
       "title": "I'm Scared of AI",
-      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 218 # Comments: 250",
+      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 220 # Comments: 255",
       "url": "https://thesoapbox.email/archive/3",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -60,7 +78,7 @@
     {
       "id": "c774e08c060ae311c665",
       "title": "AI on brink of making online security useless, mathematicians fear",
-      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 119 # Comments: 164",
+      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 120 # Comments: 165",
       "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -69,7 +87,7 @@
     {
       "id": "a8f643349bc099825e7c",
       "title": "Group chat where your AI talks behind your back",
-      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 727 # Comments: 292",
+      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 734 # Comments: 294",
       "url": "https://construct22.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -735,7 +753,7 @@
     {
       "id": "aebfbe56731bd98a52c5",
       "title": "AI made self-hosting fun again",
-      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1142 # Comments: 534",
+      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1150 # Comments: 541",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -744,7 +762,7 @@
     {
       "id": "c07b74d3a070b84a2664",
       "title": "Tracking Diseases Cured by AI",
-      "summary": "Article URL: https://diseasescuredbyai.com/ Comments URL: https://news.ycombinator.com/item?id=50657307 Points: 325 # Comments: 199",
+      "summary": "Article URL: https://diseasescuredbyai.com/ Comments URL: https://news.ycombinator.com/item?id=50657307 Points: 325 # Comments: 200",
       "url": "https://diseasescuredbyai.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -780,7 +798,7 @@
     {
       "id": "9a36b64e1e928bff59aa",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 422 # Comments: 333",
+      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 422 # Comments: 335",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
       "source": "Hacker News AI",
       "category": "AI Agent",
@@ -1158,7 +1176,7 @@
     {
       "id": "1bfb90103b3c1d8e3d87",
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "https://archive.ph/pcUgy Comments URL: https://news.ycombinator.com/item?id=50647673 Points: 686 # Comments: 548",
+      "summary": "https://archive.ph/pcUgy Comments URL: https://news.ycombinator.com/item?id=50647673 Points: 689 # Comments: 549",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2166,7 +2184,7 @@
     {
       "id": "ee73c619e3bf0986096c",
       "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "summary": "Article URL: https://www.marginalia.nu/log/a_141_marginalia_update/ Comments URL: https://news.ycombinator.com/item?id=50638220 Points: 226 # Comments: 84",
+      "summary": "Article URL: https://www.marginalia.nu/log/a_141_marginalia_update/ Comments URL: https://news.ycombinator.com/item?id=50638220 Points: 227 # Comments: 84",
       "url": "https://www.marginalia.nu/log/a_141_marginalia_update",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13481,24 +13499,6 @@
       "title": "From Questions to Decisions: Benchmarking How LLM Agents Acquire Decision-Relevant Information from Human Beings",
       "summary": "arXiv:2611.13015v1 Announce Type: new Abstract: LLM agents are increasingly asked to make plans for people, such as scheduling drivers or assigning nurses. However, people's requests are often incomplete, and the supporting information for decision-making may be outdated, requiring agents to ask for clarification. Existing benchmarks typi",
       "url": "https://arxiv.org/abs/2611.13015",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-11T05:00:00+00:00"
-    },
-    {
-      "id": "d3effae8f8a7d7a2e004",
-      "title": "Multi-Future Drafting: Mixture Block Drafters for Tree-Verified Speculative Decoding",
-      "summary": "arXiv:2611.13017v1 Announce Type: new Abstract: Block drafters such as DFlash draft a block of future tokens in one forward pass, and draft trees such as DDTree verify the prefixes ranked highest by the product of the drafter's per-position distributions. Under tree verification, the expected number of accepted tokens is the probability m",
-      "url": "https://arxiv.org/abs/2611.13017",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-11T05:00:00+00:00"
-    },
-    {
-      "id": "562cf6a6dfb4036643ec",
-      "title": "ChipOmni: A General-Purpose AI Agent for Electronic Design Automation",
-      "summary": "arXiv:2611.13020v1 Announce Type: new Abstract: Electronic design automation (EDA) workflows remain highly fragmented, requiring engineers to coordinate heterogeneous representations, specialised software tools, and iterative verification across multiple design stages. Although large language models have brought more general reasoning and",
-      "url": "https://arxiv.org/abs/2611.13020",
       "source": "arXiv AI",
       "category": "AI Agent",
       "published": "2026-11-11T05:00:00+00:00"
