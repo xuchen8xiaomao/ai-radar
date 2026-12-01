@@ -1,8 +1,242 @@
 {
-  "updated_at": "2026-11-30T08:13:17.001575+00:00",
+  "updated_at": "2026-12-01T01:56:54.509686+00:00",
   "source_count": 19,
-  "success_count": 18,
+  "success_count": 19,
   "articles": [
+    {
+      "id": "72798cc835b81e26a83c",
+      "title": "rust-v0.173.0-alpha.4.1",
+      "summary": "Release 0.173.0-alpha.4.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4.1",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-01T01:51:10+00:00"
+    },
+    {
+      "id": "a43b0374e5e6f211605f",
+      "title": "Release v0.73.0-nightly.20261201.g60f8082b1",
+      "summary": "Full Changelog : v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-01T01:36:53+00:00"
+    },
+    {
+      "id": "5f35e2ff1ee627b21726",
+      "title": "0.174.0-alpha.11",
+      "summary": "Release 0.174.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-01T01:27:01+00:00"
+    },
+    {
+      "id": "6e8d518d10f8110d93c4",
+      "title": "rust-v0.174.0-alpha.12",
+      "summary": "Release 0.174.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.12",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-01T00:32:26+00:00"
+    },
+    {
+      "id": "e558595e0eec0b5a20e0",
+      "title": "0.174.0-alpha.10",
+      "summary": "Release 0.174.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-11-30T23:07:37+00:00"
+    },
+    {
+      "id": "97174fffe966ea452c51",
+      "title": "v2.1.333",
+      "summary": "What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit Add",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-11-30T22:30:49+00:00"
+    },
+    {
+      "id": "10d2162787d225ebcdd5",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-11-30T22:15:02+00:00"
+    },
+    {
+      "id": "dd91bbeb33a535087085",
+      "title": "Week Progress",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-11-30T19:57:27+00:00"
+    },
+    {
+      "id": "7823fede14c0f4a59700",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 301 # Comments: 117",
+      "url": "https://www.crowdgpt.net/",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-11-30T19:48:01+00:00"
+    },
+    {
+      "id": "e8ade8d5cf9c3da968ea",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "summary": "Climate & Sustainability",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
+      "source": "Google Research",
+      "category": "研究论文",
+      "published": "2026-11-30T19:25:53+00:00"
+    },
+    {
+      "id": "42757c88f5c49ab51682",
+      "title": "Release v0.73.0-nightly.20261130.g60f8082b1",
+      "summary": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in #30390 fix(core): normalize hook command names with leading environment variable assignm",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-11-30T19:19:53+00:00"
+    },
+    {
+      "id": "e3b34c50ac1a4b34e15e",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-11-30T18:55:54+00:00"
+    },
+    {
+      "id": "7c1321a2c59ac1a5299b",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-11-30T18:19:07+00:00"
+    },
+    {
+      "id": "d32bb701a09401ca70fe",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgot",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "source": "Microsoft Research",
+      "category": "研究论文",
+      "published": "2026-11-30T17:00:54+00:00"
+    },
+    {
+      "id": "af6f245f558be2b21504",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "source": "Google AI",
+      "category": "AI Agent",
+      "published": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "id": "290e789f9c7ca5f7c78a",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-11-30T16:40:30+00:00"
+    },
+    {
+      "id": "b0781d4fb6cfd1395c8e",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-11-30T16:17:39+00:00"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-11-30T15:10:01+00:00"
+    },
+    {
+      "id": "2e598992e77a1b9f2b8c",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "source": "Google AI",
+      "category": "AI 产品",
+      "published": "2026-11-30T15:00:00+00:00"
+    },
+    {
+      "id": "08fba4038b5b168c1126",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-11-30T13:56:10+00:00"
+    },
+    {
+      "id": "6e62ade8a830917d72c5",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-11-30T13:00:00+00:00"
+    },
+    {
+      "id": "01e28322f70070feefe0",
+      "title": "AI is now smarter than me",
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 200 # Comments: 214",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-11-30T12:56:40+00:00"
+    },
+    {
+      "id": "47bb3376ffa7931ebf73",
+      "title": "Introducing Mistral Multimodal Embed",
+      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "source": "Mistral AI",
+      "category": "大模型",
+      "published": "2026-11-30T12:00:18+00:00"
+    },
+    {
+      "id": "6852b0c2f6764cdd54ca",
+      "title": "Edge AI in wonderland",
+      "summary": "",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-11-30T11:16:32+00:00"
+    },
+    {
+      "id": "212234cfad4c34d41ec5",
+      "title": "AI learns from us. How can we learn from AI?",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "id": "c342853d324ffd162b14",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI News",
+      "category": "AI Agent",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
     {
       "id": "76ac18d9863f0a951965",
       "title": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
@@ -949,6 +1183,24 @@
       "published": "2026-11-30T05:00:00+00:00"
     },
     {
+      "id": "ed36a6f663ddfbb00cf6",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-11-30T00:00:00+00:00"
+    },
+    {
       "id": "e079ec726cf17149085d",
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption o",
@@ -987,7 +1239,7 @@
     {
       "id": "bb7d17bdebf7d9e2a047",
       "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 141 # Comments: 95",
+      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 148 # Comments: 107",
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1014,7 +1266,7 @@
     {
       "id": "37881cc6652cee739157",
       "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 231 # Comments: 185",
+      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 235 # Comments: 185",
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1032,7 +1284,7 @@
     {
       "id": "117d78644729ba213d55",
       "title": "I'm Scared of AI",
-      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 221 # Comments: 255",
+      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 222 # Comments: 257",
       "url": "https://thesoapbox.email/archive/3",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1050,7 +1302,7 @@
     {
       "id": "c774e08c060ae311c665",
       "title": "AI on brink of making online security useless, mathematicians fear",
-      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 121 # Comments: 166",
+      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 121 # Comments: 167",
       "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1059,7 +1311,7 @@
     {
       "id": "a8f643349bc099825e7c",
       "title": "Group chat where your AI talks behind your back",
-      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 736 # Comments: 296",
+      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 741 # Comments: 298",
       "url": "https://construct22.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1725,7 +1977,7 @@
     {
       "id": "aebfbe56731bd98a52c5",
       "title": "AI made self-hosting fun again",
-      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1159 # Comments: 547",
+      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1171 # Comments: 555",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1770,7 +2022,7 @@
     {
       "id": "9a36b64e1e928bff59aa",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 422 # Comments: 337",
+      "summary": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 427 # Comments: 339",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
       "source": "Hacker News AI",
       "category": "AI Agent",
@@ -2148,7 +2400,7 @@
     {
       "id": "1bfb90103b3c1d8e3d87",
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "https://archive.ph/pcUgy Comments URL: https://news.ycombinator.com/item?id=50647673 Points: 691 # Comments: 550",
+      "summary": "https://archive.ph/pcUgy Comments URL: https://news.ycombinator.com/item?id=50647673 Points: 694 # Comments: 554",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3156,7 +3408,7 @@
     {
       "id": "ee73c619e3bf0986096c",
       "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "summary": "Article URL: https://www.marginalia.nu/log/a_141_marginalia_update/ Comments URL: https://news.ycombinator.com/item?id=50638220 Points: 228 # Comments: 84",
+      "summary": "Article URL: https://www.marginalia.nu/log/a_141_marginalia_update/ Comments URL: https://news.ycombinator.com/item?id=50638220 Points: 228 # Comments: 85",
       "url": "https://www.marginalia.nu/log/a_141_marginalia_update",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3208,6 +3460,15 @@
       "published": "2026-11-24T23:02:07+00:00"
     },
     {
+      "id": "8829fadd271a2e776164",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "summary": "Article URL: https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot Comments URL: https://news.ycombinator.com/item?id=50635246 Points: 212 # Comments: 170",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-11-24T21:49:50+00:00"
+    },
+    {
       "id": "3f91feb8f2aa316ce1bf",
       "title": "0.174.0-alpha.3",
       "summary": "Release 0.174.0-alpha.3",
@@ -3246,7 +3507,7 @@
     {
       "id": "8914c06692750e0f3f44",
       "title": "Tidal bans AI-generated music",
-      "summary": "Article URL: https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/ Comments URL: https://news.ycombinator.com/item?id=50630309 Points: 337 # Comments: 348",
+      "summary": "Article URL: https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/ Comments URL: https://news.ycombinator.com/item?id=50630309 Points: 337 # Comments: 350",
       "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -5478,7 +5739,7 @@
     {
       "id": "a9f7ae49b5fbd4f4edc3",
       "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "summary": "Article URL: https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth Comments URL: https://news.ycombinator.com/item?id=50603845 Points: 782 # Comments: 319",
+      "summary": "Article URL: https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth Comments URL: https://news.ycombinator.com/item?id=50603845 Points: 783 # Comments: 319",
       "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -5505,7 +5766,7 @@
     {
       "id": "ff772f090165aaaeca61",
       "title": "AI Supply Chain Security: What Canary Tokens Found",
-      "summary": "Article URL: https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens Comments URL: https://news.ycombinator.com/item?id=50596511 Points: 110 # Comments: 23",
+      "summary": "Article URL: https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens Comments URL: https://news.ycombinator.com/item?id=50596511 Points: 111 # Comments: 23",
       "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13241,267 +13502,6 @@
       "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "cbb9da92a35918b09b61",
-      "title": "A Cardiorespiratory Foundation Model Pretrained on Ten Physiological Signals for Perioperative and Critical Care",
-      "summary": "arXiv:2611.15004v1 Announce Type: new Abstract: Arterial, venous, pulmonary artery and intracranial pressures and ventilator waveforms guide decisions in operating rooms and intensive care units, yet foundation models for physiological waveforms have been built almost entirely on the electrocardiogram and photoplethysmogram. We present CA",
-      "url": "https://arxiv.org/abs/2611.15004",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "9a76e4a0b14ebb42c127",
-      "title": "From Forecasting to World Modeling: Can Temporal Foundation Models Recover Causal Response?",
-      "summary": "arXiv:2611.15009v1 Announce Type: new Abstract: A model that forecasts sales accurately can still mislead a retailer about how sales respond to a price change. We evaluate released tabular and time-series foundation models, as well as a foundation model pretrained specifically to estimate causal effects. We report three findings. First, f",
-      "url": "https://arxiv.org/abs/2611.15009",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "211f066929f781219c27",
-      "title": "SkinAdvisor: An AI-Driven Decision Framework for Skin Production Planning via Multi-Modal Transformer Sales Forecasting",
-      "summary": "arXiv:2611.15023v1 Announce Type: new Abstract: Skins, cosmetic in-game items, are a primary revenue stream for modern online games, yet production decisions (which skins to make, when to release, how to price) remain driven by intuition and retrospective analytics. We present SkinAdvisor, an AI-driven decision framework for skin producti",
-      "url": "https://arxiv.org/abs/2611.15023",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "9a58196d91756fb8784c",
-      "title": "Mask-Pattern Position Augmentation: Training-Free Long-Context Extrapolation for Diffusion LLMs",
-      "summary": "arXiv:2611.15029v1 Announce Type: new Abstract: Diffusion large language models (dLLMs) generate by iteratively unmasking tokens with bidirectional attention, but rotary position embeddings (RoPE) still confine them to a fixed pretraining window. Existing training-free extrapolation, notably LongLLaDA, copies NTK-based RoPE scaling from a",
-      "url": "https://arxiv.org/abs/2611.15029",
-      "source": "arXiv ML",
-      "category": "大模型",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "91cd5b73f19f890f2d61",
-      "title": "AROMA: Adaptive Representation-Oriented Multimodal Actuation for Vision-Language Model Control",
-      "summary": "arXiv:2611.15041v1 Announce Type: new Abstract: Mechanistic localization does not by itself yield usable control: causal sensitivity may occupy little activation energy, an accurate local direction may fail at finite scale, and a reachable numeral target may be wrong. We introduce AROMA (Adaptive Representation-Oriented Multimodal Actuati",
-      "url": "https://arxiv.org/abs/2611.15041",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "747e5c909fbbf5431ba8",
-      "title": "PhysXAI: A Theoretical Framework for Diagnosing Physical Hallucinations in Weather Foundation Models",
-      "summary": "arXiv:2611.15053v1 Announce Type: new Abstract: Modern machine learning models for global weather forecasting achieve remarkable predictive accuracy, yet they frequently produce states that violate fundamental physical laws, including conservation of mass, hydrostatic balance, or spectral energy scaling. We term these outputs physical hal",
-      "url": "https://arxiv.org/abs/2611.15053",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "bc9cc84b7670391975dc",
-      "title": "Probabilistic State Space Enumeration in Neural Network Computation",
-      "summary": "arXiv:2611.15062v1 Announce Type: new Abstract: Deep neural networks typically realize dense computation by propagating information through all intermediate channels, while many approximation methods rank and retain individual computational components. We ask whether dense neural computation can instead be represented exactly as an expect",
-      "url": "https://arxiv.org/abs/2611.15062",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "5c1b046b8b689287b0f8",
-      "title": "CoLaX: Context-Aware Local Explanations for Time Series Classification",
-      "summary": "arXiv:2611.15067v1 Announce Type: new Abstract: Post-hoc explanations for time series classifiers usually score local patterns, such as subsequences or shapelets, without regard to the rest of the sequence. Yet the same motif can carry different predictive meaning under different global temporal conditions, such as trends or regimes. We p",
-      "url": "https://arxiv.org/abs/2611.15067",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "a830beb4dc28681eb9da",
-      "title": "When Does Causality Help in Multivariate Time-Series Anomaly Detection?",
-      "summary": "arXiv:2611.15073v1 Announce Type: new Abstract: Causality-aware scoring is common in multivariate time-series anomaly detection, yet the literature rarely states when it helps. Holding one causality-guided autoencoder (DeCauAE) fixed, we vary graph quality, anomaly type and protocol against ground truth. Graph quality fixes the payoff: on",
-      "url": "https://arxiv.org/abs/2611.15073",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "1961d135b60018cceddf",
-      "title": "Profile-Based Auditing of Domestic Violence Survey Selection Across South Asia",
-      "summary": "arXiv:2611.15106v1 Announce Type: new Abstract: Domestic violence (DV) data in the Demographic and Health Surveys (DHS) are collected through a specialized module whose household-level sampling and privacy requirements create a distinct observation process. We ask whether demographic, socioeconomic, and household characteristics form repr",
-      "url": "https://arxiv.org/abs/2611.15106",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-13T05:00:00+00:00"
-    },
-    {
-      "id": "28d4b04c1854e4e4531a",
-      "title": "rust-v0.171.0-alpha.3",
-      "summary": "Release 0.171.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.3",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-11-13T04:36:47+00:00"
-    },
-    {
-      "id": "344a38d718fe6e094b89",
-      "title": "0.171.0-alpha.1",
-      "summary": "Release 0.171.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.1",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-11-13T04:20:31+00:00"
-    },
-    {
-      "id": "6cfc942e5da70ee0eba8",
-      "title": "0.168.0",
-      "summary": "New Features Browse model providers under Sessions → Model providers and choose the default for new chats. ( #59541 , #59722 ) Enable features.tui_workspace to view a side conversation beside the main chat. Drag the divider to resize the panes or press leader z to zoom the focused pane. ( #58992 , #59527 , #59595 ) Attach recordings when ",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-11-13T03:56:26+00:00"
-    },
-    {
-      "id": "d3a8f79ced3bc4687901",
-      "title": "Why You Should Expect an AI Crash",
-      "summary": "Article URL: https://www.economist.com/leaders/2026/11/12/why-you-should-expect-an-ai-crash Comments URL: https://news.ycombinator.com/item?id=50475735 Points: 103 # Comments: 84",
-      "url": "https://www.economist.com/leaders/2026/11/12/why-you-should-expect-an-ai-crash",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-11-12T23:08:31+00:00"
-    },
-    {
-      "id": "4e10e32134f86500f7ca",
-      "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-      "summary": "Article URL: https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer Comments URL: https://news.ycombinator.com/item?id=50475713 Points: 357 # Comments: 105",
-      "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-11-12T23:06:17+00:00"
-    },
-    {
-      "id": "4ddb91b237ade206eeb9",
-      "title": "0.170.0-alpha.4",
-      "summary": "Release 0.170.0-alpha.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-11-12T23:03:38+00:00"
-    },
-    {
-      "id": "aeee01f562824dca326f",
-      "title": "llm-gemini 0.37",
-      "summary": "Release: llm-gemini 0.37 Google launched Gemini 4 Hydrogen today - the lowest cost member of the Gemini 4 family. It's actually not too far off the price of its much bigger siblings, Carbon and Argon. I'm finding Gemini 4's pricing really confusing. Here's the pricing scheme: Model Dates Input ($/M) Cached input Output Gemini 4 Carbon Thr",
-      "url": "https://simonwillison.net/2026/Nov/12/llm-gemini",
-      "source": "Simon Willison",
-      "category": "大模型",
-      "published": "2026-11-12T22:55:19+00:00"
-    },
-    {
-      "id": "8427d4fee9a7d1b919f4",
-      "title": "v2.1.323",
-      "summary": "What's changed Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization Added engines[\"claude-code\"] to plugin.json : plugins outside their stated Claude Code version range are not installed, updated or lo",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-      "source": "Claude Code Releases",
-      "category": "AI Agent",
-      "published": "2026-11-12T22:12:13+00:00"
-    },
-    {
-      "id": "87d176270cb26539c898",
-      "title": "Deploy frontier AI models on AWS Trainium with SGLang-Neuron",
-      "summary": "SGLang-Neuron is now publicly available through an AWS Deep Learning Container. With SGLang-Neuron, you can serve models and generate reinforcement learning rollouts with SGLang on AWS Trainium using the same SGLang interface you already know, all running on native PyTorch.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-frontier-ai-models-on-aws-trainium-with-sglang-neuron",
-      "source": "AWS Machine Learning",
-      "category": "行业应用",
-      "published": "2026-11-12T22:03:34+00:00"
-    },
-    {
-      "id": "076934ef461be2b954db",
-      "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
-      "summary": "https://twitter.com/willdepue/status/2120992457630326841 Comments URL: https://news.ycombinator.com/item?id=50474883 Points: 453 # Comments: 197",
-      "url": "https://unemploymentlabs.com/checkpoint-forensics",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-11-12T21:56:11+00:00"
-    },
-    {
-      "id": "0ca05117dff37c920736",
-      "title": "How Natera designed an agentic AI system for lab ops with Amazon Bedrock AgentCore",
-      "summary": "Natera built SWARM, an agentic AI system on Amazon Bedrock AgentCore that captures institutional lab-operations knowledge and deploys it at scale. This post walks through the full architecture, from knowledge base construction to deployment and evaluation, delivering about 130x faster first response and 96.2% automated coverage across sup",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-natera-designed-an-agentic-ai-system-for-lab-ops-with-amazon-bedrock-agentcore",
-      "source": "AWS Machine Learning",
-      "category": "AI Agent",
-      "published": "2026-11-12T21:47:07+00:00"
-    },
-    {
-      "id": "3ed8f8cd29d8bc1742be",
-      "title": "Microsoft Research Focus – Edition #98",
-      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #98 appeared first on Microsoft Research .",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98",
-      "source": "Microsoft Research",
-      "category": "AI Agent",
-      "published": "2026-11-12T21:31:57+00:00"
-    },
-    {
-      "id": "b1c7febb39e1226c1825",
-      "title": "AI is turning Apple's app review process into a nightmare for synth developers",
-      "summary": "Article URL: https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html Comments URL: https://news.ycombinator.com/item?id=50474311 Points: 199 # Comments: 236",
-      "url": "https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-11-12T21:09:49+00:00"
-    },
-    {
-      "id": "ace29fcbd859ed195613",
-      "title": "Four Amazon Bedrock inference choices that affect cost",
-      "summary": "Your Amazon Bedrock inference bill can keep climbing even after you tune prompts and application logic. Four request-level choices (cache duration, service tier, reasoning effort, and maxTokens) change how many tokens the service processes and the rate applied. We show how we tested each and how to verify the effect.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/four-amazon-bedrock-inference-choices-that-affect-cost",
-      "source": "AWS Machine Learning",
-      "category": "行业应用",
-      "published": "2026-11-12T20:51:55+00:00"
-    },
-    {
-      "id": "0b5401a8842f0b62f626",
-      "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-      "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat ",
-      "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking",
-      "source": "MIT Technology Review",
-      "category": "行业应用",
-      "published": "2026-11-12T20:16:24+00:00"
-    },
-    {
-      "id": "67672a694e389b29af55",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "source": "OpenAI News",
-      "category": "AI Agent",
-      "published": "2026-11-12T20:00:00+00:00"
-    },
-    {
-      "id": "3a26ec997d48a0de7da0",
-      "title": "0.170.0-alpha.3",
-      "summary": "Release 0.170.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.3",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-11-12T19:37:30+00:00"
-    },
-    {
-      "id": "b8142a42ae71ac2069bd",
-      "title": "Tokenomics at scale: Track and cap Amazon Bedrock spend per IAM principal with CUR 2.0 and AWS Budgets",
-      "summary": "Get per-identity Amazon Bedrock cost visibility and enforceable spend limits using only AWS-native features, with no application code for the common case. Attribute spend with IAM principal tags, report with CUR 2.0 or Cost Explorer, and enforce with AWS Budgets actions that apply a Deny policy when a threshold is crossed.",
-      "url": "https://aws.amazon.com/blogs/machine-learning/tokenomics-at-scale-track-and-cap-amazon-bedrock-spend-per-iam-principal-with-cur-2-0-and-aws-budgets",
-      "source": "AWS Machine Learning",
-      "category": "AI 产品",
-      "published": "2026-11-12T19:29:55+00:00"
-    },
-    {
-      "id": "84ec87286cb35a64f463",
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "source": "Hugging Face",
-      "category": "开源生态",
-      "published": "2026-11-12T19:07:35+00:00"
     }
   ]
 }
