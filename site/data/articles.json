@@ -1,8 +1,197 @@
 {
-  "updated_at": "2026-12-04T13:26:14.058540+00:00",
+  "updated_at": "2026-12-05T07:40:08.065890+00:00",
   "source_count": 19,
-  "success_count": 19,
+  "success_count": 16,
   "articles": [
+    {
+      "id": "d213939f5ce16c78ae70",
+      "title": "Quoting Lawrence Lessig",
+      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these importa",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-05T06:14:18+00:00"
+    },
+    {
+      "id": "a91bd7565f32b5596de2",
+      "title": "0.176.0-alpha.16",
+      "summary": "Release 0.176.0-alpha.16",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T06:12:38+00:00"
+    },
+    {
+      "id": "6c6fa5edd91d2fcd615b",
+      "title": "0.176.0-alpha.15",
+      "summary": "Release 0.176.0-alpha.15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T04:01:06+00:00"
+    },
+    {
+      "id": "81c25f6ab51a4a33eb4b",
+      "title": "0.176.0-alpha.14",
+      "summary": "Release 0.176.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T02:33:53+00:00"
+    },
+    {
+      "id": "f3275ac79bf962221909",
+      "title": "Release v0.73.0-nightly.20261205.g8ba1fdb29",
+      "summary": "What's Changed refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in #30594 Full Changelog : v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T01:19:21+00:00"
+    },
+    {
+      "id": "b87a722e47ef7b169ccb",
+      "title": "0.176.0-alpha.13",
+      "summary": "Release 0.176.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.13",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T00:27:36+00:00"
+    },
+    {
+      "id": "88329a5d803f1a974292",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in fo",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-04T23:54:46+00:00"
+    },
+    {
+      "id": "36e2399f9cd89ad67211",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! He",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "source": "Simon Willison",
+      "category": "AI 产品",
+      "published": "2026-12-04T23:34:10+00:00"
+    },
+    {
+      "id": "14bb066b9eb34b798532",
+      "title": "0.176.0-alpha.12",
+      "summary": "Release 0.176.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.12",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-04T23:01:20+00:00"
+    },
+    {
+      "id": "ce82e507ccf34cb12a0a",
+      "title": "0.176.0-alpha.11",
+      "summary": "Release 0.176.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-04T21:37:37+00:00"
+    },
+    {
+      "id": "1c78338c13a370f1e5e1",
+      "title": "0.176.0-alpha.10",
+      "summary": "Release 0.176.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-04T19:56:18+00:00"
+    },
+    {
+      "id": "638751a4bc9cb0180f0b",
+      "title": "v2.1.337",
+      "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mo",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-12-04T19:25:32+00:00"
+    },
+    {
+      "id": "4044c23321c899e4a269",
+      "title": "November sponsors-only newsletter",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the R",
+      "url": "https://simonwillison.net/2026/Dec/4/november",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-04T18:48:52+00:00"
+    },
+    {
+      "id": "455a87cc7b21516cdc77",
+      "title": "0.176.0-alpha.9",
+      "summary": "Release 0.176.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-04T18:16:55+00:00"
+    },
+    {
+      "id": "a257e43fbfb74737acef",
+      "title": "0.176.0-alpha.8",
+      "summary": "Release 0.176.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-04T16:45:53+00:00"
+    },
+    {
+      "id": "056234a9e40888ece134",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "summary": "General Science",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+      "source": "Google Research",
+      "category": "研究论文",
+      "published": "2026-12-04T16:05:12+00:00"
+    },
+    {
+      "id": "98356b0beb3c783ee027",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 858 # Comments: 596",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-04T16:00:11+00:00"
+    },
+    {
+      "id": "7dd96501f27b5a89d487",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-04T16:00:00+00:00"
+    },
+    {
+      "id": "3f26aeedf307d65bc673",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-04T15:47:36+00:00"
+    },
+    {
+      "id": "4d233fcb8e8623e42c81",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-04T15:30:06+00:00"
+    },
+    {
+      "id": "41ebb7fa404bc10c9cf6",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 589 # Comments: 328",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-04T13:35:38+00:00"
+    },
     {
       "id": "60861626b32e4ddad780",
       "title": "0.176.0-alpha.7",
@@ -42,7 +231,7 @@
     {
       "id": "9142a8f6b9d8e5137e4a",
       "title": "Intellectual Debt After Generative AI",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 228 # Comments: 199",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 552 # Comments: 379",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1066,6 +1255,15 @@
       "published": "2026-12-04T00:00:00+00:00"
     },
     {
+      "id": "d5586bff1aad9fb6a4c5",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
       "id": "46277a20dae0ff0aad7c",
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
       "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when ",
@@ -1104,7 +1302,7 @@
     {
       "id": "bd343b14b53e27b47d7d",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 252 # Comments: 229",
+      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 263 # Comments: 241",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1140,7 +1338,7 @@
     {
       "id": "5896c70632a41a4f7cbb",
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 113 # Comments: 96",
+      "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 116 # Comments: 102",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1302,7 +1500,7 @@
     {
       "id": "b4caaa5207b305ad955e",
       "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 542 # Comments: 440",
+      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 546 # Comments: 456",
       "url": "https://ai-killchain.airwars.org/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2355,7 +2553,7 @@
     {
       "id": "e7398d2446d88f07c83b",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 990 # Comments: 231",
+      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 998 # Comments: 235",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2391,7 +2589,7 @@
     {
       "id": "3dcb6ae8df635177e986",
       "title": "AI adoption is an org design problem",
-      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 189 # Comments: 171",
+      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 194 # Comments: 177",
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2427,7 +2625,7 @@
     {
       "id": "9a9ec8024826b4f18f49",
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 242 # Comments: 271",
+      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 273",
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2436,7 +2634,7 @@
     {
       "id": "0cf6ad0d8f69882f8727",
       "title": "Objections to \"AI\"",
-      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 497 # Comments: 719",
+      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 497 # Comments: 722",
       "url": "https://eugenrochko.com/robots",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2445,7 +2643,7 @@
     {
       "id": "7741a74a0ba64348aa6e",
       "title": "The bitter lesson ate your AI factory",
-      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 437 # Comments: 299",
+      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 445 # Comments: 304",
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3507,7 +3705,7 @@
     {
       "id": "e9d4642a1f7c3555a5a6",
       "title": "Code-driven AI illustrations are more useful than images from image models",
-      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 465 # Comments: 201",
+      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 470 # Comments: 201",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3768,7 +3966,7 @@
     {
       "id": "785781b940289d4b25d3",
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 243 # Comments: 190",
+      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 246 # Comments: 191",
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3975,7 +4173,7 @@
     {
       "id": "7823fede14c0f4a59700",
       "title": "CrowdGPT – A Collaboratively Trained AI",
-      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 597 # Comments: 241",
+      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 598 # Comments: 241",
       "url": "https://www.crowdgpt.net/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13301,204 +13499,6 @@
       "title": "FACE: Flow-Guided Angular Channel Estimation Framework for mmWave MIMO Systems",
       "summary": "arXiv:2611.21698v1 Announce Type: new Abstract: Acquiring accurate channel state information (CSI) is essential for millimeter-wave (mmWave) multi-input multi-output (MIMO) systems. However, it remains challenging due to high-dimensional channels, limited pilot observations, and measurement noise. To address these challenges, we propose f",
       "url": "https://arxiv.org/abs/2611.21698",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "b07e710a2d2c19f53867",
-      "title": "Hybrid Quantum Selection of Learning Rates in Language-Model Training: Termination Criteria and an Interaction-Guided Schedule Oracle",
-      "summary": "arXiv:2611.21701v1 Announce Type: new Abstract: Learning-rate choices strongly affect language-model fine-tuning, but the best joint profile across layer groups is generally unknown. This paper studies quantum minimum finding for layer-group learning-rate selection within a hybrid classical-quantum training framework. It combines Durr-Hoy",
-      "url": "https://arxiv.org/abs/2611.21701",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "2def992a870a5f23832d",
-      "title": "Margin Dynamics for Large Language Model Alignment",
-      "summary": "arXiv:2611.21766v1 Announce Type: new Abstract: Practitioners choose among LLM alignment methods largely by trial and error. We provide a theoretical foundation: each pairwise method defines a vector field on the probability simplex that governs how the model redistributes mass between preferred and dispreferred completions. Projecting on",
-      "url": "https://arxiv.org/abs/2611.21766",
-      "source": "arXiv ML",
-      "category": "大模型",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "f6a510991eb42ea46634",
-      "title": "Learning Calibrated and Samplable Predictive Distributions of Surface-Ocean $\\Delta p$CO$_2$ Using Tabular Diffusion Models",
-      "summary": "arXiv:2611.21769v1 Announce Type: new Abstract: The ocean absorbs almost 30% of anthropogenic CO$_2$ emissions, but quantifying this sink requires estimating surface-ocean CO$_2$ from observations that are sparse in space and time. Most existing machine-learning estimates of this field are deterministic, giving a single value per grid poi",
-      "url": "https://arxiv.org/abs/2611.21769",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "2516e5bf89b4496ee21d",
-      "title": "Regularized Score Centering",
-      "summary": "arXiv:2611.21791v1 Announce Type: new Abstract: Asynchronous reinforcement learning increases training throughput, but data from stale policies and numerical mismatch between training and inference can destabilize learning. To stabilize off-policy learning, score centering (SC) removes the effect of reward baselines on the expected update",
-      "url": "https://arxiv.org/abs/2611.21791",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "f12089328b506c64bd82",
-      "title": "Urban Representation Learning for Identifying Potential Disparities in Crime Reporting",
-      "summary": "arXiv:2611.21825v1 Announce Type: new Abstract: Open crime data support urban safety analysis but reflect reported incidents rather than the complete distribution of criminal activity, potentially introducing spatial distortions in downstream analysis. We propose a self-supervised urban representation learning framework for identifying un",
-      "url": "https://arxiv.org/abs/2611.21825",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "533cd7c8d7d5d0e76141",
-      "title": "VisHead-Spec: Head-Routed Visual Attention for Multimodal Speculative Decoding",
-      "summary": "arXiv:2611.21839v1 Announce Type: new Abstract: Speculative decoding accelerates vision-language models(VLMs) while preserving the target model's outputs, but its speedup diminishes under high concurrency serving as the system becomes more compute bounded as the batch size increases. This problem is pronounced for multimodal speculative d",
-      "url": "https://arxiv.org/abs/2611.21839",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "5fc00e6251daef23866f",
-      "title": "Inventa: Decentralized Self-Improving Agents for Autonomous Scientific Discovery",
-      "summary": "arXiv:2611.21847v1 Announce Type: new Abstract: Large language model (LLM) agents can generate research ideas and improve scientific discovery through iterative experimentation. However, increasing the number of agents or iterations does not automatically translate to producing more diverse or feasible ideas. Agents may converge on simila",
-      "url": "https://arxiv.org/abs/2611.21847",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "0c08a7839cbd9816e7f2",
-      "title": "When Does Discrete Ricci Curvature Help? An Edge-Level Analysis of Curvature-Enhanced GCNs for PPI Prediction",
-      "summary": "arXiv:2611.21849v1 Announce Type: new Abstract: Curvature-enhanced graph convolutional networks (CGCN) incorporate Ollivier-Ricci curvature (ORC), grounded in optimal transport theory, into message passing, motivated by the claim that curvature-weighted edges alleviate \"over-squashing\" at structural bottlenecks. But does CGCN's improvemen",
-      "url": "https://arxiv.org/abs/2611.21849",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "eb9b8a69cc583f761ba6",
-      "title": "The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler",
-      "summary": "arXiv:2611.21852v1 Announce Type: new Abstract: Masked diffusion language models (dLLMs) decode by iteratively denoising a full canvas of tokens, so every forward pass runs a per-token sampling and stopping pipeline over the entire canvas-by-vocabulary logits tensor. We profile single-user decoding of a 26B-parameter diffusion Mixture-of-",
-      "url": "https://arxiv.org/abs/2611.21852",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "c63be6bc2e441a3f19fd",
-      "title": "tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning",
-      "summary": "arXiv:2611.21857v1 Announce Type: new Abstract: Physics-inspired forcefields complement generative machine learning models, showing better generalization beyond the training distribution. However, these forcefields are typically slow to evaluate, and their derivatives are difficult to integrate into ML frameworks. We introduce tmol, a GPU",
-      "url": "https://arxiv.org/abs/2611.21857",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "ed4e11ac2f6c88ea3f47",
-      "title": "PromptPack: Training-Free Augmentation of Diffusion Editors for Intent-Aligned Spatial and Semantic Control",
-      "summary": "arXiv:2611.21865v1 Announce Type: new Abstract: Many image-editing tasks require confining changes to intended spatial regions while exactly preserving user-designated source content. Instruction-driven editing pipelines often leave such user-intent underspecified, while inpainting editors condition generation on explicitly defined edit s",
-      "url": "https://arxiv.org/abs/2611.21865",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "803d7ea154858a2b2dfd",
-      "title": "Adaptive Memory for Online Reinforcement Learning under Sparse Model Changes",
-      "summary": "arXiv:2611.21879v1 Announce Type: new Abstract: We study the discounted reinforcement learning (RL) problem in a setting where the underlying environment changes between deployments. Each deployment provides $H$ observations from a fixed MDP. The reward function and transition kernel are fixed within each deployment. Across deployments, a",
-      "url": "https://arxiv.org/abs/2611.21879",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "7b19045232fa1cb8a477",
-      "title": "Cancellation-Free Constrained SquareCB for Safe Controller Selection",
-      "summary": "arXiv:2611.21880v1 Announce Type: new Abstract: We study constrained contextual bandits, in which a learner chooses one of $K$ actions in each round to minimize loss while keeping the expected cost of its play below a budget. Existing reductions to online regression weight the cost by a Lagrange multiplier learned from past constraint res",
-      "url": "https://arxiv.org/abs/2611.21880",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "94c2e3f10080cb96ecd3",
-      "title": "WM-Quant: Rollout-Aware Post-Training Quantization for JEPA-Style World Models",
-      "summary": "arXiv:2611.21882v1 Announce Type: new Abstract: We present WM-Quant, to our knowledge, the first post-training quantization (PTQ) framework designed specifically for JEPA-style world models. Although world models typically feature relatively few parameters, action planning algorithms often require thousands of inferences, which can quickl",
-      "url": "https://arxiv.org/abs/2611.21882",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "475f1cf7a6e873f23bab",
-      "title": "World-Grounded Reinforcement Learning for Pollution-Aware Bird Movement Modeling Using a Multi-Instance DQN Framework",
-      "summary": "arXiv:2611.21895v1 Announce Type: new Abstract: Birds are modeled as environmentally sensitive agents whose movement reflects real-world air quality conditions, where AQI serves as a measurable world feedback signal representing pollution-driven consequences. Instead of relying on human preference or synthetic rewards, the system uses env",
-      "url": "https://arxiv.org/abs/2611.21895",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "a9af4eb475681542c117",
-      "title": "A Temporal Algebraic Framework for Data Stream Evaluation Under Delayed Labels and Distribution Shifts",
-      "summary": "arXiv:2611.21914v1 Announce Type: new Abstract: In data streams, labels often arrive late or only for some instances, class prevalence drifts, and rare classes vanish from short windows. Standard evaluation then confuses a degraded decision boundary with a change in prevalence, and is biased when labels are delayed or selected by the mode",
-      "url": "https://arxiv.org/abs/2611.21914",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "e843e2d94532879f5e9f",
-      "title": "Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention",
-      "summary": "arXiv:2611.21917v1 Announce Type: new Abstract: Sparse attention models read a few blocks of keys for every query at a fixed budget and can lose much of their long-context retrieval accuracy at that budget. We ask where this loss is made. Using exact attention mass selection at the shipped budget as an oracle, we show that the selector un",
-      "url": "https://arxiv.org/abs/2611.21917",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "7d93209aa94872ed8965",
-      "title": "KVUse: Reusable-KV User Memory for Efficient LLM Recommenders",
-      "summary": "arXiv:2611.21920v1 Announce Type: new Abstract: Memory-augmented recommenders built on large language models (LLMs) maintain a natural-language profile of each user. These profiles are updated by a user profile update path that revises the profile as new interactions arrive and are consumed by downstream task paths like ranking. Because t",
-      "url": "https://arxiv.org/abs/2611.21920",
-      "source": "arXiv ML",
-      "category": "大模型",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "be45797589f6802df266",
-      "title": "Physics-informed neural networks for spacecraft trajectory optimization with exact boundary conditions",
-      "summary": "arXiv:2611.21933v1 Announce Type: new Abstract: We use neural networks to optimize trajectories by modeling the position as a function of time and minimizing the thrust with respect to the network parameters. This corresponds to an unsupervised training procedure in which physical laws are incorporated directly into the optimization objec",
-      "url": "https://arxiv.org/abs/2611.21933",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "ad851717e447e31c2246",
-      "title": "Higher-Order Interaction Reconstruction via Integral Physics-Informed Neural Networks",
-      "summary": "arXiv:2611.21935v1 Announce Type: new Abstract: Reconstructing higher-order interactions is a fundamental challenge in complex networked systems, with applications in ecological, social, and biological networks. This inverse problem is inherently difficult due to the combinatorial complexity of higher-order structures, the strong nonlinea",
-      "url": "https://arxiv.org/abs/2611.21935",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "d73bce291001810316c7",
-      "title": "A Log-Timescale Perturbation Bound for Selective State Space Models at Every Sequence Length",
-      "summary": "arXiv:2611.21952v1 Announce Type: new Abstract: Mamba models deployed on streaming data, such as limit order book updates, run far past the sequence lengths they were trained on. A guarantee on how much a small change of input can move the hidden state therefore has to hold at every length. The closest existing bound we know of measures t",
-      "url": "https://arxiv.org/abs/2611.21952",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "ff95e131443abc7d51ea",
-      "title": "Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor",
-      "summary": "arXiv:2611.21958v1 Announce Type: new Abstract: Weight-space programming is a process where a large language model reads and writes the weights of a neural network directly, guided by a natural language specification, without an optimiser or gradient descent. This study applies it to automatic tractor guidance, where a 253-parameter neura",
-      "url": "https://arxiv.org/abs/2611.21958",
       "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-11-18T05:00:00+00:00"
