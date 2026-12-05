@@ -1,8 +1,71 @@
 {
-  "updated_at": "2026-12-05T07:40:08.065890+00:00",
+  "updated_at": "2026-12-05T20:26:20.358523+00:00",
   "source_count": 19,
-  "success_count": 16,
+  "success_count": 15,
   "articles": [
+    {
+      "id": "5213879e2d5681e7e88f",
+      "title": "rust-v0.176.0-alpha.21",
+      "summary": "Release 0.176.0-alpha.21",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T19:43:55+00:00"
+    },
+    {
+      "id": "ef9424ed817adb68637d",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat ",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-05T18:13:53+00:00"
+    },
+    {
+      "id": "3f3b346fad3922f7db92",
+      "title": "0.176.0-alpha.20",
+      "summary": "Release 0.176.0-alpha.20",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T17:39:46+00:00"
+    },
+    {
+      "id": "fc22244c3d3c6182474e",
+      "title": "0.176.0-alpha.19",
+      "summary": "Release 0.176.0-alpha.19",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T17:13:05+00:00"
+    },
+    {
+      "id": "e8398a7c355755973663",
+      "title": "0.176.0-alpha.18",
+      "summary": "Release 0.176.0-alpha.18",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T14:34:07+00:00"
+    },
+    {
+      "id": "1e14fddfb140df8fd9bc",
+      "title": "0.176.0-alpha.17",
+      "summary": "Release 0.176.0-alpha.17",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-05T12:18:34+00:00"
+    },
+    {
+      "id": "4f74d0be62886077cb1d",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-05T09:00:00+00:00"
+    },
     {
       "id": "d213939f5ce16c78ae70",
       "title": "Quoting Lawrence Lessig",
@@ -69,7 +132,7 @@
     {
       "id": "36e2399f9cd89ad67211",
       "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! He",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here ",
       "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
       "source": "Simon Willison",
       "category": "AI 产品",
@@ -2697,7 +2760,7 @@
     {
       "id": "5bd1befd09e03063d77c",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI News",
       "category": "大模型",
@@ -3701,15 +3764,6 @@
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
       "published": "2026-12-02T02:19:06+00:00"
-    },
-    {
-      "id": "e9d4642a1f7c3555a5a6",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 470 # Comments: 201",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-02T01:56:11+00:00"
     },
     {
       "id": "dfe05684ff60fa2df43a",
@@ -5321,6 +5375,15 @@
       "source": "Hacker News AI",
       "category": "AI 产品",
       "published": "2026-11-28T17:53:02+00:00"
+    },
+    {
+      "id": "e9d4642a1f7c3555a5a6",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may eve",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-11-28T17:45:40+00:00"
     },
     {
       "id": "bb7d17bdebf7d9e2a047",
@@ -13437,69 +13500,6 @@
       "summary": "arXiv:2611.22178v1 Announce Type: new Abstract: Precipitation nowcasting models suffer from errors in intensity, location, and spatial structure. Addressing these errors by retraining nowcaster backbones can be computationally expensive and requires architecture-specific modifications. To overcome these limitations, we propose CorrectCast",
       "url": "https://arxiv.org/abs/2611.22178",
       "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "d9a02fc24c78c3558c74",
-      "title": "RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't",
-      "summary": "arXiv:2611.22179v1 Announce Type: new Abstract: Agentic memory research has accumulated extraction, supersession, reflection, and graph synthesis on top of retrieval-augmented generation. However, we found that almost none of those primitives earn their cost in our tested memory benchmarks: we show this with BRIDGE, a deliberately minimal",
-      "url": "https://arxiv.org/abs/2611.22179",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "9b2edc7c7cf7aad3afc8",
-      "title": "Fine-Grained Japanese Clinical Named Entity Recognition: A Controlled Comparison of BERT and Open-Weight Large Language Models",
-      "summary": "arXiv:2611.22219v1 Announce Type: new Abstract: Background: Generative large language models (LLMs) offer an alternative to encoder-based clinical named entity recognition (NER), but their performance on fine-grained Japanese extraction tasks and sensitivity to generation settings remain uncertain. Methods: We compared two fine-tuned BERT",
-      "url": "https://arxiv.org/abs/2611.22219",
-      "source": "arXiv AI",
-      "category": "大模型",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "fb4314583f68ff4c4f07",
-      "title": "DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution",
-      "summary": "arXiv:2611.21688v1 Announce Type: new Abstract: Tool-using agents rely on execution harnesses to organize and schedule tool operations. The same task and resource description can conceal runtime conditions that reverse the latency ordering of valid execution plans. Resolving this uncertainty requires firsthand execution in the target sett",
-      "url": "https://arxiv.org/abs/2611.21688",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "a2c0d30d6c2eeae3131f",
-      "title": "AdaFlowLite: Scalable and Non-blocking Inference on Asynchronous Mobile Data",
-      "summary": "arXiv:2611.21691v1 Announce Type: new Abstract: The rise of mobile devices equipped with numerous sensors, such as LiDAR and cameras, has driven the adoption of multi-modal deep intelligence for distributed sensing tasks, such as smart cabins and driving assistance. However, the arrival time of mobile sensory data vary due to modality siz",
-      "url": "https://arxiv.org/abs/2611.21691",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "e813135c34002125cc77",
-      "title": "TIBECG: Temporal Information Bottleneck for Lead-Specific Demographic Privacy in ECG Waveform Release",
-      "summary": "arXiv:2611.21694v1 Announce Type: new Abstract: Transmitting an electrocardiogram (ECG) waveform can expose demographic information beyond an intended diagnostic task. We evaluate TIBECG, an architectural temporal information bottleneck, on individual leads extracted from hospital twelve-lead recordings. A 2,302,337-parameter processor va",
-      "url": "https://arxiv.org/abs/2611.21694",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "11275e3911630080aeb3",
-      "title": "Layerwise Learning-Rate Scaling in Vision Networks: Effective-Rate Identification, Power-Mean Aggregation, and Budget Dependence",
-      "summary": "arXiv:2611.21696v1 Announce Type: new Abstract: Layerwise learning-rate scaling assigns different learning rates to different parts of a network. Although established in fine-tuning pretrained models, its effects in vision networks trained from scratch are commonly assessed by training each candidate recipe. We show that, in this setting,",
-      "url": "https://arxiv.org/abs/2611.21696",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "479477b7e2144e1cca5e",
-      "title": "FACE: Flow-Guided Angular Channel Estimation Framework for mmWave MIMO Systems",
-      "summary": "arXiv:2611.21698v1 Announce Type: new Abstract: Acquiring accurate channel state information (CSI) is essential for millimeter-wave (mmWave) multi-input multi-output (MIMO) systems. However, it remains challenging due to high-dimensional channels, limited pilot observations, and measurement noise. To address these challenges, we propose f",
-      "url": "https://arxiv.org/abs/2611.21698",
-      "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-11-18T05:00:00+00:00"
     }
