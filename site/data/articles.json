@@ -1,16 +1,88 @@
 {
-  "updated_at": "2026-12-05T20:26:20.358523+00:00",
+  "updated_at": "2026-12-06T07:26:54.869938+00:00",
   "source_count": 19,
-  "success_count": 15,
+  "success_count": 16,
   "articles": [
     {
+      "id": "8ad569ca8367cf2bd385",
+      "title": "rust-v0.176.0-alpha.25",
+      "summary": "Release 0.176.0-alpha.25",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-06T05:47:35+00:00"
+    },
+    {
+      "id": "ad4678c00166dbf4d144",
+      "title": "0.176.0-alpha.24",
+      "summary": "Release 0.176.0-alpha.24",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-06T04:50:57+00:00"
+    },
+    {
+      "id": "5274ab4afda8e842eb24",
+      "title": "0.176.0-alpha.23",
+      "summary": "Release 0.176.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-06T02:38:26+00:00"
+    },
+    {
+      "id": "e1da026728b8fe1c82b8",
+      "title": "Release v0.73.0-nightly.20261206.g8ba1fdb29",
+      "summary": "Full Changelog : v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-06T01:17:42+00:00"
+    },
+    {
+      "id": "ef1ad3d30b0845f31e02",
+      "title": "0.176.0-alpha.22",
+      "summary": "Release 0.176.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-06T01:02:37+00:00"
+    },
+    {
+      "id": "bca1cbf98923deb087f7",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add anno",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-05T23:57:34+00:00"
+    },
+    {
+      "id": "09824f11674c20af2708",
+      "title": "datasette-llm 0.2a0",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Pa",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-05T23:12:52+00:00"
+    },
+    {
+      "id": "e2b0e5e39def02297bf0",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 179 # Comments: 70",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-05T21:20:56+00:00"
+    },
+    {
       "id": "5213879e2d5681e7e88f",
-      "title": "rust-v0.176.0-alpha.21",
+      "title": "0.176.0-alpha.21",
       "summary": "Release 0.176.0-alpha.21",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
-      "published": "2026-12-05T19:43:55+00:00"
+      "published": "2026-12-05T20:52:03+00:00"
     },
     {
       "id": "ef9424ed817adb68637d",
@@ -47,6 +119,15 @@
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
       "published": "2026-12-05T14:34:07+00:00"
+    },
+    {
+      "id": "6f826dc815f6f02715a6",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 134 # Comments: 52",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-05T14:23:49+00:00"
     },
     {
       "id": "1e14fddfb140df8fd9bc",
@@ -213,7 +294,7 @@
     {
       "id": "98356b0beb3c783ee027",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 858 # Comments: 596",
+      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 986 # Comments: 670",
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -249,7 +330,7 @@
     {
       "id": "41ebb7fa404bc10c9cf6",
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 589 # Comments: 328",
+      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 613 # Comments: 349",
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -294,7 +375,7 @@
     {
       "id": "9142a8f6b9d8e5137e4a",
       "title": "Intellectual Debt After Generative AI",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 552 # Comments: 379",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 699 # Comments: 477",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1365,7 +1446,7 @@
     {
       "id": "bd343b14b53e27b47d7d",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 263 # Comments: 241",
+      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 264 # Comments: 242",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1401,7 +1482,7 @@
     {
       "id": "5896c70632a41a4f7cbb",
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 116 # Comments: 102",
+      "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 117 # Comments: 103",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1563,7 +1644,7 @@
     {
       "id": "b4caaa5207b305ad955e",
       "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 546 # Comments: 456",
+      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 547 # Comments: 463",
       "url": "https://ai-killchain.airwars.org/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2616,7 +2697,7 @@
     {
       "id": "e7398d2446d88f07c83b",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 998 # Comments: 235",
+      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1001 # Comments: 238",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2652,7 +2733,7 @@
     {
       "id": "3dcb6ae8df635177e986",
       "title": "AI adoption is an org design problem",
-      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 194 # Comments: 177",
+      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 198 # Comments: 180",
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2688,7 +2769,7 @@
     {
       "id": "9a9ec8024826b4f18f49",
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 273",
+      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 275",
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2697,7 +2778,7 @@
     {
       "id": "0cf6ad0d8f69882f8727",
       "title": "Objections to \"AI\"",
-      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 497 # Comments: 722",
+      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 497 # Comments: 723",
       "url": "https://eugenrochko.com/robots",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2706,7 +2787,7 @@
     {
       "id": "7741a74a0ba64348aa6e",
       "title": "The bitter lesson ate your AI factory",
-      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 445 # Comments: 304",
+      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 448 # Comments: 304",
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3766,6 +3847,15 @@
       "published": "2026-12-02T02:19:06+00:00"
     },
     {
+      "id": "e9d4642a1f7c3555a5a6",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 472 # Comments: 201",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-02T01:56:11+00:00"
+    },
+    {
       "id": "dfe05684ff60fa2df43a",
       "title": "Release v0.73.0-nightly.20261202.ge98c23e8a",
       "summary": "What's Changed fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in #30493 fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in #30568 New Contributors @azarmajd made their first contribution in #30493 Full Changelog : v0.73.0-nightly.20261201.g60f8082b1...v0.73.0-nightly.2026",
@@ -4020,7 +4110,7 @@
     {
       "id": "785781b940289d4b25d3",
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 246 # Comments: 191",
+      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 248 # Comments: 191",
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -5375,15 +5465,6 @@
       "source": "Hacker News AI",
       "category": "AI 产品",
       "published": "2026-11-28T17:53:02+00:00"
-    },
-    {
-      "id": "e9d4642a1f7c3555a5a6",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may eve",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "source": "Simon Willison",
-      "category": "AI Agent",
-      "published": "2026-11-28T17:45:40+00:00"
     },
     {
       "id": "bb7d17bdebf7d9e2a047",
@@ -13420,87 +13501,6 @@
       "url": "https://arxiv.org/abs/2611.22113",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "21137627d4b88fb692e3",
-      "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
-      "summary": "arXiv:2611.22115v1 Announce Type: new Abstract: We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes the design principles and systems engineering behind the series, spanning architecture select",
-      "url": "https://arxiv.org/abs/2611.22115",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "a326bcc0f0cc902afecc",
-      "title": "LoCaR: Localized Canvas Retrieval With Frozen Vision-Language Model",
-      "summary": "arXiv:2611.22131v1 Announce Type: new Abstract: Whole image embeddings can under represent small objects and local attributes that distinguish relevant images for localized queries. We present LoCaR, a training free framework for localized text to image retrieval with frozen vision language models. LoCaR constructs and utilizes independen",
-      "url": "https://arxiv.org/abs/2611.22131",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "95702cb90b2f258a2a28",
-      "title": "Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and Lifecycle Transitions",
-      "summary": "arXiv:2611.22136v1 Announce Type: new Abstract: Many biology experiments are limited by the availability and ease of use of instruments that monitor and record them. For example, the timing of pupariation in the fruit fly Drosophila melanogaster, a widely used model organism, can provide biologically relevant information about growth regu",
-      "url": "https://arxiv.org/abs/2611.22136",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "a2d955f0dbea87d3da5a",
-      "title": "Long-Context Generation Is a Sampling Problem (When You Turn Up the Heat)",
-      "summary": "arXiv:2611.22148v1 Announce Type: new Abstract: Open-weight language models are widely observed to get worse the longer they generate. Often, attempts to fix this involve more training. At high temperature, The sampler, i.e. the rule that picks the next token out of the model's probabilities, decides whether long and agentic generation su",
-      "url": "https://arxiv.org/abs/2611.22148",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "461e9bc34e48ce294fce",
-      "title": "Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents",
-      "summary": "arXiv:2611.22169v1 Announce Type: new Abstract: Tool-augmented medical agents treat whatever their tools return as evidence. We show that this default is costly: medical tools fail silently, and a frozen reasoner cannot ignore what enters its context, so many cases it would have answered correctly are flipped to wrong once tool outputs ar",
-      "url": "https://arxiv.org/abs/2611.22169",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "49efbd392db863fda101",
-      "title": "Readie: Low-Latency Code Sandboxes for AI Agents",
-      "summary": "arXiv:2611.22171v1 Announce Type: new Abstract: From quantitative research to personal assistance, AI agents act by iteratively generating and executing code. To decouple the agent harness from code execution, many agents offload execution to dedicated systems called code sandboxes. However, existing code sandboxes suffer from slow startu",
-      "url": "https://arxiv.org/abs/2611.22171",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "8b9d70b5944a39792beb",
-      "title": "Reconfiguring Procedural Knowledge for Compositional Robot Skill Adaptation",
-      "summary": "arXiv:2611.22174v1 Announce Type: new Abstract: General-purpose behavior models increasingly internalize broad procedural knowledge during training, making their adaptation to new goals and skill interfaces less a problem of learning entirely new behaviors than of reconfiguring existing competence. We study this capability as reconfigurab",
-      "url": "https://arxiv.org/abs/2611.22174",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "10a53ad32d2742293267",
-      "title": "The Only Edge Was Memorized in Training: LLM Trading Agents Around Earnings and Bad News",
-      "summary": "arXiv:2611.22177v1 Announce Type: new Abstract: Large language model (LLM) trading agents are tested on news, but news reaches stock prices within minutes, and a benchmark that replays headlines at their publication time finds no alpha in trading on them. Money can then remain in two places, before news whose date is known, such as earnin",
-      "url": "https://arxiv.org/abs/2611.22177",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "db9ef250f03f61c2a36a",
-      "title": "CorrectCast: Selective Multimodal Context for Scale-Aware Residual Correction in Precipitation Nowcasting",
-      "summary": "arXiv:2611.22178v1 Announce Type: new Abstract: Precipitation nowcasting models suffer from errors in intensity, location, and spatial structure. Addressing these errors by retraining nowcaster backbones can be computationally expensive and requires architecture-specific modifications. To overcome these limitations, we propose CorrectCast",
-      "url": "https://arxiv.org/abs/2611.22178",
-      "source": "arXiv AI",
-      "category": "研究论文",
       "published": "2026-11-18T05:00:00+00:00"
     }
   ]
