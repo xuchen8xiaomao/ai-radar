@@ -1,16 +1,25 @@
 {
-  "updated_at": "2026-12-06T07:26:54.869938+00:00",
+  "updated_at": "2026-12-06T20:27:31.561510+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
     {
+      "id": "4dc6722a16c79973d7f0",
+      "title": "0.176.0-alpha.26",
+      "summary": "Release 0.176.0-alpha.26",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-06T18:35:08+00:00"
+    },
+    {
       "id": "8ad569ca8367cf2bd385",
-      "title": "rust-v0.176.0-alpha.25",
+      "title": "0.176.0-alpha.25",
       "summary": "Release 0.176.0-alpha.25",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
-      "published": "2026-12-06T05:47:35+00:00"
+      "published": "2026-12-06T07:37:08+00:00"
     },
     {
       "id": "ad4678c00166dbf4d144",
@@ -50,8 +59,8 @@
     },
     {
       "id": "bca1cbf98923deb087f7",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add anno",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add anno",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
       "source": "Simon Willison",
       "category": "AI Agent",
@@ -69,7 +78,7 @@
     {
       "id": "e2b0e5e39def02297bf0",
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 179 # Comments: 70",
+      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 197 # Comments: 88",
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -123,7 +132,7 @@
     {
       "id": "6f826dc815f6f02715a6",
       "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 134 # Comments: 52",
+      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 148 # Comments: 59",
       "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -294,7 +303,7 @@
     {
       "id": "98356b0beb3c783ee027",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 986 # Comments: 670",
+      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 993 # Comments: 675",
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -330,7 +339,7 @@
     {
       "id": "41ebb7fa404bc10c9cf6",
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 613 # Comments: 349",
+      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 620 # Comments: 354",
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -375,7 +384,7 @@
     {
       "id": "9142a8f6b9d8e5137e4a",
       "title": "Intellectual Debt After Generative AI",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 699 # Comments: 477",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 713 # Comments: 481",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1446,7 +1455,7 @@
     {
       "id": "bd343b14b53e27b47d7d",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 264 # Comments: 242",
+      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 265 # Comments: 242",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1644,7 +1653,7 @@
     {
       "id": "b4caaa5207b305ad955e",
       "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 547 # Comments: 463",
+      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 548 # Comments: 465",
       "url": "https://ai-killchain.airwars.org/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2697,7 +2706,7 @@
     {
       "id": "e7398d2446d88f07c83b",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1001 # Comments: 238",
+      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1005 # Comments: 238",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2733,7 +2742,7 @@
     {
       "id": "3dcb6ae8df635177e986",
       "title": "AI adoption is an org design problem",
-      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 198 # Comments: 180",
+      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 199 # Comments: 181",
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2742,7 +2751,7 @@
     {
       "id": "62473773bf6914bccd6f",
       "title": "AI 'prepping' for the medium term",
-      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 162 # Comments: 186",
+      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 162 # Comments: 188",
       "url": "https://anil.recoil.org/notes/ai-prepping",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2769,7 +2778,7 @@
     {
       "id": "9a9ec8024826b4f18f49",
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 275",
+      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 276",
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2778,7 +2787,7 @@
     {
       "id": "0cf6ad0d8f69882f8727",
       "title": "Objections to \"AI\"",
-      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 497 # Comments: 723",
+      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 498 # Comments: 724",
       "url": "https://eugenrochko.com/robots",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2787,7 +2796,7 @@
     {
       "id": "7741a74a0ba64348aa6e",
       "title": "The bitter lesson ate your AI factory",
-      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 448 # Comments: 304",
+      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 450 # Comments: 305",
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -4434,7 +4443,7 @@
     {
       "id": "01e28322f70070feefe0",
       "title": "AI is now smarter than me",
-      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 277 # Comments: 291",
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 278 # Comments: 291",
       "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13492,15 +13501,6 @@
       "url": "https://arxiv.org/abs/2611.22103",
       "source": "arXiv AI",
       "category": "大模型",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "7e648ae5ea5ce53aaa8f",
-      "title": "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents",
-      "summary": "arXiv:2611.22113v1 Announce Type: new Abstract: Language agents rely on long-term memory to personalize responses across extended interactions, yet stored facts quietly go stale as the world changes, and an agent often learns that using memory hurt only through delayed feedback after acting on an outdated record. Before the memory store i",
-      "url": "https://arxiv.org/abs/2611.22113",
-      "source": "arXiv AI",
-      "category": "AI Agent",
       "published": "2026-11-18T05:00:00+00:00"
     }
   ]
