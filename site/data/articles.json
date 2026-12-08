@@ -1,16 +1,340 @@
 {
-  "updated_at": "2026-12-07T08:01:53.574581+00:00",
+  "updated_at": "2026-12-08T01:57:35.617921+00:00",
   "source_count": 19,
-  "success_count": 19,
+  "success_count": 18,
   "articles": [
     {
+      "id": "9b744c212d10d1cfbb5a",
+      "title": "Release v0.73.0-nightly.20261208.g1de1add13",
+      "summary": "What's Changed chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in #30629 Full Changelog : v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-08T01:25:09+00:00"
+    },
+    {
+      "id": "60d2fa04c5261cef2077",
+      "title": "0.176.0-alpha.38",
+      "summary": "Release 0.176.0-alpha.38",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-08T01:17:11+00:00"
+    },
+    {
+      "id": "7945d83fb147ec41f812",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in A",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-07T23:57:32+00:00"
+    },
+    {
+      "id": "8c371d069bd292e63ca4",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "source": "NVIDIA Blog",
+      "category": "行业应用",
+      "published": "2026-12-07T23:05:46+00:00"
+    },
+    {
+      "id": "dfc5e10c5cee02b735bc",
+      "title": "0.176.0-alpha.37",
+      "summary": "Release 0.176.0-alpha.37",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-07T22:42:28+00:00"
+    },
+    {
+      "id": "3004f5d5b76a50efbb48",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "source": "NVIDIA Blog",
+      "category": "行业应用",
+      "published": "2026-12-07T22:09:17+00:00"
+    },
+    {
+      "id": "6a8fb3d375a1a5028528",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face Ope",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-07T21:46:56+00:00"
+    },
+    {
+      "id": "03ca4b746f60414a380c",
+      "title": "v2.1.339",
+      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog,",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-12-07T21:23:46+00:00"
+    },
+    {
+      "id": "483bcfaa2ccaca1f8331",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl com",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-07T21:20:42+00:00"
+    },
+    {
+      "id": "1f88ec2272e2c901e2f7",
+      "title": "0.176.0-alpha.36",
+      "summary": "Release 0.176.0-alpha.36",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-07T20:24:30+00:00"
+    },
+    {
+      "id": "ffdd8e8a2656d06b2da5",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed ",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-07T18:28:21+00:00"
+    },
+    {
+      "id": "cc0676b033594f75df68",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Abstract intersecting boxes",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "source": "Google AI",
+      "category": "AI 产品",
+      "published": "2026-12-07T18:00:00+00:00"
+    },
+    {
+      "id": "0a6cf23fae54b1592517",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond la",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T17:08:31+00:00"
+    },
+    {
+      "id": "cae403aa88f4b43af47f",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:54:18+00:00"
+    },
+    {
+      "id": "7f1398a1090283f62ae4",
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than ",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:45:13+00:00"
+    },
+    {
+      "id": "8069a655fcba98ba42cd",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:25:10+00:00"
+    },
+    {
+      "id": "2f2d2e3fd7ebac378d37",
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without th",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:24:34+00:00"
+    },
+    {
+      "id": "142aa9f43e00ccb60a63",
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the resu",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:24:27+00:00"
+    },
+    {
+      "id": "9d04c49e3093fcea1f7d",
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-07T16:22:10+00:00"
+    },
+    {
+      "id": "cafe407e15cc20293423",
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-07T16:20:50+00:00"
+    },
+    {
+      "id": "cf18fa2166070d34171e",
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "summary": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three decisions that let a second workload re",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-07T16:20:15+00:00"
+    },
+    {
+      "id": "a5d50d19e9540f4c9cd0",
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-07T16:19:03+00:00"
+    },
+    {
+      "id": "4b562a59625064d23bf7",
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:16:39+00:00"
+    },
+    {
+      "id": "4716c340cf6c98aca5e1",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:15:32+00:00"
+    },
+    {
+      "id": "a06fa86d21e221af7f16",
+      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in Strands Agents and AI Fun",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:13:29+00:00"
+    },
+    {
+      "id": "f57475ea4bbcf2bde6ad",
+      "title": "Foundation first: an agentic approach to foundation model development",
+      "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't close the gap.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:12:16+00:00"
+    },
+    {
+      "id": "55696ae3def32306d68d",
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-07T16:10:22+00:00"
+    },
+    {
+      "id": "4cf4f83ddade6774fe9a",
+      "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "summary": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation, per-item cost accounting, and no API keys or internet egress",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-07T16:07:56+00:00"
+    },
+    {
+      "id": "b86d477332253f17cacd",
+      "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "summary": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. See how Telia built it on Amazon Bedrock ",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:04:49+00:00"
+    },
+    {
+      "id": "970eb7cfb3aeecff7a0f",
+      "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+      "summary": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-07T16:03:32+00:00"
+    },
+    {
+      "id": "4b72a80e36bdb5e2559f",
+      "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "summary": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, namespace design patterns, and security.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-07T16:01:53+00:00"
+    },
+    {
+      "id": "640a818adb320e92fd0a",
+      "title": "0.176.0-alpha.35",
+      "summary": "Release 0.176.0-alpha.35",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-07T14:16:38+00:00"
+    },
+    {
+      "id": "d8e99fdc9e903b76c3d0",
+      "title": "0.176.0-alpha.34",
+      "summary": "Release 0.176.0-alpha.34",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-07T13:05:51+00:00"
+    },
+    {
+      "id": "89f391908513374ad248",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-07T11:21:08+00:00"
+    },
+    {
+      "id": "d716a95da8a20cc2e7f8",
+      "title": "0.176.0-alpha.33",
+      "summary": "Release 0.176.0-alpha.33",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-07T10:57:11+00:00"
+    },
+    {
+      "id": "f080be85b31937b55651",
+      "title": "Release v0.72.1",
+      "summary": "What's Changed fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593 Full Changelog : v0.72.0...v0.72.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-07T09:17:40+00:00"
+    },
+    {
       "id": "28fd31bab6ee6c9d5f5e",
-      "title": "rust-v0.176.0-alpha.32",
+      "title": "0.176.0-alpha.32",
       "summary": "Release 0.176.0-alpha.32",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
-      "published": "2026-12-07T07:30:05+00:00"
+      "published": "2026-12-07T08:40:35+00:00"
     },
     {
       "id": "f28955794b250598bd52",
@@ -20,6 +344,15 @@
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
       "published": "2026-12-07T07:11:44+00:00"
+    },
+    {
+      "id": "d21e7b97af18e764c9bd",
+      "title": "datasette-llm 0.3a0",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-07T07:03:41+00:00"
     },
     {
       "id": "28c43d2154a2bcc2de1c",
@@ -1010,6 +1343,15 @@
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
       "published": "2026-12-07T00:05:27+00:00"
+    },
+    {
+      "id": "d46886757902f8d67810",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-07T00:00:00+00:00"
     },
     {
       "id": "adab1dde732770b769c6",
@@ -4900,15 +5242,6 @@
       "published": "2026-12-02T02:19:06+00:00"
     },
     {
-      "id": "e9d4642a1f7c3555a5a6",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 473 # Comments: 201",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-02T01:56:11+00:00"
-    },
-    {
       "id": "dfe05684ff60fa2df43a",
       "title": "Release v0.73.0-nightly.20261202.ge98c23e8a",
       "summary": "What's Changed fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in #30493 fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in #30568 New Contributors @azarmajd made their first contribution in #30493 Full Changelog : v0.73.0-nightly.20261201.g60f8082b1...v0.73.0-nightly.2026",
@@ -6518,6 +6851,15 @@
       "source": "Hacker News AI",
       "category": "AI 产品",
       "published": "2026-11-28T17:53:02+00:00"
+    },
+    {
+      "id": "e9d4642a1f7c3555a5a6",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may eve",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-11-28T17:45:40+00:00"
     },
     {
       "id": "bb7d17bdebf7d9e2a047",
@@ -13158,348 +13500,6 @@
       "summary": "arXiv:2611.23611v1 Announce Type: new Abstract: Tool runtimes can lower an agent-selected operation into a hidden parallel graph, reducing latency and context while risking semantic mistranslation. We introduce RefinementGuard: translation validation for hidden, effectful agent-tool lowerings, coupled to artifact-bound, fail-closed runtim",
       "url": "https://arxiv.org/abs/2611.23611",
       "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "c049de1db537d60f2a11",
-      "title": "Searching the Pareto Front: Multi-Objective Retrieval for Heterogeneous Scientific Modalities",
-      "summary": "arXiv:2611.23639v1 Announce Type: new Abstract: In cosmology, surveys span different sky regions and wavelength ranges, resulting in uneven modality coverage across observational datasets. Such heterogeneity can be addressed through either multimodal foundation models (FMs), which learn shared embedding spaces, or independently learned mo",
-      "url": "https://arxiv.org/abs/2611.23639",
-      "source": "arXiv AI",
-      "category": "大模型",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "e2dca3baf6f62afaf1a1",
-      "title": "Evaluating Governed LLM-Driven ML Experimentation: Lifecycle, Provenance, and Failure Metrics",
-      "summary": "arXiv:2611.23678v1 Announce Type: new Abstract: Autonomous agents that run ML experiments are usually judged by the best score they reach. That score says nothing about how it was reached: whether the agent stayed within the files it was allowed to edit, whether failed trials were kept or silently dropped, and whether each keep or discard",
-      "url": "https://arxiv.org/abs/2611.23678",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "fd56d4b2e51d01647083",
-      "title": "Auditable Clinical Support with Decision Agents",
-      "summary": "arXiv:2611.23700v1 Announce Type: new Abstract: Clinicians reviewing a diagnostic work-up will ask what was considered at each step and why the assessment changed. Agents powered by free text can reach physician-level diagnostic accuracy, but their written reasoning does not always reflect the factors that went into the decision. Here, we",
-      "url": "https://arxiv.org/abs/2611.23700",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "9919842f8d32cc2ee3e0",
-      "title": "KnowMe Paper Radar: Lightweight Discovery of Promising Papers in the Age of Autoresearch",
-      "summary": "arXiv:2611.23702v1 Announce Type: new Abstract: The growing volume of topically similar papers makes it difficult to identify new work that can offer useful research insights or methodological guidance. We present KnowMe Paper Radar, a lightweight discovery tool that combines multiple sources of evidence into personalized reading prioriti",
-      "url": "https://arxiv.org/abs/2611.23702",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "c577376bfed50a715a65",
-      "title": "Modeling LLM Reasoning Dynamics with Structural Representations",
-      "summary": "arXiv:2611.23749v1 Announce Type: new Abstract: Language-model reasoning alternates between sustained activities and local operations. We study how this temporal structure predicts continuation and the computation needed to analyze it. T/E/S combines text, local events, and spans of activity. Across reasoning and information-seeking tasks",
-      "url": "https://arxiv.org/abs/2611.23749",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "017489cfad28fbfe61b1",
-      "title": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
-      "summary": "arXiv:2611.23751v1 Announce Type: new Abstract: Autonomous LLM agents incur substantial cost and latency by invoking a large model (System-2) at every step, even when many intermediate actions choose among a small set of known candidates. Existing dual-system agents offload such decisions to a lightweight System-1 model, but rely on workf",
-      "url": "https://arxiv.org/abs/2611.23751",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "9c9590ca9d452c405913",
-      "title": "Continual Tool-Space Extension Learning for Multimodal Agents",
-      "summary": "arXiv:2611.23810v1 Announce Type: new Abstract: Multimodal agents largely rely on generic tools such as cropping, search, and code execution, leaving specialist vision models outside their tool space. However, bringing such a model into an already trained agent is not straightforward. The challenge is to learn each new tool efficiently wh",
-      "url": "https://arxiv.org/abs/2611.23810",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "e7264247c8d50ed476bb",
-      "title": "Metrics-in-the-Loop: Complexity Feedback Reshapes Agent-Written Code",
-      "summary": "arXiv:2611.23817v1 Announce Type: new Abstract: Coding agents now write whole codebases in long autonomous runs, guided mainly by whether their tests pass. Yet passing tests alone does not reveal accumulating complexity or gaps in test coverage, which then persist as agents extend their own code. We introduce metrics-in-the-loop, an infer",
-      "url": "https://arxiv.org/abs/2611.23817",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "042c74e7b67151326ea9",
-      "title": "Evidence-Based Credit Assignment for Search-Augmented Language Models",
-      "summary": "arXiv:2611.23824v1 Announce Type: new Abstract: Reinforcement learning from terminal answer rewards enables search-augmented language models to interleave reasoning and retrieval without step-level annotations, yet outcome supervision assigns identical credit to every search in a trajectory regardless of whether it retrieved useful inform",
-      "url": "https://arxiv.org/abs/2611.23824",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "cef683fb81f63167175b",
-      "title": "A System 1 Decision Model for Medical Multiple-Choice Questions Built on Frozen Language Models",
-      "summary": "arXiv:2611.23832v1 Announce Type: new Abstract: A System 1 model answers a multiple-choice question in a single pass. A frozen language model turns the question and each option into vectors, two small, trained heads place them in a shared space, and the closest option wins. The design has been shown on agent decisions, but we are not awar",
-      "url": "https://arxiv.org/abs/2611.23832",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "179f51cdd0a1535eb25f",
-      "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
-      "summary": "arXiv:2611.23855v1 Announce Type: new Abstract: Can AI agents design robots that work in the real world? We introduce RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in simulation is built and tested on a physica",
-      "url": "https://arxiv.org/abs/2611.23855",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "20f4c8715b64adcc05a9",
-      "title": "Asking but Missing: Decision Coverage in Natural-Language Data Querying",
-      "summary": "arXiv:2611.23864v1 Announce Type: new Abstract: Large language models are increasingly used to translate natural language questions about structured data into executable programs. A fundamental challenge is recognizing when a question admits multiple computational interpretations and identifying the decisions needed to resolve them. We in",
-      "url": "https://arxiv.org/abs/2611.23864",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "b702bef09893bdf09b6d",
-      "title": "Risk-Controlled Correction for Frozen Multimodal Models under Missing Modalities",
-      "summary": "arXiv:2611.23886v1 Announce Type: new Abstract: A deployed multimodal predictor may face missing modalities after its weights can no longer be changed. This raises a question that training-time repair does not answer: what part of the resulting error is still correctable from the information that remains? We show that this part is charact",
-      "url": "https://arxiv.org/abs/2611.23886",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "5b50eb5a2bb27da564f7",
-      "title": "EVA-RSI: Recursive Self-Improvement of Video Evaluators for Judging Temporal Quality",
-      "summary": "arXiv:2611.23890v1 Announce Type: new Abstract: Video evaluators play an important role in video generation, yet they miss motion defects, limiting the quality of generated videos. Recursive self-improvement (RSI) has made strong progress in mathematics and coding, where explicit verifiers provide reliable feedback on a single goal. Video",
-      "url": "https://arxiv.org/abs/2611.23890",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "7515b3783574766ac52a",
-      "title": "Evaluating invariance training with certified answer-changing controls in neural graph algorithms",
-      "summary": "arXiv:2611.23907v1 Announce Type: new Abstract: Invariance training aims to make neural algorithmic reasoners robust to answer-preserving input changes and is judged by accuracy and by how rarely such edits change predictions. We ask whether this evaluation detects lost sensitivity to answer-changing edits on minimum spanning trees of syn",
-      "url": "https://arxiv.org/abs/2611.23907",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "afeef4d7515cfb5f8ca2",
-      "title": "Training-Free Domain Generation for One-Shot Federated Learning with Server-Side Pre-trained Diffusion Models",
-      "summary": "arXiv:2611.23908v1 Announce Type: new Abstract: One-shot federated learning (OSFL) has attracted increasing attention for its ability to substantially reduce communication overhead by limiting client-server interaction to a single communication round. Nevertheless, this limited interaction makes learning from heterogeneous client distribu",
-      "url": "https://arxiv.org/abs/2611.23908",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "84553a33d56010210784",
-      "title": "Neural Network-Based Modeling of Hysteretic Systems: From Prandtl and Preisach Neural Networks to Neuro-Madelung and Neuroplastic Continuous Models",
-      "summary": "arXiv:2611.23240v1 Announce Type: new Abstract: Hysteresis is a complex nonlinear phenomenon characterized by memory dependence, path dependence, and, in many physical systems, degradation, non-congruency, asymmetry, and rate dependence. This review examines the development and capabilities of Prandtl neural networks (PNNs), Preisach neur",
-      "url": "https://arxiv.org/abs/2611.23240",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "698034b3c0e3f03165f3",
-      "title": "GridForge: An Open Physics-Informed Digital Twin and Benchmark Suite for UK 11 kV Underground Distribution Cables",
-      "summary": "arXiv:2611.23241v1 Announce Type: new Abstract: The UK distribution-cable monitoring sector is data-rich but framework-poor: each Distribution Network Operator (DNO) collects megabytes of telemetry per asset per day, but there is no public benchmark dataset, no shared reference model, and no commonly agreed evaluation protocol for benchma",
-      "url": "https://arxiv.org/abs/2611.23241",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "2f0228860dfc3ee90fdd",
-      "title": "Biologically-Inspired Spike Encoding and Optimization for Spiking Neural Networks",
-      "summary": "arXiv:2611.23242v1 Announce Type: new Abstract: Spiking Neural Networks (SNNs) offer theoretical energy-efficiency advantages over conventional deep networks, but realizing these advantages on vision tasks requires sparse spike representations that naive rate-coding methods fail to provide. We combine biologically motivated spike-encoding",
-      "url": "https://arxiv.org/abs/2611.23242",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "b14ee5c8168a95086e95",
-      "title": "Goemans's Unsplittable-Flow Conjecture: The Anatomy of AI-Assisted Counterexample Discovery",
-      "summary": "arXiv:2611.23244v1 Announce Type: new Abstract: Goemans conjectured that any fractional single-source flow could be converted into an unsplittable flow without increasing total cost and while increasing any arc load by at most the largest demand. Recently, Dmitry Rybin announced a seven-vertex counterexample found through an interaction w",
-      "url": "https://arxiv.org/abs/2611.23244",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "e0295bcf25cca7d90d24",
-      "title": "Response-Relevant Information Is Not Sufficient for Neural Training-State Equivalence",
-      "summary": "arXiv:2611.23245v1 Announce Type: new Abstract: Response-relevant information is not sufficient evidence that two neural networks are in the same training state. We define training-state equivalence operationally: two checkpoints are equivalent, relative to an intervention family and horizon, if they respond alike when training is perturb",
-      "url": "https://arxiv.org/abs/2611.23245",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "9f2b70e087cc67838b70",
-      "title": "Chebyshev Polynomial Zonotope Abstractions for Certified Reachability of Learning-Enabled Systems",
-      "summary": "arXiv:2611.23246v1 Announce Type: new Abstract: Nearly all current methods for computing reachable sets of nonlinear dynamics propagate them with truncated Taylor expansions plus rigorous remainders. The expansion is pointwise: once its argument is a whole set rather than a point, one polynomial must stay accurate across that set, and it ",
-      "url": "https://arxiv.org/abs/2611.23246",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "b18be78bb5afc9db36e3",
-      "title": "Budgeted Proper Loss Design for Uncertain Decision Thresholds",
-      "summary": "arXiv:2611.23247v1 Announce Type: new Abstract: A binary probability estimate may be used by several decision makers with different error costs. Proper scoring rules can emphasize selected probability thresholds, but a single average threshold distribution need not give a good worst-case regret guarantee. We study the choice of a proper l",
-      "url": "https://arxiv.org/abs/2611.23247",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "e1ee013810623dff4310",
-      "title": "Exploring Parkinson's Diagnosis Using Machine Learning Techniques",
-      "summary": "arXiv:2611.23248v1 Announce Type: new Abstract: In recent years, machine learning (ML) techniques have emerged as promising tools for accurate and timely diagnosis of Parkinson's disease (PD) which is an incurable neurodegenerative disorder. This study explores the integration of ML algorithms and PD diagnosis, highlighting their potentia",
-      "url": "https://arxiv.org/abs/2611.23248",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "57af61cbb3f1523e1d51",
-      "title": "Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference",
-      "summary": "arXiv:2611.23339v1 Announce Type: new Abstract: Generative recommendation (GR) inference differs substantially from conventional LLM serving, featuring long input sequences, wide beam search, and only a few fixed output tokens. Existing LLM serving engines such as vLLM process beams as batched independent sequences, causing redundant KV c",
-      "url": "https://arxiv.org/abs/2611.23339",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "ed880ec6bc7109fa4b73",
-      "title": "Confidence-Based Materials Data Quality Assessment via Domain Knowledge and Graph-Structured Learning",
-      "summary": "arXiv:2611.23342v1 Announce Type: new Abstract: The rapid development of materials machine learning relies on large-scale, heterogeneous datasets, yet model reliability is often compromised by imperfect data from diverse experiments, simulations, and database integration. Real-world materials databases may contain measurement errors, fail",
-      "url": "https://arxiv.org/abs/2611.23342",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "ee3afcecbbeb43b557b4",
-      "title": "BiMa-ECGSR: reconstructing the 12-lead ECG from reduced lead sets with bidirectional state-space models",
-      "summary": "arXiv:2611.23345v1 Announce Type: new Abstract: Wearables and monitors record few electrocardiogram (ECG) leads; most diagnostic tools assume 12 leads. BiMa-ECGSR reconstructs the 12-lead ECG from reduced lead sets with a bidirectional Mamba state-space encoder--decoder, as regression (BiMa-SR) or diffusion (DiBiMa-SR). Models were traine",
-      "url": "https://arxiv.org/abs/2611.23345",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "8f245ab1241c0efb7694",
-      "title": "Implementing Binary Transformers with Approximate Memories with Permutation Invariance Enabled Selective (PIES) Protection",
-      "summary": "arXiv:2611.23358v1 Announce Type: new Abstract: Quantization is an effective technique to reduce memory storage, computation complexity and power for Transformers, and the binarization of the weights is important for meeting these requirements. Approximate memory can further reduce the power for memory, but it also introduces errors. Curr",
-      "url": "https://arxiv.org/abs/2611.23358",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "7a1da83e75821f1260e9",
-      "title": "TRACE-MAS: Diagnosing and Repairing Collaboration Failures in Multi-Agent Systems",
-      "summary": "arXiv:2611.23362v1 Announce Type: new Abstract: LLM-based multi-agent systems (MAS) rely on not only individual agent behaviors but also the interactions that connect agents, including message exchanges and task dependencies. Existing MAS safeguards mainly perform agent-level anomaly detection, which becomes insufficient when failures ori",
-      "url": "https://arxiv.org/abs/2611.23362",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "0e580c33761cad534cfe",
-      "title": "QDA: Closed-Loop LLM Quantization Design with Agents",
-      "summary": "arXiv:2611.23388v1 Announce Type: new Abstract: Post-training quantization is the standard way to serve large language models at low cost. However, the best quantization recipe differs across models and precisions. As a result, experts must redesign it for every new model, which is time-consuming and often sub-optimal. Fortunately, an LLM",
-      "url": "https://arxiv.org/abs/2611.23388",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "32052e34245212e98713",
-      "title": "Which Tokens, in What Order, and How Fast? A Theoretical Analysis of On-Policy Distillation Objectives",
-      "summary": "arXiv:2611.23397v1 Announce Type: new Abstract: On-policy distillation (OPD) trains a student language model to match a teacher model based on its own generations. When using OPD, one must choose whether to apply it at the sequence or token level and which divergence to minimize. However, despite the wide adoption of OPD in practice, the ",
-      "url": "https://arxiv.org/abs/2611.23397",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "a5bc9e20ab4f25e41a11",
-      "title": "Incremental Roseland: Batch-wise Landmark Diffusion via Kernelized Sequential Karhunen--Lo\\`eve Update",
-      "summary": "arXiv:2611.23414v1 Announce Type: new Abstract: Landmark diffusion (Roseland) computes a diffusion-map-style spectral embedding from the singular value decomposition of a degree-normalized data-to-landmark kernel matrix, at a cost far below that of full diffusion maps. It assumes, however, that all data are available at once. We introduce",
-      "url": "https://arxiv.org/abs/2611.23414",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "d69d99e75b0195976194",
-      "title": "Stability Does Not Mirror Plasticity: A Module-Level View of Declarative and Procedural Learning in Transformers",
-      "summary": "arXiv:2611.23427v1 Announce Type: new Abstract: Plasticity and stability in continual learning are typically studied at the entire-model level and in a task-agnostic manner, yet prior work has reported divergent conclusions across settings. Inspired by cognitive distinctions between declarative and procedural memory, we instead study how ",
-      "url": "https://arxiv.org/abs/2611.23427",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "db3763f85b689e467c70",
-      "title": "When Does Subspace Direction Matter for LoRA? Regime Analysis of the Magnitude Principle in Few-Shot Adaptation",
-      "summary": "arXiv:2611.23428v1 Announce Type: new Abstract: We show that the importance of a LoRA adapter's initial input-subspace direction is regime-dependent, and we characterize this dependence in theory and experiment. This refines the recent view that spectral initializers help through update magnitude alone. Direction matters most when labeled",
-      "url": "https://arxiv.org/abs/2611.23428",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "eae70522bd3ad3c0e4f5",
-      "title": "Conformally Calibrated Adaptive Computation in Neural Operators",
-      "summary": "arXiv:2611.23440v1 Announce Type: new Abstract: Selecting less computation in a neural operator need not reduce inference time. We study this gap using conformal calibration to choose Fourier modes or channel width per input subject to a fixed error budget. A triangle-inequality envelope bounds all candidates simultaneously; a direct-scor",
-      "url": "https://arxiv.org/abs/2611.23440",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "05e0b342bb10886e5b70",
-      "title": "FACT: Fixed-Budget Allocation and Cross-Step Training for Speculative Decoding",
-      "summary": "arXiv:2611.23463v1 Announce Type: new Abstract: Speculative decoding accelerates language-model generation by verifying multiple draft tokens in a single target-model pass. However, better draft predictions and longer accepted continuations do not necessarily produce faster generation. To examine this gap, we present FACT (Fixed-Budget Al",
-      "url": "https://arxiv.org/abs/2611.23463",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "1376f178b58ed4c62db1",
-      "title": "AllotNet: an Interpretable Mixture-of-Experts Choice Model for Moral Judgement in Humanitarian Aid Allocation, Validated against a Planted Synthetic Population",
-      "summary": "arXiv:2611.23474v1 Announce Type: new Abstract: Official development assistance fell by 23.1 per cent in 2025, and the decision of who is helped first when there is not enough for everyone is moving into software. A leading published machine-learning targeting system excluded 53 per cent of eligible households as deployed. If the rule of ",
-      "url": "https://arxiv.org/abs/2611.23474",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-19T05:00:00+00:00"
-    },
-    {
-      "id": "9cd77bb322877ecdfe07",
-      "title": "Stability of Parallel Transport Convolution under Riemannian Metric Perturbations",
-      "summary": "arXiv:2611.23543v1 Announce Type: new Abstract: Geometric convolutions on Riemannian manifolds depend on the geometry of the underlying domain, making stability under metric perturbations a fundamental question in geometric deep learning. This paper studies this question for parallel transport convolution through methods from differential",
-      "url": "https://arxiv.org/abs/2611.23543",
-      "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-11-19T05:00:00+00:00"
     }
