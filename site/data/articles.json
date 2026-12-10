@@ -1,16 +1,205 @@
 {
-  "updated_at": "2026-12-09T11:14:28.762739+00:00",
+  "updated_at": "2026-12-10T02:57:57.453828+00:00",
   "source_count": 19,
   "success_count": 19,
   "articles": [
     {
+      "id": "2c5515162aa63fc72d87",
+      "title": "0.177.0-alpha.4",
+      "summary": "Release 0.177.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-10T02:44:29+00:00"
+    },
+    {
+      "id": "d8bf73cef72f4d5f5b37",
+      "title": "Release v0.75.0-nightly.20261210.g35ffa2f5c",
+      "summary": "What's Changed chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in #30695 Changelog for v0.74.0-preview.0 by @gemini-cli-robot in #30693 Changelog for v0.73.0 by @gemini-cli-robot in #30694 fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in #30713 fix(core,cli)",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-10T01:25:41+00:00"
+    },
+    {
+      "id": "f85627619834ce689027",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running bot",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "source": "Simon Willison",
+      "category": "大模型",
+      "published": "2026-12-09T23:56:27+00:00"
+    },
+    {
+      "id": "05efa4d4d0c6aa960a19",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-09T22:58:54+00:00"
+    },
+    {
+      "id": "630bf434011006ccbf00",
+      "title": "datasette-llama-server 0.1a0",
+      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-09T22:49:53+00:00"
+    },
+    {
+      "id": "e472e806ce2378d49626",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "source": "Google AI",
+      "category": "AI Agent",
+      "published": "2026-12-09T22:30:00+00:00"
+    },
+    {
+      "id": "d07834eb3d561c9210d3",
+      "title": "How much water and electricity does AI use?",
+      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 184 # Comments: 233",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-09T21:02:22+00:00"
+    },
+    {
+      "id": "15539c2ee3193b40df50",
+      "title": "0.176.0-alpha.10.1",
+      "summary": "Release 0.176.0-alpha.10.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-09T20:35:46+00:00"
+    },
+    {
+      "id": "4c4af2f7b88d62ce61c9",
+      "title": "v2.1.341",
+      "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode Fixed plugins and skills from your cl",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-12-09T20:25:55+00:00"
+    },
+    {
+      "id": "81e6693c676a9eb28b58",
+      "title": "0.177.0-alpha.3",
+      "summary": "Release 0.177.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-09T20:19:12+00:00"
+    },
+    {
+      "id": "28093f77227eb7cb7696",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "summary": "",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-09T19:14:53+00:00"
+    },
+    {
+      "id": "9aaa3714ce73d7126d38",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-09T18:00:00+00:00"
+    },
+    {
+      "id": "165bd755a4e2d7c94508",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-09T17:59:42+00:00"
+    },
+    {
+      "id": "afce53640cc55b89a21a",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-09T17:59:36+00:00"
+    },
+    {
+      "id": "43db9794c5546acd7bc5",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
+      "category": "AI Agent",
+      "published": "2026-12-09T17:04:49+00:00"
+    },
+    {
+      "id": "ab54aee8fed58cfbedbc",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "source": "Google AI",
+      "category": "AI 产品",
+      "published": "2026-12-09T17:00:00+00:00"
+    },
+    {
+      "id": "8e6b1c07d0ac437b5810",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "category": "AI Agent",
+      "published": "2026-12-09T16:00:00+00:00"
+    },
+    {
+      "id": "497d41928df5ae758d2a",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “Wha",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-09T14:54:05+00:00"
+    },
+    {
+      "id": "07e4160356fedc438592",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "summary": "Article URL: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50823054 Points: 117 # Comments: 169",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-09T14:33:33+00:00"
+    },
+    {
+      "id": "073e224170b6887666a4",
+      "title": "Why are we taking AI executives seriously?",
+      "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? ",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-09T14:23:33+00:00"
+    },
+    {
+      "id": "91729c473959e560c168",
+      "title": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-09T14:22:13+00:00"
+    },
+    {
       "id": "93f7cd2854090c3d457f",
-      "title": "rust-v0.177.0-alpha.2",
+      "title": "0.177.0-alpha.2",
       "summary": "Release 0.177.0-alpha.2",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
-      "published": "2026-12-09T10:47:36+00:00"
+      "published": "2026-12-09T12:09:32+00:00"
     },
     {
       "id": "10a8066c7528079ccf49",
@@ -1012,6 +1201,24 @@
       "published": "2026-12-09T01:13:21+00:00"
     },
     {
+      "id": "1a9b2a6c5f815a8079ee",
+      "title": "AI made me quit my developer career",
+      "summary": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ Comments URL: https://news.ycombinator.com/item?id=50816789 Points: 113 # Comments: 126",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-09T00:33:18+00:00"
+    },
+    {
+      "id": "39b148bd8d8c41677030",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
       "id": "a5f4f3db4ff7b76ef49a",
       "title": "The Datasette JSON API (Datasette Advent Day 8)",
       "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json ",
@@ -1140,7 +1347,7 @@
     {
       "id": "939a906a9d0526a9531c",
       "title": "I am curious about the anti-AI motivations",
-      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 177 # Comments: 383",
+      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 492 # Comments: 1261",
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1158,7 +1365,7 @@
     {
       "id": "c4edf539eef4135c7c6a",
       "title": "State of AI, 2026",
-      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 480 # Comments: 164",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 612 # Comments: 196",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2328,7 +2535,7 @@
     {
       "id": "164d5225bb569c4d0071",
       "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "summary": "Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 118 # Comments: 80",
+      "summary": "Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 119 # Comments: 80",
       "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2598,7 +2805,7 @@
     {
       "id": "dd70f690ead13d2839a9",
       "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 263 # Comments: 106",
+      "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 264 # Comments: 106",
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3577,6 +3784,15 @@
       "published": "2026-12-07T04:32:22+00:00"
     },
     {
+      "id": "994db43a601690db60cc",
+      "title": "Datasette release notes to Markdown",
+      "summary": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdo",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-07T02:22:36+00:00"
+    },
+    {
       "id": "b9448a852a08380d6245",
       "title": "0.176.0-alpha.29",
       "summary": "Release 0.176.0-alpha.29",
@@ -3642,7 +3858,7 @@
     {
       "id": "7f1bf5dc9e1fb48ed829",
       "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 479 # Comments: 500",
+      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 480 # Comments: 502",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3723,7 +3939,7 @@
     {
       "id": "e2b0e5e39def02297bf0",
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 206 # Comments: 95",
+      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 206 # Comments: 96",
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3948,7 +4164,7 @@
     {
       "id": "98356b0beb3c783ee027",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 1006 # Comments: 680",
+      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 1007 # Comments: 680",
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -4029,7 +4245,7 @@
     {
       "id": "9142a8f6b9d8e5137e4a",
       "title": "Intellectual Debt After Generative AI",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 740 # Comments: 499",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 745 # Comments: 499",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -5298,7 +5514,7 @@
     {
       "id": "b4caaa5207b305ad955e",
       "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 550 # Comments: 468",
+      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 550 # Comments: 469",
       "url": "https://ai-killchain.airwars.org/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13284,222 +13500,6 @@
       "summary": "arXiv:2611.27301v1 Announce Type: new Abstract: Clinical AI evaluations are vulnerable to observation bias embedded in routine medical documentation, which captures only what clinicians notice, test, and record rather than a complete clinical picture. As this evidence travels into publications and reference knowledge graphs, crucial disti",
       "url": "https://arxiv.org/abs/2611.27301",
       "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "f2337069a1e7bf91e4ef",
-      "title": "Do Language Models Know Which Words Steer Their Reasoning?",
-      "summary": "arXiv:2611.27317v1 Announce Type: new Abstract: While chain-of-thought (CoT) prompting elicits intermediate reasoning steps from language models, it is unclear which words in the context actually steer the CoT. We identify Phantom Context Influence (PCI): language models are disproportionately steered by semantically irrelevant context wo",
-      "url": "https://arxiv.org/abs/2611.27317",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "e86b0f581b1a2890c7f4",
-      "title": "On the loss landscape of the linear neural network: beyond critical points",
-      "summary": "arXiv:2611.26671v1 Announce Type: new Abstract: While the critical points of the loss landscape in linear neural networks have been extensively studied since the seminal work of Baldi \\& Hornik in the late 1980s, a description of this landscape at an intermediate or global scale is still lacking. Such a characterization is crucial, partic",
-      "url": "https://arxiv.org/abs/2611.26671",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "2d34d4aaf55952d0c2e4",
-      "title": "Parasite Features: Causal Abstraction Through Spurious Pathways",
-      "summary": "arXiv:2611.26711v1 Announce Type: new Abstract: Causal Abstraction defines a notion of \\emph{equivalence} between a neural network and an algorithm, thus serving as a powerful framework for mechanistic interpretability. In this paper, however, we show the existence of a class of \\emph{spurious features} which straightforwardly pass such e",
-      "url": "https://arxiv.org/abs/2611.26711",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "5dba2522f497bb7d4884",
-      "title": "Cross-Attack Robust Aggregation for Federated Learning",
-      "summary": "arXiv:2611.26731v1 Announce Type: new Abstract: Federated learning (FL) lets resource-constrained IoT and edge devices train a shared model without exchanging raw data, but compromised or faulty devices can poison the global model. Existing robust aggregators each fail in some regime: naive averaging (FedAvg) collapses under high-magnitud",
-      "url": "https://arxiv.org/abs/2611.26731",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "926e26dc5cb08537ef9d",
-      "title": "Depth-Linked Residual Tokens for Multimodal Retrieval and Generation",
-      "summary": "arXiv:2611.26752v1 Announce Type: new Abstract: Iterative architectures such as looped language models improve parameter efficiency and reasoning capacity of transformers, yet their sequential backbone iterations introduce substantial computational latency. Conversely, parallelizable learnable special tokens (such as the register tokens i",
-      "url": "https://arxiv.org/abs/2611.26752",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "2e342284bb785fd012a0",
-      "title": "Who Should Verify? Reviewer Selection with Partial Information and Outcome Audits",
-      "summary": "arXiv:2611.26770v1 Announce Type: new Abstract: Selecting an AI reviewer requires evidence about what it does after reading a draft. On a fixed batch of items, a team can keep the original answers or adopt one reviewer's answers throughout. We ask how much it costs to certify that the chosen procedure falls at most a specified number of c",
-      "url": "https://arxiv.org/abs/2611.26770",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "0da08403671b33ab19b8",
-      "title": "Don't Discard Your Rollouts: Reusing Teacher RL Traces for Student Distillation",
-      "summary": "arXiv:2611.26803v1 Announce Type: new Abstract: RL post-training methods such as PPO and GRPO are computationally expensive, with substantial resources devoted to sampling rollouts, which contain multiple completions per prompt along with their respective rewards. Canonical distillation, however, discards these traces and uses more comput",
-      "url": "https://arxiv.org/abs/2611.26803",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "f33aa1721d8523250bd3",
-      "title": "LEAN: Library-Based Adaptation for Asynchronous, Federated Fine-Tuning",
-      "summary": "arXiv:2611.26805v1 Announce Type: new Abstract: Federated fine-tuning of foundation models with low-rank adapters (LoRA) is typically reconciled by averaging locally trained adapters. In cross-device settings, where participants hold heterogeneous data and join or leave asynchronously, averaging is poorly suited: locally trained adapters ",
-      "url": "https://arxiv.org/abs/2611.26805",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "786be66b40eae8b10b9b",
-      "title": "NitroGen: Observations on the Action Dynamics, Visual Instruction Following, and Spatial Exploration",
-      "summary": "arXiv:2611.26807v1 Announce Type: new Abstract: NitroGen is an open vision-action foundation model for game control. It is trained by behavior cloning on online gameplay videos. In this paper, we study the frozen controller in Hollow Knight and Trackmania as examples along three dimensions: action adaptation, visual instruction following,",
-      "url": "https://arxiv.org/abs/2611.26807",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "54884a326c33bf0566cb",
-      "title": "Realistic Robustness Evaluation of Tabular Data Driven Models",
-      "summary": "arXiv:2611.26818v1 Announce Type: new Abstract: The increasing adoption of Machine Learning (ML) models in high-stakes applications has raised critical concerns regarding their robustness against adversarial attacks. While extensive research has focused on adversarial example generation in image and text domains, the study of such example",
-      "url": "https://arxiv.org/abs/2611.26818",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "8a61f0df2a3d4fb5d5ec",
-      "title": "Graph-XGB: A Hybrid GNN Framework for Outdoor-to-Indoor 5G Signal Reconstruction via Aerial-Only UAV RF Sensing",
-      "summary": "arXiv:2611.26828v1 Announce Type: new Abstract: Delivering robust In-Building Coverage (IBC) is critically impeded by severe Outdoor-to-Indoor (O2I) attenuation, a constraint that intensifies as deployments move from 5G mid-band towards mmWave and prospective 6G sub-THz carriers, where losses of 60-80 dB have been reported across modern b",
-      "url": "https://arxiv.org/abs/2611.26828",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "5c7030e0bb6402b18af4",
-      "title": "A Sparsity Analysis of Traffic Forecasting Architectures: How Much Missing Data is Too Much?",
-      "summary": "arXiv:2611.26847v1 Announce Type: new Abstract: Traffic forecasting models are typically evaluated under ideal conditions with complete data. This evaluation does not reflect the frequent sensor failures and communication outages common in real-world deployments. This paper presents a comprehensive analysis of multivariate traffic predict",
-      "url": "https://arxiv.org/abs/2611.26847",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "227b4bc8f8f61cbda0b3",
-      "title": "Self-Supervised Learning with Recursive Quadrature Filters for Neural Time Series",
-      "summary": "arXiv:2611.26856v1 Announce Type: new Abstract: We develop self-supervised methods for training Recursive Quadrature Filter (RQF) encoders on unlabeled time series. RQFs are biologically motivated, complex-valued temporal filters that form a special class of diagonal state-space models (SSMs). Each RQF acts as a band-pass filter whose sel",
-      "url": "https://arxiv.org/abs/2611.26856",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "a3e0bef82b0da5091e41",
-      "title": "Multi-Tier Edge Triage: Optimizing Latency for Safe Clinical Agents",
-      "summary": "arXiv:2611.26914v1 Announce Type: new Abstract: Deploying generative AI agents in enterprise clinical workflows requires enforcing multi-dimensional safety and compliance policies--preventing HIPAA Protected Health Information (PHI) exposure, maintaining clinical scope-of-practice boundaries, ensuring patient-appropriate reading comprehen",
-      "url": "https://arxiv.org/abs/2611.26914",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "3be939557185dbe117fa",
-      "title": "Large Reported CHB-MIT Adaptation Gains Disappear with Pretrained Encoders and Matched Probes",
-      "summary": "arXiv:2611.26929v1 Announce Type: new Abstract: Dani and Liebe (2026) (DL) report that adapting the final encoder block of BIOT and CBraMod with self-supervised learning (SSL) improves CHB-MIT seizure-detection ROC-AUC by 36.2 and 29.5 points over linear probing. We investigate these results with their released code and an independent pip",
-      "url": "https://arxiv.org/abs/2611.26929",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "9348d0aa56cbf139fc15",
-      "title": "Improving the Optimisation Landscape for Particle Mixtures",
-      "summary": "arXiv:2611.26931v1 Announce Type: new Abstract: Several methods in statistics and machine learning represent a predictive distribution as an equally weighted mixture of models, or particles, trained via the mixture predictive likelihood. However, we prove that the mixture predictive likelihood is poorly suited to gradient-based optimisati",
-      "url": "https://arxiv.org/abs/2611.26931",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "41be3fc9b0e2c0e72998",
-      "title": "CENTRY: A Probabilistic Latent-State Model for Continual AI Risk Estimation, Monitoring, and Regulation",
-      "summary": "arXiv:2611.26940v1 Announce Type: new Abstract: Artificial Intelligence (AI) systems are increasingly deployed in safety-critical applications, yet existing AI safety frameworks primarily define, categorize, or govern AI risk rather than proposing implementable models and methods for continually estimating, monitoring, and regulating risk",
-      "url": "https://arxiv.org/abs/2611.26940",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "b400c13287f034cd11d6",
-      "title": "Affine-Image Propagation for Tight and Scalable Neural Network Verification",
-      "summary": "arXiv:2611.26978v1 Announce Type: new Abstract: While bound propagation methods are highly effective for certifying neural networks against $\\ell_{\\infty}$ adversaries, tight and scalable verification for $\\ell_{2}$ adversaries remains a significant open challenge. Existing methods incur geometric loss by enclosing preactivation sets in e",
-      "url": "https://arxiv.org/abs/2611.26978",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "588033e9e92145b8173f",
-      "title": "Distributional Algebro-Geometric Persistence (dAGP): Wasserstein-Stable Polynomial-Relation Signatures",
-      "summary": "arXiv:2611.26986v1 Announce Type: new Abstract: A circle and a quartic superellipse have the same homology, but their defining equations have degrees two and four, respectively. We study this algebraic distinction for point-cloud distributions. For a probability measure $\\mu$ on $\\Omega=[-1,1]^d$ and an orthonormal polynomial feature map ",
-      "url": "https://arxiv.org/abs/2611.26986",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "a93de79137ce702f056f",
-      "title": "JevRisk: Zero-Shot Financial Risk Assessment with a Language Decision Model",
-      "summary": "arXiv:2611.26999v1 Announce Type: new Abstract: Banks must monitor every customer's financial risk, such as money laundering and credit default, by interpreting financial activity in the context of the customer's profile. Existing risk monitoring systems of banks are mostly based on expert-designed risk indicators, which apply predefined ",
-      "url": "https://arxiv.org/abs/2611.26999",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "02858dc8e619680a30e6",
-      "title": "Fair Property Tax: Reducing Regressivity in Machine-Learning Valuation",
-      "summary": "arXiv:2611.27009v1 Announce Type: new Abstract: Advanced machine-learning models are increasingly used for property valuation in tax assessment. Although these models can achieve high predictive accuracy, they may systematically assign higher valuation-to-sale ratios to lower-priced properties, a pattern known as regressivity. In collabor",
-      "url": "https://arxiv.org/abs/2611.27009",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "3cc683235e413b58b8cf",
-      "title": "Ruby: State-of-the-Art Potency Prediction across Discovery Regimes Using Learned Structural Representations",
-      "summary": "arXiv:2611.27015v1 Announce Type: new Abstract: Small-molecule drug discovery proceeds through repeated design-make-test-analyze cycles. The goal is often to maximize potency while keeping other properties within the ranges required for a viable therapeutic candidate. Compound prioritization places different demands on computational metho",
-      "url": "https://arxiv.org/abs/2611.27015",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "9a13872f784d510ba119",
-      "title": "Toward a digital twin of the ICU patient: Forecasting and treatment response in a generative event model",
-      "summary": "arXiv:2611.27028v1 Announce Type: new Abstract: A digital twin of a patient in intensive care would forecast the patient's course and what a treatment would change. Generative event models, trained to continue a patient's electronic health record (EHR), have been proposed as a path toward such twins. We trained TWICE, a 79M-parameter deco",
-      "url": "https://arxiv.org/abs/2611.27028",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "947a970e4d26ea9ccc36",
-      "title": "Mind World Models: Joint Learning of Motor EEG Representations and Action-Conditioned World Dynamics",
-      "summary": "arXiv:2611.27029v1 Announce Type: new Abstract: Motor decoding from electroencephalography (EEG) supports non-invasive brain-computer interfaces, yet existing methods either rely on costly cue-based trials and coarse categorical labels or use pretraining objectives that do not directly capture how movement unfolds, limiting their ability ",
-      "url": "https://arxiv.org/abs/2611.27029",
-      "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-11-23T05:00:00+00:00"
     }
