@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T05:50:14.790296+00:00",
+  "updated_at": "2026-12-12T05:51:58.065384+00:00",
   "source_count": 19,
-  "success_count": 19,
+  "success_count": 17,
   "articles": [
     {
       "id": "d694c57577fcfe2a122a",
@@ -10,7 +10,7 @@
       "url": "https://arxiv.org/abs/2612.15599",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "26e0fb1bc850cab18e7c",
@@ -19,7 +19,7 @@
       "url": "https://arxiv.org/abs/2612.15625",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "0198cb09b7696d6cb3a8",
@@ -28,7 +28,7 @@
       "url": "https://arxiv.org/abs/2612.15631",
       "source": "arXiv AI",
       "category": "大模型",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "e51dd392bf7157422553",
@@ -37,7 +37,7 @@
       "url": "https://arxiv.org/abs/2612.15677",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "6db81dfc3c23b9b72c6e",
@@ -46,7 +46,7 @@
       "url": "https://arxiv.org/abs/2612.15697",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "1709f7cdd58c68e12f82",
@@ -55,7 +55,7 @@
       "url": "https://arxiv.org/abs/2612.15820",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "79b37b86ad325ea05412",
@@ -64,7 +64,7 @@
       "url": "https://arxiv.org/abs/2612.15841",
       "source": "arXiv AI",
       "category": "大模型",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "de8efe58d9471f50bab1",
@@ -73,7 +73,7 @@
       "url": "https://arxiv.org/abs/2612.15861",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "b6d64a5c4d9041327190",
@@ -82,7 +82,7 @@
       "url": "https://arxiv.org/abs/2612.15896",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "63d5de625311bff1fe70",
@@ -91,7 +91,7 @@
       "url": "https://arxiv.org/abs/2612.15898",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "1a6b2f17cabfeebd57b0",
@@ -100,7 +100,7 @@
       "url": "https://arxiv.org/abs/2612.15908",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "47c38023da19176e54bd",
@@ -109,7 +109,7 @@
       "url": "https://arxiv.org/abs/2612.15929",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "c5eb282fa146b7548fbe",
@@ -118,7 +118,7 @@
       "url": "https://arxiv.org/abs/2612.15956",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "7f9366a0d77bfebd54fb",
@@ -127,7 +127,7 @@
       "url": "https://arxiv.org/abs/2612.15968",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "4a78a4154222df66d88b",
@@ -136,7 +136,7 @@
       "url": "https://arxiv.org/abs/2612.15994",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "23e0d250947f467ff7de",
@@ -145,7 +145,7 @@
       "url": "https://arxiv.org/abs/2612.16069",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "7e224fc29465aec31559",
@@ -154,7 +154,7 @@
       "url": "https://arxiv.org/abs/2612.16090",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "5f0a0a5eda4b5ef6a770",
@@ -163,7 +163,7 @@
       "url": "https://arxiv.org/abs/2612.16098",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "865d44fa4f3ed5c535dc",
@@ -172,7 +172,7 @@
       "url": "https://arxiv.org/abs/2612.16120",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "7971dc8b9f539e7e692d",
@@ -181,7 +181,7 @@
       "url": "https://arxiv.org/abs/2612.16149",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "233ce78ccc2d066dcf52",
@@ -190,7 +190,7 @@
       "url": "https://arxiv.org/abs/2612.16191",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "f850e31db74230f5c93f",
@@ -199,7 +199,7 @@
       "url": "https://arxiv.org/abs/2612.16233",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "8518950f67843aab5d08",
@@ -208,7 +208,7 @@
       "url": "https://arxiv.org/abs/2612.16238",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "f4fe20fae1290a76d9e6",
@@ -217,7 +217,7 @@
       "url": "https://arxiv.org/abs/2612.16239",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "d8477c83b8254588b147",
@@ -226,7 +226,7 @@
       "url": "https://arxiv.org/abs/2612.16328",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "7eb0fe070484f4ab1aca",
@@ -235,7 +235,7 @@
       "url": "https://arxiv.org/abs/2612.16343",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "51f56d049f1d69ad2e64",
@@ -244,7 +244,7 @@
       "url": "https://arxiv.org/abs/2612.16370",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "3e79fc3c6de21e592e3d",
@@ -253,7 +253,7 @@
       "url": "https://arxiv.org/abs/2612.16400",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "e948a403c7527b80c0e7",
@@ -262,7 +262,7 @@
       "url": "https://arxiv.org/abs/2612.16401",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "a86ef29e76c1406611d2",
@@ -271,7 +271,7 @@
       "url": "https://arxiv.org/abs/2612.16477",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "f3067497edc6439e4a69",
@@ -280,7 +280,7 @@
       "url": "https://arxiv.org/abs/2612.16489",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "dba0c52102a9eff08c64",
@@ -289,7 +289,7 @@
       "url": "https://arxiv.org/abs/2612.16502",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "ac4f0d91877d89d88934",
@@ -298,7 +298,7 @@
       "url": "https://arxiv.org/abs/2612.16509",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "392001e83bd3c0f25e67",
@@ -307,7 +307,7 @@
       "url": "https://arxiv.org/abs/2612.16540",
       "source": "arXiv AI",
       "category": "研究论文",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
     },
     {
       "id": "980ef2c1c7d144ee4df6",
@@ -316,7 +316,178 @@
       "url": "https://arxiv.org/abs/2612.16560",
       "source": "arXiv AI",
       "category": "大模型",
-      "published": "2026-12-11T05:00:00+00:00"
+      "published": "2026-12-12T05:00:00+00:00"
+    },
+    {
+      "id": "e82805147d56250b042c",
+      "title": "Release v0.75.0-nightly.20261212.g2ecf9dce4",
+      "summary": "What's Changed fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in #30731 fix(core): recognize symlinked agent markdown files by @duvanka-prasad in #30722 fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in #30750 fix(core,cli): valida",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-12T01:16:46+00:00"
+    },
+    {
+      "id": "3767ebdca3f4fd606b15",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your ",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-11T23:52:35+00:00"
+    },
+    {
+      "id": "b60e189355bbb40e5de7",
+      "title": "0.177.3",
+      "summary": "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. ( #67276 ) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-11T23:28:18+00:00"
+    },
+    {
+      "id": "7ffe01c610ece69a8581",
+      "title": "GPT-6.3 Astra",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahea",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "source": "Simon Willison",
+      "category": "大模型",
+      "published": "2026-12-11T22:30:41+00:00"
+    },
+    {
+      "id": "da23a289cd1123f4c878",
+      "title": "datasette-graphql 3.2a0",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-11T21:16:05+00:00"
+    },
+    {
+      "id": "2e704767775667bc5bfc",
+      "title": "v2.1.346",
+      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMPTS , which puts cust",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-12-11T19:54:56+00:00"
+    },
+    {
+      "id": "f810fa430d5859888031",
+      "title": "rust-v0.177.2",
+      "summary": "Release 0.177.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-11T19:32:44+00:00"
+    },
+    {
+      "id": "c530ccf1893932c2fbed",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "id": "fb5d9aea37053c8c60b6",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-11T18:23:07+00:00"
+    },
+    {
+      "id": "5333c8c95fdbd25eedf1",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "summary": "Health & Bioscience",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+      "source": "Google Research",
+      "category": "研究论文",
+      "published": "2026-12-11T17:00:02+00:00"
+    },
+    {
+      "id": "e27a1dbbe2b6f08aae19",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-11T16:12:47+00:00"
+    },
+    {
+      "id": "29b2d71d44b83ec13ee6",
+      "title": "Ask HN: Technical books for learning AI?",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 171 # Comments: 87",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-11T15:57:15+00:00"
+    },
+    {
+      "id": "7ca95df875c0ffa18ab1",
+      "title": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source": "Google DeepMind",
+      "category": "大模型",
+      "published": "2026-12-11T14:59:34+00:00"
+    },
+    {
+      "id": "88ab0d834e140996004a",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 122 # Comments: 107",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-11T09:13:04+00:00"
+    },
+    {
+      "id": "aadd54951392e42a09d7",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 941 # Comments: 180",
+      "url": "https://openface.co/",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-11T08:57:01+00:00"
+    },
+    {
+      "id": "662f458f4b052a7a3988",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-11T08:30:19+00:00"
+    },
+    {
+      "id": "610a1ab6131342ac85d2",
+      "title": "How to make real pixel art games with AI",
+      "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 241 # Comments: 165",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-11T06:19:26+00:00"
+    },
+    {
+      "id": "f298ad4f7ea3ce8235ed",
+      "title": "0.177.1",
+      "summary": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-11T05:55:21+00:00"
+    },
+    {
+      "id": "ecd1b873a8d97f04ef36",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1113 # Comments: 195",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-11T05:00:21+00:00"
     },
     {
       "id": "68b700eb418103b90727",
@@ -968,21 +1139,12 @@
     },
     {
       "id": "ff5432ff1ab8b4d6e5cd",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 316 # Comments: 133",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 939 # Comments: 482",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "Hacker News AI",
       "category": "AI 产品",
       "published": "2026-12-11T02:39:54+00:00"
-    },
-    {
-      "id": "f298ad4f7ea3ce8235ed",
-      "title": "rust-v0.177.1",
-      "summary": "Release 0.177.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-12-11T02:33:28+00:00"
     },
     {
       "id": "a180b58704452dd2719e",
@@ -1012,6 +1174,15 @@
       "published": "2026-12-11T00:33:58+00:00"
     },
     {
+      "id": "d613713582a82efc6b15",
+      "title": "Artex: AI autonomous penetration testing system",
+      "summary": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 201 # Comments: 77",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-11T00:31:36+00:00"
+    },
+    {
       "id": "026658632cfbc01648df",
       "title": "0.178.0-alpha.2",
       "summary": "Release 0.178.0-alpha.2",
@@ -1019,6 +1190,33 @@
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
       "published": "2026-12-11T00:03:17+00:00"
+    },
+    {
+      "id": "e81222d1930030d56abf",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "3b891474f1ec041d53fe",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "5232e4b68b587092bc7d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-11T00:00:00+00:00"
     },
     {
       "id": "e435c0fed7478319e099",
@@ -1095,7 +1293,7 @@
     {
       "id": "20fc6456c4f7302da2a4",
       "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-      "summary": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 192 # Comments: 178",
+      "summary": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 213 # Comments: 196",
       "url": "https://twitter.com/superalesha/status/2130956967006908910",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1113,7 +1311,7 @@
     {
       "id": "fce18f3b363b3f8cf6fe",
       "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-      "summary": "Article URL: https://www.youtube.com/watch?v=claxN4oxDuY Comments URL: https://news.ycombinator.com/item?id=50841671 Points: 119 # Comments: 86",
+      "summary": "Article URL: https://www.youtube.com/watch?v=claxN4oxDuY Comments URL: https://news.ycombinator.com/item?id=50841671 Points: 127 # Comments: 88",
       "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1203,7 +1401,7 @@
     {
       "id": "5f1adc66dece4c1e6110",
       "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombinator.com/item?id=50840177 Points: 135 # Co",
+      "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombinator.com/item?id=50840177 Points: 152 # Co",
       "url": "https://news.ycombinator.com/item?id=50840177",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1329,7 +1527,7 @@
     {
       "id": "8f147ba9fed4a2f6276a",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 433 # Comments: 337",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 445 # Comments: 348",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1428,7 +1626,7 @@
     {
       "id": "d07834eb3d561c9210d3",
       "title": "How much water and electricity does AI use?",
-      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 259 # Comments: 279",
+      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 264 # Comments: 283",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1536,7 +1734,7 @@
     {
       "id": "07e4160356fedc438592",
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-      "summary": "Article URL: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50823054 Points: 118 # Comments: 176",
+      "summary": "Article URL: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50823054 Points: 119 # Comments: 177",
       "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2571,7 +2769,7 @@
     {
       "id": "1a9b2a6c5f815a8079ee",
       "title": "AI made me quit my developer career",
-      "summary": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ Comments URL: https://news.ycombinator.com/item?id=50816789 Points: 120 # Comments: 146",
+      "summary": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ Comments URL: https://news.ycombinator.com/item?id=50816789 Points: 120 # Comments: 151",
       "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2715,7 +2913,7 @@
     {
       "id": "939a906a9d0526a9531c",
       "title": "I am curious about the anti-AI motivations",
-      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 519 # Comments: 1353",
+      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 524 # Comments: 1377",
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2733,7 +2931,7 @@
     {
       "id": "c4edf539eef4135c7c6a",
       "title": "State of AI, 2026",
-      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 629 # Comments: 200",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 632 # Comments: 202",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -4173,7 +4371,7 @@
     {
       "id": "dd70f690ead13d2839a9",
       "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 266 # Comments: 106",
+      "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 267 # Comments: 106",
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13303,204 +13501,6 @@
       "url": "https://arxiv.org/abs/2611.28857",
       "source": "arXiv NLP",
       "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "037e74e9f77c6168b163",
-      "title": "Thakaa at StanceEval-2026: Inference-Time Target Grounding for Arabic Stance Detection",
-      "summary": "arXiv:2611.28860v1 Announce Type: new Abstract: StanceEval-2026 tests Arabic stance classification under target shift, with evaluation targets absent from the labelled task data. We test two ways to supply target information at inference time. For Track 1, we retrieve eight labelled Women Driving demonstrations from the external ArabicSta",
-      "url": "https://arxiv.org/abs/2611.28860",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "e99d848e3bbb16f840e0",
-      "title": "Can Open LLMs Clear Sanctions-Screening Alerts? A Pre-registered Test on Public Sanctions Lists with Turkish Name Variants",
-      "summary": "arXiv:2611.28914v1 Announce Type: new Abstract: Sanctions screening raises name-based alerts that are mostly false positives, and level-1 analysts clear them by checking the customer's date of birth and name against a written policy. We test whether open-weight language models that a bank can run on its own premises can perform this level",
-      "url": "https://arxiv.org/abs/2611.28914",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "d518ce7d4f175fde687c",
-      "title": "Definition-Guided In-Context Learning for Zero-Shot Spoken Language Understanding",
-      "summary": "arXiv:2611.28929v1 Announce Type: new Abstract: Adapting spoken language understanding (SLU) systems to novel or revised label taxonomies conventionally requires additional labeled data and retraining, creating a bottleneck for real world deployment. While in-context learning with few-shot demonstrations offers an alternative, multi-modal",
-      "url": "https://arxiv.org/abs/2611.28929",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "2ace7849b94d77d7e496",
-      "title": "CANDOR: A Multilingual Provenance-Documented Corpus for Dysarthric Speech Research",
-      "summary": "arXiv:2611.28930v1 Announce Type: new Abstract: CANDOR assembles 61 corpora across 17 languages and five aetiological classes plus a mixed/other group. Its register counts 2,057 speakers classified as dysarthric and 19,538 healthy controls. The collection contains 4,469.7 hours of audio, including 1,178.8 hours in the dysarthric subset. C",
-      "url": "https://arxiv.org/abs/2611.28930",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "9936cfef39212e87054d",
-      "title": "When Rubrics Do Not Decide: Silent Value Completion in LLM Evaluation",
-      "summary": "arXiv:2611.28940v1 Announce Type: new Abstract: Multi-criterion LLM judges often evaluate responses without specifying how conflicting criteria resolve, leaving the winner undetermined even under exact criterion scores. Issuing a strict verdict without declaring the required trade-off premise constitutes silent value completion. We introd",
-      "url": "https://arxiv.org/abs/2611.28940",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "63cfe01ce70033d5fe36",
-      "title": "Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents",
-      "summary": "arXiv:2611.28947v1 Announce Type: new Abstract: Computer-use agents (CUAs) built on vision-language models are increasingly entrusted with long-horizon tasks in live desktop, web, and mobile environments, where the screen keeps changing on its own. However, current CUAs lack real-time situational awareness: they perceive the environment t",
-      "url": "https://arxiv.org/abs/2611.28947",
-      "source": "arXiv NLP",
-      "category": "AI Agent",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "3e2020b820ddfdf2f0ea",
-      "title": "EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition",
-      "summary": "arXiv:2611.28960v1 Announce Type: new Abstract: Multimodal Emotion Recognition (MER) involves detecting the underlying emotion behind each utterance within a conversation, which is essential for emotionally aware human-computer interaction. While omni-modal large language models (Omni-LLMs) demonstrate strong capability for MER by jointly",
-      "url": "https://arxiv.org/abs/2611.28960",
-      "source": "arXiv NLP",
-      "category": "大模型",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "2be7bc91219f105e1c5a",
-      "title": "NoHairCache: Calibrate-Once KV Cache Eviction with One Power-Law Exponent",
-      "summary": "arXiv:2611.29006v1 Announce Type: new Abstract: The decay exponent $\\alpha$ in KV-cache eviction is an intrinsic property of the model: calibrated once on a single corpus, it transfers directly across domains. Attention-based accumulation (H2O) and recency-based sliding windows (StreamingLLM) are two dominant eviction frameworks, often tr",
-      "url": "https://arxiv.org/abs/2611.29006",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "1cdf59f1ac445bbbc5e0",
-      "title": "SAMA: Training-Free Consensus Ridge Tracking for Camera-Based Heart Rate on Five Public Datasets",
-      "summary": "arXiv:2611.28185v1 Announce Type: new Abstract: Remote photoplethysmography (rPPG) is usually benchmarked by one heart rate per video, a figure that hides the short windows in which a tele-consultation would actually read the pulse. We present SAMA, a training-free estimator that (i) forms a quality-weighted consensus of POS and CHROM chr",
-      "url": "https://arxiv.org/abs/2611.28185",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "0e3d07fa06badaa4423f",
-      "title": "torchtsetlin: Fast, Interpretable Tsetlin Machines for PyTorch",
-      "summary": "arXiv:2611.28195v1 Announce Type: new Abstract: The Tsetlin machine learns propositional rules with teams of Tsetlin automata that are driven by reward and penalty rather than gradients, so its models are interpretable by construction and cheap to evaluate. Its software, however, consists of C and CUDA kernels behind scikit-learn-style wr",
-      "url": "https://arxiv.org/abs/2611.28195",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "2e38a12c5c074bb77324",
-      "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
-      "summary": "arXiv:2611.28197v1 Announce Type: new Abstract: Coding agents can translate 3D measurements into CAD geometry, but reconstructing engineering models for the built environment demands semantic interpretation and consistent construction constraints beyond surface fitting. We formulate scene-level Scan-to-BIM (Building Information Modeling) ",
-      "url": "https://arxiv.org/abs/2611.28197",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "4a7944a6b20a53a7738d",
-      "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
-      "summary": "arXiv:2611.28202v1 Announce Type: new Abstract: Multimodal foundation models can play video games well when the game waits for them, but often fail when it keeps running. We find that much of this gap lies in the harness, which decides what the model sees, what it remembers, and how its outputs become actions over time. Existing harnesses",
-      "url": "https://arxiv.org/abs/2611.28202",
-      "source": "arXiv AI",
-      "category": "大模型",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "f03f6c4a2d950efa045d",
-      "title": "FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling",
-      "summary": "arXiv:2611.28239v1 Announce Type: new Abstract: Advances in large language models (LLMs) have expanded their role in high-value productivity tasks, including financial analysis and modeling, while enabling models to play an increasingly active role in their own improvement. This motivates two complementary lines of inquiry: can financial ",
-      "url": "https://arxiv.org/abs/2611.28239",
-      "source": "arXiv AI",
-      "category": "大模型",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "5f8e1aab0c8b394effd3",
-      "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
-      "summary": "arXiv:2611.28244v1 Announce Type: new Abstract: Autoresearch agents, which autonomously design, run, and refine experiments, are accelerating scientific progress, particularly in AI research. However, existing agents rely on harnesses that combine multiple mechanisms, making it difficult to determine how individual components contribute t",
-      "url": "https://arxiv.org/abs/2611.28244",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "47de7298e5588893cca5",
-      "title": "A Nepali-Accented English Evaluation Dataset for Automatic Speech Recognition",
-      "summary": "arXiv:2611.28263v1 Announce Type: new Abstract: Automatic speech recognition (ASR) systems perform strongly on native-English benchmarks, yet their accuracy degrades sharply when the input speech comes from under represented non-native accents. Nepali-accented English is particularly under-served: existing resources either focus on native",
-      "url": "https://arxiv.org/abs/2611.28263",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "e9bf8f0517c6beaaef32",
-      "title": "Temporal Logic Tensor Networks: Foundations of Temporal Reasoning in Neural Networks",
-      "summary": "arXiv:2611.28277v1 Announce Type: new Abstract: In dynamic scenes---football matches, traffic streams, surgery, or assembly---actions unfold at fundamentally different time scales: in football, a kick happens in milliseconds, a possession lasts seconds, and complex events such as a successful pass followed by a goal combine multiple atomi",
-      "url": "https://arxiv.org/abs/2611.28277",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "70f1621b9f246cd8ce2a",
-      "title": "Specialized Large Language Models for Markovian Reasoning: Structural Cache Compression, Transition Pretraining, and Dual-Loop Transformers",
-      "summary": "arXiv:2611.28285v1 Announce Type: new Abstract: Standard autoregressive large language models attend to the growing history of generated tokens, making the key-value (KV) cache a central memory and throughput bottleneck in long-chain reasoning and multi-branch sampling. Yet an important class of reasoning problems is naturally first-order",
-      "url": "https://arxiv.org/abs/2611.28285",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "39c3277f0b4d3bffdec2",
-      "title": "Feedback-Driven Prompt Refinement for Educational AI: Affective Trajectory Estimation and Bloom's Taxonomy Classification",
-      "summary": "arXiv:2611.28293v1 Announce Type: new Abstract: Contribution: This study has shown that a shared prompt-refinement procedure, guided by distinct affective and cognitive feedback signals, can improve held-out reference agreement and multi-label classification while reducing affective-generation variability without executor parameter update",
-      "url": "https://arxiv.org/abs/2611.28293",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "f677991c207d8735ff4e",
-      "title": "GERF: A Token-Efficient Multimodal Retrieval Framework for Schema-Guided Scientific Information Extraction",
-      "summary": "arXiv:2611.28295v1 Announce Type: new Abstract: Scientific information extraction (IE) is a fundamental component of AI for Science, transforming experimental knowledge embedded in scientific literature into structured and traceable data for evidence synthesis, scientific database construction, and data-driven discovery. However, critical",
-      "url": "https://arxiv.org/abs/2611.28295",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "f75fae4b8e87b23d8071",
-      "title": "INSEP: Refusal-Direction Inseparability as a Defense Against Abliteration",
-      "summary": "arXiv:2611.28314v1 Announce Type: new Abstract: Abliteration is a widely used white-box attack against the safety alignment of large language models (LLMs). It elicits harmful behavior by estimating a refusal direction in the model's activation space and projecting that direction out of the residual-stream write-out matrices. We propose I",
-      "url": "https://arxiv.org/abs/2611.28314",
-      "source": "arXiv AI",
-      "category": "大模型",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "151e475c102d28324e18",
-      "title": "Selection Policies for Equal-Byte Mixed-Precision Quantization of Small Language Models",
-      "summary": "arXiv:2611.28318v1 Announce Type: new Abstract: Can changing which matrices receive 2, 4, or 8 bits improve a small language model without increasing its parameter storage? I compare two parent-selection rules in the same genetic algorithm: a binary-tournament variant and an Alternis-inspired rule. A separate baseline samples repaired ran",
-      "url": "https://arxiv.org/abs/2611.28318",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "5fdbb2793f333610459f",
-      "title": "MatHarness: Towards Long-Horizon Open-ended AutoResearch for Computational Materials Science",
-      "summary": "arXiv:2611.28324v1 Announce Type: new Abstract: Materials science research is a non-linear, long-horizon process. Existing scientific agents, however, largely rely on specific task execution or predefined workflows, rendering them brittle in open-ended settings. To bridge this gap, we present MatHarness, an agent harness designed for open",
-      "url": "https://arxiv.org/abs/2611.28324",
-      "source": "arXiv AI",
-      "category": "AI Agent",
       "published": "2026-11-24T05:00:00+00:00"
     }
   ]
