@@ -1,8 +1,71 @@
 {
-  "updated_at": "2026-12-12T05:51:58.065384+00:00",
+  "updated_at": "2026-12-13T04:21:34.992837+00:00",
   "source_count": 19,
   "success_count": 17,
   "articles": [
+    {
+      "id": "0576741ce87bead7f5c4",
+      "title": "Release v0.75.0-nightly.20261213.g2ecf9dce4",
+      "summary": "Full Changelog : v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-13T01:28:47+00:00"
+    },
+    {
+      "id": "115ec7a0cef8ca4ed03a",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does ",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-12T23:54:53+00:00"
+    },
+    {
+      "id": "24a6f104746736215ad3",
+      "title": "datasette-auth-atproto 0.1",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT P",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-12T23:35:39+00:00"
+    },
+    {
+      "id": "5beae0da5c6e386902ee",
+      "title": "0.177.4",
+      "summary": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-12T22:01:05+00:00"
+    },
+    {
+      "id": "4fe65cbc93b0ecf0b212",
+      "title": "0.178.0-alpha.5",
+      "summary": "Release 0.178.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-12T20:09:29+00:00"
+    },
+    {
+      "id": "e3b26e5322bd2d5c0417",
+      "title": "0.178.0-alpha.4",
+      "summary": "Release 0.178.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-12T17:37:39+00:00"
+    },
+    {
+      "id": "bfdcafdc453db8405ac3",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 711 # Comments: 200",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-12T06:09:21+00:00"
+    },
     {
       "id": "d694c57577fcfe2a122a",
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
@@ -420,7 +483,7 @@
     {
       "id": "29b2d71d44b83ec13ee6",
       "title": "Ask HN: Technical books for learning AI?",
-      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 171 # Comments: 87",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 355 # Comments: 143",
       "url": "https://news.ycombinator.com/item?id=50854831",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -438,7 +501,7 @@
     {
       "id": "88ab0d834e140996004a",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 122 # Comments: 107",
+      "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 125 # Comments: 110",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -447,7 +510,7 @@
     {
       "id": "aadd54951392e42a09d7",
       "title": "OpenFace – A permanent archive for open-source AI models",
-      "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 941 # Comments: 180",
+      "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 991 # Comments: 183",
       "url": "https://openface.co/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -465,7 +528,7 @@
     {
       "id": "610a1ab6131342ac85d2",
       "title": "How to make real pixel art games with AI",
-      "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 241 # Comments: 165",
+      "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 244 # Comments: 166",
       "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -483,7 +546,7 @@
     {
       "id": "ecd1b873a8d97f04ef36",
       "title": "Is your son an open source AI hacker?",
-      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1113 # Comments: 195",
+      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1147 # Comments: 200",
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1140,7 +1203,7 @@
     {
       "id": "ff5432ff1ab8b4d6e5cd",
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 939 # Comments: 482",
+      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 974 # Comments: 499",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1176,7 +1239,7 @@
     {
       "id": "d613713582a82efc6b15",
       "title": "Artex: AI autonomous penetration testing system",
-      "summary": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 201 # Comments: 77",
+      "summary": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 211 # Comments: 78",
       "url": "https://github.com/BaaRai/ARTEX",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1293,7 +1356,7 @@
     {
       "id": "20fc6456c4f7302da2a4",
       "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-      "summary": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 213 # Comments: 196",
+      "summary": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 217 # Comments: 197",
       "url": "https://twitter.com/superalesha/status/2130956967006908910",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1311,7 +1374,7 @@
     {
       "id": "fce18f3b363b3f8cf6fe",
       "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-      "summary": "Article URL: https://www.youtube.com/watch?v=claxN4oxDuY Comments URL: https://news.ycombinator.com/item?id=50841671 Points: 127 # Comments: 88",
+      "summary": "Article URL: https://www.youtube.com/watch?v=claxN4oxDuY Comments URL: https://news.ycombinator.com/item?id=50841671 Points: 128 # Comments: 88",
       "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1401,7 +1464,7 @@
     {
       "id": "5f1adc66dece4c1e6110",
       "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombinator.com/item?id=50840177 Points: 152 # Co",
+      "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombinator.com/item?id=50840177 Points: 154 # Co",
       "url": "https://news.ycombinator.com/item?id=50840177",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1527,7 +1590,7 @@
     {
       "id": "8f147ba9fed4a2f6276a",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 445 # Comments: 348",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 448 # Comments: 354",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1626,7 +1689,7 @@
     {
       "id": "d07834eb3d561c9210d3",
       "title": "How much water and electricity does AI use?",
-      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 264 # Comments: 283",
+      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 265 # Comments: 283",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1734,7 +1797,7 @@
     {
       "id": "07e4160356fedc438592",
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-      "summary": "Article URL: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50823054 Points: 119 # Comments: 177",
+      "summary": "Article URL: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50823054 Points: 119 # Comments: 178",
       "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2913,7 +2976,7 @@
     {
       "id": "939a906a9d0526a9531c",
       "title": "I am curious about the anti-AI motivations",
-      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 524 # Comments: 1377",
+      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 527 # Comments: 1384",
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2931,7 +2994,7 @@
     {
       "id": "c4edf539eef4135c7c6a",
       "title": "State of AI, 2026",
-      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 632 # Comments: 202",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 636 # Comments: 202",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13438,69 +13501,6 @@
       "url": "https://arxiv.org/abs/2611.28612",
       "source": "arXiv NLP",
       "category": "大模型",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "3d0eba047b1a339513ea",
-      "title": "Make Position Uninformative: Exchangeable Self-Distillation Flattens the Lost-in-the-Middle Curve",
-      "summary": "arXiv:2611.28638v1 Announce Type: new Abstract: Retrieval-augmented language models answer well when the relevant document comes first or last and poorly when it sits in the middle. Some fine-tuning recipes lift the middle by lowering the start. We show how training contexts teach positional bias. With a uniform answer slot and shuffled d",
-      "url": "https://arxiv.org/abs/2611.28638",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "1d8eec29f88146bd5578",
-      "title": "Legal Is Not Good: A Pre-Registered Benchmark of Low-Cost Language and Decision Models on a New Strategy Game",
-      "summary": "arXiv:2611.28713v1 Announce Type: new Abstract: Measure Before You Train argued that an agent's decisions should be measured against ground truth, under a protocol fixed in advance, before anyone trains or replaces the model behind them. We carry the method to a second, very different domain, a turn-based strategy game, and ask a delibera",
-      "url": "https://arxiv.org/abs/2611.28713",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "9a0580facb983972bff1",
-      "title": "KMed-31B Technical Report",
-      "summary": "arXiv:2611.28719v1 Announce Type: new Abstract: We present KMed-31B, a medical large language model post-trained from an open-weight model for on-premises deployment with limited hardware. Post-training a model for diverse medical tasks remains difficult, because improving one kind of task can lower performance on another. We attribute th",
-      "url": "https://arxiv.org/abs/2611.28719",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "fe6727bf216bf151e819",
-      "title": "Multimodal LLMs Know the Game but Assume the Real World",
-      "summary": "arXiv:2611.28745v1 Announce Type: new Abstract: Multimodal large language models can state the rules of a video game, but do they apply them when they only see the game? We introduce RuleCraft, 1,240 image questions over 155 Minecraft rules with outcomes verified in the game engine, each asked in text, on the image with the game named, an",
-      "url": "https://arxiv.org/abs/2611.28745",
-      "source": "arXiv NLP",
-      "category": "大模型",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "c2327989611cee911533",
-      "title": "The Humming Revachol: A Dialogue Network Analysis of Narrative Power in Disco Elysium",
-      "summary": "arXiv:2611.28812v1 Announce Type: new Abstract: This study applies social network analysis to the narrative RPG Disco Elysium to examine how narrative power is distributed among its characters. A directed, weighted character-mention network of 73 NPCs is constructed from the game's complete dialogue script, with characters identified and ",
-      "url": "https://arxiv.org/abs/2611.28812",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "b67f6c4f6e7252da4dd8",
-      "title": "Self-WSP: Can Language Models Improve Themselves Through Weight-Space Programming?",
-      "summary": "arXiv:2611.28833v1 Announce Type: new Abstract: Frontier language models can now read and edit the weights of a neural network much like code and thereby improve a small model, an approach known as Weight-Space Programming (WSP). We further explore applying WSP to a language model itself, which we call Self-WSP. Specifically, Qwen3.5-0.8B",
-      "url": "https://arxiv.org/abs/2611.28833",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "68e34ab04695706e34bb",
-      "title": "Thakaa at AlexandriaX-2026: Who Gets the Final Say? Assigning Output Authority in Dialectal Arabic Machine Translation and Error Detection",
-      "summary": "arXiv:2611.28857v1 Announce Type: new Abstract: We report first-place systems for all four evaluated AlexandriaX-2026 settings: both English-to-dialect translation tracks, cross-dialect translation, and translation-error detection. In unconstrained translation, our minimum Bayes risk (MBR) selection restricts output authority: four local ",
-      "url": "https://arxiv.org/abs/2611.28857",
-      "source": "arXiv NLP",
-      "category": "研究论文",
       "published": "2026-11-24T05:00:00+00:00"
     }
   ]
