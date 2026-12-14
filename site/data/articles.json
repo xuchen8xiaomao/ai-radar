@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-13T04:21:34.992837+00:00",
+  "updated_at": "2026-12-14T03:45:48.650476+00:00",
   "source_count": 19,
-  "success_count": 17,
+  "success_count": 15,
   "articles": [
+    {
+      "id": "3c3e63e184f13888c2a4",
+      "title": "Release v0.75.0-nightly.20261214.g1ae374fd5",
+      "summary": "What's Changed fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in #30748 Full Changelog : v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+      "source": "Gemini CLI Releases",
+      "category": "AI Agent",
+      "published": "2026-12-14T01:16:10+00:00"
+    },
+    {
+      "id": "c080168af43115891d8f",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a w",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-13T23:45:15+00:00"
+    },
+    {
+      "id": "36f69b9bba569b8009a0",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman s",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-13T22:16:51+00:00"
+    },
     {
       "id": "0576741ce87bead7f5c4",
       "title": "Release v0.75.0-nightly.20261213.g2ecf9dce4",
@@ -1687,15 +1714,6 @@
       "published": "2026-12-09T22:30:00+00:00"
     },
     {
-      "id": "d07834eb3d561c9210d3",
-      "title": "How much water and electricity does AI use?",
-      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 265 # Comments: 283",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-09T21:02:22+00:00"
-    },
-    {
       "id": "15539c2ee3193b40df50",
       "title": "0.176.0-alpha.10.1",
       "summary": "Release 0.176.0-alpha.10.1",
@@ -1829,6 +1847,15 @@
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
       "published": "2026-12-09T12:09:32+00:00"
+    },
+    {
+      "id": "d07834eb3d561c9210d3",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-09T09:00:00+00:00"
     },
     {
       "id": "10a8066c7528079ccf49",
@@ -13474,33 +13501,6 @@
       "url": "https://arxiv.org/abs/2611.28564",
       "source": "arXiv NLP",
       "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "431eaaa62ef71b446314",
-      "title": "Modeling Perceived Promptness in Simultaneous Interpreting from Quality, Structure, and Timing Signals",
-      "summary": "arXiv:2611.28566v1 Announce Type: new Abstract: Simultaneous interpreting requires interpreters to convey the source accurately while keeping pace with it in real time. Timing measures such as segment-onset delay capture part of this requirement, but may not fully reflect how professional evaluators judge promptness. We investigate whethe",
-      "url": "https://arxiv.org/abs/2611.28566",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "4cb19c63fc1a8dfc1823",
-      "title": "MedCoast: Semantic Abstraction of Reasoning Trajectories for Test-Time Biomedical Question Answering",
-      "summary": "arXiv:2611.28586v1 Announce Type: new Abstract: Biomedical question answering often requires multi-step reasoning under limited inference budgets. While test-time search methods such as Tree-of-Thought can improve reasoning performance, directly searching over free-form language is computationally expensive and highly redundant, as many r",
-      "url": "https://arxiv.org/abs/2611.28586",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-11-24T05:00:00+00:00"
-    },
-    {
-      "id": "b205dd90ea4d06a8e929",
-      "title": "Reducing Permutation Sensitivity in Multimodal Large Language Models via Shared Positions and Attention-Only Distillation",
-      "summary": "arXiv:2611.28612v1 Announce Type: new Abstract: In this paper, we conduct a systematic study on improving permutation robustness while preserving accuracy. First, we categorize permutation bias phenomena into four representative scenarios. Then, we take the multiple-choice question answering (MCQA) dataset as an example under text-option ",
-      "url": "https://arxiv.org/abs/2611.28612",
-      "source": "arXiv NLP",
-      "category": "大模型",
       "published": "2026-11-24T05:00:00+00:00"
     }
   ]
