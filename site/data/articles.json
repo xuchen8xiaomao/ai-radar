@@ -1,8 +1,170 @@
 {
-  "updated_at": "2026-12-16T05:55:15.375791+00:00",
+  "updated_at": "2026-12-16T21:00:33.740925+00:00",
   "source_count": 19,
   "success_count": 19,
   "articles": [
+    {
+      "id": "5721f67a5081697833db",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-16T20:36:31+00:00"
+    },
+    {
+      "id": "426d0015ac9915237d67",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "category": "大模型",
+      "published": "2026-12-16T20:03:38+00:00"
+    },
+    {
+      "id": "e3010c50a3fa0f6bb658",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediat",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-16T19:53:32+00:00"
+    },
+    {
+      "id": "6992a219ca332afb7fba",
+      "title": "v2.1.350",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-12-16T19:45:09+00:00"
+    },
+    {
+      "id": "a1e774bd9fee4b3c3351",
+      "title": "v2.1.349",
+      "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive term",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-12-16T18:15:07+00:00"
+    },
+    {
+      "id": "bb31b466909a0c8873e0",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techni",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T17:10:35+00:00"
+    },
+    {
+      "id": "653d71324fd85fc9536e",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-16T16:43:51+00:00"
+    },
+    {
+      "id": "07f52b38b49e41816b3e",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 165 # Comments: 158",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T16:24:50+00:00"
+    },
+    {
+      "id": "d1d50c1b2152b1e2c1b8",
+      "title": "AI undermines decades of research on effective problem solving",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 220 # Comments: 95",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T16:23:17+00:00"
+    },
+    {
+      "id": "137ac446390a37cd3bee",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 325 # Comments: 249",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T16:22:03+00:00"
+    },
+    {
+      "id": "4cebee8e00bfdb0d777c",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "source": "Google DeepMind",
+      "category": "大模型",
+      "published": "2026-12-16T16:00:35+00:00"
+    },
+    {
+      "id": "624afa75f327c5f9ad8d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "source": "Google AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "id": "f7f4a3d730b912835dfd",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 457 # Comments: 184",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T15:54:59+00:00"
+    },
+    {
+      "id": "c58100fb1a64f0b80ac8",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-16T14:00:00+00:00"
+    },
+    {
+      "id": "5f6f56d9fead80bc9709",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the ",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-16T13:30:00+00:00"
+    },
+    {
+      "id": "a89db8f6c16f0d6afa84",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increas",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-16T13:00:00+00:00"
+    },
+    {
+      "id": "b274f631b75044d1dbb7",
+      "title": "Hugging Face Memo Series",
+      "summary": "",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-16T12:20:44+00:00"
+    },
+    {
+      "id": "b81c1160125b8f8f57a0",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 555 # Comments: 332",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T11:02:32+00:00"
+    },
     {
       "id": "603302508d064f5ec378",
       "title": "datasette 1.0a49",
@@ -967,6 +1129,15 @@
       "published": "2026-12-16T05:00:00+00:00"
     },
     {
+      "id": "54c34293906ccea5624b",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 482 # Comments: 276",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T03:26:39+00:00"
+    },
+    {
       "id": "35451f8baa7bf512e12f",
       "title": "0.179.0-alpha.5",
       "summary": "Release 0.179.0-alpha.5",
@@ -983,6 +1154,33 @@
       "source": "Gemini CLI Releases",
       "category": "AI Agent",
       "published": "2026-12-16T01:12:04+00:00"
+    },
+    {
+      "id": "21f8014500f758da6189",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "b9e09e746230010f2793",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "620dd4cd8a62a45fc010",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-16T00:00:00+00:00"
     },
     {
       "id": "846835537df51a8025b3",
@@ -1032,7 +1230,7 @@
     {
       "id": "2216db65db911c610d52",
       "title": "AI was cheap until we couldn't work without it",
-      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 153 # Comments: 195",
+      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 371 # Comments: 424",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2247,7 +2445,7 @@
     {
       "id": "15dd2ae9f3a29928f99f",
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "summary": "Article URL: https://nu-mcp.nubank.com.br/?lang=en Comments URL: https://news.ycombinator.com/item?id=50899739 Points: 126 # Comments: 61",
+      "summary": "Article URL: https://nu-mcp.nubank.com.br/?lang=en Comments URL: https://news.ycombinator.com/item?id=50899739 Points: 131 # Comments: 64",
       "url": "https://nu-mcp.nubank.com.br/?lang=en",
       "source": "Hacker News AI",
       "category": "AI Agent",
@@ -2400,7 +2598,7 @@
     {
       "id": "68dc811e56235ea2042a",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 327 # Comments: 553",
+      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 334 # Comments: 576",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2562,7 +2760,7 @@
     {
       "id": "85dbfcb0f4a8a0032b12",
       "title": "AI is writing the equivalent of the public internet every 15 days",
-      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 452 # Comments: 295",
+      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 452 # Comments: 296",
       "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2571,7 +2769,7 @@
     {
       "id": "d5827ccf0e7b05c35956",
       "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 108 # Comments: 75",
+      "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 108 # Comments: 76",
       "url": "https://www.air.security/blog-posts/ai-hulud",
       "source": "Hacker News AI",
       "category": "AI Agent",
@@ -2616,7 +2814,7 @@
     {
       "id": "7b9eec91640a987a6aef",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 703 # Comments: 268",
+      "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 704 # Comments: 269",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2643,7 +2841,7 @@
     {
       "id": "bfdcafdc453db8405ac3",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 788 # Comments: 220",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 789 # Comments: 220",
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3075,7 +3273,7 @@
     {
       "id": "29b2d71d44b83ec13ee6",
       "title": "Ask HN: Technical books for learning AI?",
-      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 373 # Comments: 160",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 376 # Comments: 160",
       "url": "https://news.ycombinator.com/item?id=50854831",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13301,204 +13499,6 @@
       "title": "The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps",
       "summary": "arXiv:2611.35007v1 Announce Type: new Abstract: A latent world model for planning needs two properties: latent distances that smoothly track progress toward a goal (geometry), and task-relevant factors that remain decodable from the latent representation (content). Common approaches prevent representation collapse with a stop-gradient (SG",
       "url": "https://arxiv.org/abs/2611.35007",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "e31bd50b2f617a0f8c46",
-      "title": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
-      "summary": "arXiv:2611.35009v1 Announce Type: new Abstract: Time-series anomaly detection is increasingly evaluated under event- and range-aware protocols, yet most detectors---from classical statistical methods to deep models and recent time-series foundation models (TSFMs)---still share a common failure mode: their anomaly scores are often miscalib",
-      "url": "https://arxiv.org/abs/2611.35009",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "694716594e1efa59d6aa",
-      "title": "A Novel Hybrid Inference Scheme for Diffusion-Based AIGC Services in MEC Networks",
-      "summary": "arXiv:2611.35010v1 Announce Type: new Abstract: AI-Generated Content (AIGC) powered by Generative Diffusion Models (GDMs) is transforming content creation and driving significant advancements across various fields. With the advancement of Mobile Edge Computing (MEC) and model compression techniques, GDMs are increasingly being deployed on",
-      "url": "https://arxiv.org/abs/2611.35010",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "99b4aac29ae46d81a715",
-      "title": "One Model, Many Depths: Straightening Latent Trajectories for Post-Hoc Depth Reduction",
-      "summary": "arXiv:2611.35011v1 Announce Type: new Abstract: Stacked layers in a transformer can be read as steps of a discretized ODE acting on a latent state. In standard models, this latent trajectory is strongly curved, and pruning layers after training sharply degrades performance. We propose a trajectory-straightening regularizer that penalizes ",
-      "url": "https://arxiv.org/abs/2611.35011",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "bd619cc3d9ff4cccf546",
-      "title": "Absolute or squared shortfalls, or a likelihood? Fitting criteria for value-based sorting compared on small reference sets",
-      "summary": "arXiv:2611.35049v1 Announce Type: new Abstract: Given examples of assignments to categories, UTADIS (UTilit\\'es Additives DIScriminantes) derives an additive value function and cut-off points, minimising total absolute underachievement. We consider instead minimising total squared underachievement, or maximising a proportional odds likeli",
-      "url": "https://arxiv.org/abs/2611.35049",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "3e2f7d66bd2b56f23acd",
-      "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
-      "summary": "arXiv:2611.35051v1 Announce Type: new Abstract: Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one model-based component of that rule. A gate can reject wrong answers while changing which exa",
-      "url": "https://arxiv.org/abs/2611.35051",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "540f4b4ebccd700a2ce6",
-      "title": "Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena",
-      "summary": "arXiv:2611.35055v1 Announce Type: new Abstract: Triangle attention (TriAttn) and triangle multiplication (TriMul) are core operations in protein structure models, but their cubic scaling limits training and inference on large biomolecules. We introduce TriHyena, a gated FFT-based triangle mixer with O(L^2 logL) compute complexity. At sequ",
-      "url": "https://arxiv.org/abs/2611.35055",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "d83c1d4f157a35392f3a",
-      "title": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
-      "summary": "arXiv:2611.35059v1 Announce Type: new Abstract: Understanding how tennis players select their next shot is fundamental to characterizing their behavior during competitive matches. Each shot emerges from an evolving sequence of interactions, yet predicting a player's response from recorded match events remains challenging: the predictive v",
-      "url": "https://arxiv.org/abs/2611.35059",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "3c61c4cd67444fc8a367",
-      "title": "Hybrid Neural Network Training with Two-Dimensional Model-Based Subspace Search",
-      "summary": "arXiv:2611.35060v1 Announce Type: new Abstract: Training neural networks without derivatives is challenging because full-dimensional quadratic models require a number of coefficients that grows quadratically with the parameter dimension. We investigate 2D-MoSub, which constructs quadratic models in two-dimensional subspaces, as both a sta",
-      "url": "https://arxiv.org/abs/2611.35060",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "175851142e390efdbad2",
-      "title": "BRepJEPA: Predictive Self-Supervised Learning on Heterogeneous B-Rep Graphs",
-      "summary": "arXiv:2611.35067v1 Announce Type: new Abstract: We introduce BRepJEPA, the first joint-embedding predictive pretraining method for B-Reps. Unlike existing reconstruction-based methods for CAD, BRepJEPA predicts the latent representations of masked boundary loops, oriented edges, region boundaries, and faces from the rest of the solid. Our",
-      "url": "https://arxiv.org/abs/2611.35067",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "be6879bdd98caf514873",
-      "title": "How much does pretraining contamination help time series foundation models?",
-      "summary": "arXiv:2611.35071v1 Announce Type: new Abstract: Time series foundation models are judged by their zero-shot accuracy on benchmark data, but their pretraining corpora come from the same public archives as the benchmarks. A benchmark series may have been seen in training (direct leakage), or series closely related to it may have been (indir",
-      "url": "https://arxiv.org/abs/2611.35071",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "cb7fdbbec4df248af52c",
-      "title": "Beyond Clean Data: Robust Test-Time Adaptation on Noisy Time-Series Streams",
-      "summary": "arXiv:2611.35072v1 Announce Type: new Abstract: Test-time adaptation for time-series classification aims to address domain shifts at inference time using only streaming unlabeled target data. Although many time-series TTA methods have shown promise, some remain unstable under contaminated streaming conditions. However, existing time-serie",
-      "url": "https://arxiv.org/abs/2611.35072",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "a1a902bd42f944d3b45f",
-      "title": "Adelic Neural Network Architectures via Universal Approximation",
-      "summary": "arXiv:2611.35077v1 Announce Type: new Abstract: Real and $p$-adic spaces offer complementary inductive biases for machine learning: $\\mathbb{R}$ naturally represents smooth variations of magnitude, whereas the ultrametric tree structure of $\\mathbb{Q}_p$ naturally captures hierarchies and modular arithmetic. Combining both in a single neu",
-      "url": "https://arxiv.org/abs/2611.35077",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "4def9906d9660d774b1c",
-      "title": "Task Singular Vectors go Functional: Model Merging in the Data Metric",
-      "summary": "arXiv:2611.35082v1 Announce Type: new Abstract: Spectral model merging compresses task vectors and reduces interference by orthogonalizing their retained directions. Existing methods make both decisions in the Euclidean geometry of weight space, however, directions that are orthogonal in parameter space can still overlap in the activation",
-      "url": "https://arxiv.org/abs/2611.35082",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "f0f8c71a175fd958b3f4",
-      "title": "Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees",
-      "summary": "arXiv:2611.35088v1 Announce Type: new Abstract: As the applications of large language models (LLMs) expand to critical domains, their capacity for abstention becomes increasingly vital. Current methods treat abstention mostly as a single-turn problem, rather than a conversational one. This issue is of particular importance for securing LL",
-      "url": "https://arxiv.org/abs/2611.35088",
-      "source": "arXiv ML",
-      "category": "大模型",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "795739490483e711fbc1",
-      "title": "Shot-budgeted Gibbs objective function-based training for QAOA as a sampler",
-      "summary": "arXiv:2611.35118v1 Announce Type: new Abstract: An increasingly studied feature of the QAOA is its ability to serve as a sampler. Given a pragmatic shot budget K, the objective is to use QAOA to return with high probability at least one bitstring that improves upon a reference bitstring \"to beat\" obtained classically. From this perspectiv",
-      "url": "https://arxiv.org/abs/2611.35118",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "d1ede6c317af1cc8db1a",
-      "title": "Hit Expansion via Localized Exploration of Synthesizable Chemical Space",
-      "summary": "arXiv:2611.35133v1 Announce Type: new Abstract: Generative models for drug discovery which directly produce synthesis routes have gained significant popularity due to their ability to constrain the search space to synthetically accessible molecules. However, existing methods have focused primarily on de novo molecular design, and rarely s",
-      "url": "https://arxiv.org/abs/2611.35133",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "aea315b77d8ed873c76d",
-      "title": "Error Bounds and Periodic-Point Approximation in Autonomous Echo State Networks",
-      "summary": "arXiv:2611.35155v1 Announce Type: new Abstract: A reservoir computer trained only to predict one step of a dynamical system can be run autonomously by feeding its own prediction back as input. Its multistep predictions then approximate iterates of the map, although the reservoir is never trained on them. We establish explicit bounds on wh",
-      "url": "https://arxiv.org/abs/2611.35155",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "da96b11f70893ddc6def",
-      "title": "Learning Graph Representations via Predictive Language Supervision",
-      "summary": "arXiv:2611.35168v1 Announce Type: new Abstract: Graph-language pretraining typically relies on autoregressive token prediction or graph-text alignment. Token prediction ties supervision to a particular linguistic realization, while alignment may suppress information that is unnecessary for matching but useful for downstream graph tasks. W",
-      "url": "https://arxiv.org/abs/2611.35168",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "a47c99568aef5276ada2",
-      "title": "GSETS: Gaussian Smoothed Efficient Transition Sampling for Data-Driven Digital Twin Models",
-      "summary": "arXiv:2611.35186v1 Announce Type: new Abstract: Data-driven models and digital twins are fundamentally limited by the quality of their training data, and acquisition cost often constrains how much can be collected. Conventional one-shot methods such as uniform grid and random sampling determine where samples are placed in the operating sp",
-      "url": "https://arxiv.org/abs/2611.35186",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "065c7b95b7d7cf36124b",
-      "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
-      "summary": "arXiv:2611.35190v1 Announce Type: new Abstract: Reinforcement learning (RL) is now standard for post-training large language models. The same reward optimization that elicits useful capabilities, however, can also reinforce latent backdoors planted earlier in the pipeline: attack success rates of 0--0.2% after SFT rise to 40--98% on train",
-      "url": "https://arxiv.org/abs/2611.35190",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "13bdb753a0d9621b445b",
-      "title": "An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges",
-      "summary": "arXiv:2611.35202v1 Announce Type: new Abstract: Structural health monitoring of bridge inventories is limited less by sensors or detection algorithms than by the computing architecture that turns continuous vibration streams into operational information. Centralized designs stream raw waveforms to a server, add tens of seconds of delay, s",
-      "url": "https://arxiv.org/abs/2611.35202",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "f316cf3710743dd2ed51",
-      "title": "Counterfactual Debugging the World Model Transfer Gap",
-      "summary": "arXiv:2611.35226v1 Announce Type: new Abstract: Policies achieving strong performance in simulators or learned world models can fail when deployed into the real environment. While there must be environmental differences that account for these failures, not all differences are equally responsible. A benign error of irrelevant visual detail",
-      "url": "https://arxiv.org/abs/2611.35226",
       "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-11-30T05:00:00+00:00"
