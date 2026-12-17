@@ -1,8 +1,107 @@
 {
-  "updated_at": "2026-12-17T05:47:11.847869+00:00",
+  "updated_at": "2026-12-17T17:55:11.353370+00:00",
   "source_count": 19,
   "success_count": 19,
   "articles": [
+    {
+      "id": "eca54c438946db64a2cf",
+      "title": "rust-v0.180.0-alpha.3",
+      "summary": "Release 0.180.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-17T17:53:51+00:00"
+    },
+    {
+      "id": "ee706ac258555a120e84",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-17T17:52:43+00:00"
+    },
+    {
+      "id": "79428cf43613e4131c16",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "source": "NVIDIA Blog",
+      "category": "AI Agent",
+      "published": "2026-12-17T17:00:35+00:00"
+    },
+    {
+      "id": "4b512fbdde871c84489d",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "source": "Google AI",
+      "category": "AI 产品",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "78f8c504bb7bc87e0a27",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "source": "Google AI",
+      "category": "AI 产品",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "87588e29dd0215bb9508",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "5c8eda3f0ea97798a808",
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks,",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-17T16:07:20+00:00"
+    },
+    {
+      "id": "bcf6caadcaa18453e476",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and kee",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-17T16:07:06+00:00"
+    },
+    {
+      "id": "0c990036e4da0f262e58",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent c",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-17T16:02:12+00:00"
+    },
+    {
+      "id": "9c77a1b5e0b6291529fc",
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "Scrolling collage of various artistic works",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "source": "Google AI",
+      "category": "AI 产品",
+      "published": "2026-12-17T14:00:00+00:00"
+    },
+    {
+      "id": "da82f599e542f574965c",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "source": "MIT Technology Review",
+      "category": "行业应用",
+      "published": "2026-12-17T09:40:09+00:00"
+    },
     {
       "id": "e48f12dcfd6870bd770d",
       "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
@@ -967,6 +1066,33 @@
       "published": "2026-12-17T01:16:32+00:00"
     },
     {
+      "id": "a9e79e8ade0e86345d99",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News",
+      "category": "AI Agent",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "id": "995fb32450b59999efcb",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "id": "41ca1e71c1d1023b9e2c",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "category": "开源生态",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
       "id": "5ead5662b18e297ff0ad",
       "title": "v2.1.351",
       "summary": "What's changed Bug fixes and reliability improvements",
@@ -1086,7 +1212,7 @@
     {
       "id": "07f52b38b49e41816b3e",
       "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 204 # Comments: 205",
+      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 218 # Comments: 221",
       "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1095,7 +1221,7 @@
     {
       "id": "d1d50c1b2152b1e2c1b8",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 435 # Comments: 193",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 597 # Comments: 252",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1104,7 +1230,7 @@
     {
       "id": "137ac446390a37cd3bee",
       "title": "Allstate has been attacked almost continuously by AI tools",
-      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 469 # Comments: 351",
+      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 543 # Comments: 394",
       "url": "https://www.allstate.com/serviceupdate",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1131,7 +1257,7 @@
     {
       "id": "f7f4a3d730b912835dfd",
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 580 # Comments: 227",
+      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 615 # Comments: 250",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1176,7 +1302,7 @@
     {
       "id": "b81c1160125b8f8f57a0",
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 564 # Comments: 342",
+      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 576 # Comments: 347",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2148,7 +2274,7 @@
     {
       "id": "54c34293906ccea5624b",
       "title": "AI attack tools are making margin calls on tech debt",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 504 # Comments: 289",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 514 # Comments: 296",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2247,7 +2373,7 @@
     {
       "id": "2216db65db911c610d52",
       "title": "AI was cheap until we couldn't work without it",
-      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 389 # Comments: 441",
+      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 399 # Comments: 452",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3615,7 +3741,7 @@
     {
       "id": "68dc811e56235ea2042a",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 337 # Comments: 588",
+      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 337 # Comments: 595",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3705,7 +3831,7 @@
     {
       "id": "6b21b98df7059434f63d",
       "title": "How AI is impacting Math 55 at Harvard",
-      "summary": "https://archive.is/pTXxN Comments URL: https://news.ycombinator.com/item?id=50886353 Points: 107 # Comments: 124",
+      "summary": "https://archive.is/pTXxN Comments URL: https://news.ycombinator.com/item?id=50886353 Points: 107 # Comments: 125",
       "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3714,7 +3840,7 @@
     {
       "id": "26262658936a56a9b840",
       "title": "Young viewers are losing interest in AI-made content",
-      "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 587 # Comments: 814",
+      "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 587 # Comments: 816",
       "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3831,7 +3957,7 @@
     {
       "id": "7b9eec91640a987a6aef",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 704 # Comments: 269",
+      "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 705 # Comments: 269",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -5222,15 +5348,6 @@
       "source": "AWS Machine Learning",
       "category": "行业应用",
       "published": "2026-12-10T17:02:23+00:00"
-    },
-    {
-      "id": "79428cf43613e4131c16",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-      "source": "NVIDIA Blog",
-      "category": "AI Agent",
-      "published": "2026-12-10T17:00:35+00:00"
     },
     {
       "id": "1da7d8d014844a5c3612",
@@ -13385,123 +13502,6 @@
       "source": "Hugging Face",
       "category": "开源生态",
       "published": "2026-12-01T15:50:26+00:00"
-    },
-    {
-      "id": "47039b6f15b882948630",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced roboti",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
-      "source": "MIT Technology Review",
-      "category": "AI Agent",
-      "published": "2026-12-01T15:00:00+00:00"
-    },
-    {
-      "id": "24020cfb18c1da364616",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent use",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
-      "source": "MIT Technology Review",
-      "category": "行业应用",
-      "published": "2026-12-01T13:00:00+00:00"
-    },
-    {
-      "id": "785781b940289d4b25d3",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 248 # Comments: 191",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-01T12:13:00+00:00"
-    },
-    {
-      "id": "f4a660aad11ca908181d",
-      "title": "Voxtral Transcribe 3: Under the hood.",
-      "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
-      "source": "Mistral AI",
-      "category": "大模型",
-      "published": "2026-12-01T12:00:23+00:00"
-    },
-    {
-      "id": "10d091ae75cc53d7b230",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
-      "source": "MIT Technology Review",
-      "category": "AI Agent",
-      "published": "2026-12-01T12:00:00+00:00"
-    },
-    {
-      "id": "bed660c75f46d5cd3502",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a r",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
-      "source": "MIT Technology Review",
-      "category": "行业应用",
-      "published": "2026-12-01T10:25:16+00:00"
-    },
-    {
-      "id": "8a7311d1a47a0b3c333d",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software,",
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-      "source": "NVIDIA Blog",
-      "category": "行业应用",
-      "published": "2026-12-01T10:00:52+00:00"
-    },
-    {
-      "id": "8edc021ed3b536e56696",
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed sate",
-      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-      "source": "NVIDIA Blog",
-      "category": "AI Agent",
-      "published": "2026-12-01T10:00:47+00:00"
-    },
-    {
-      "id": "868629a362e99bcff147",
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radi",
-      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
-      "source": "NVIDIA Blog",
-      "category": "行业应用",
-      "published": "2026-12-01T10:00:31+00:00"
-    },
-    {
-      "id": "c7ef57665e5e9d64429f",
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringin",
-      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-      "source": "NVIDIA Blog",
-      "category": "行业应用",
-      "published": "2026-12-01T10:00:26+00:00"
-    },
-    {
-      "id": "149ffec52895f1ca9ef0",
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVID",
-      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-      "source": "NVIDIA Blog",
-      "category": "行业应用",
-      "published": "2026-12-01T10:00:08+00:00"
-    },
-    {
-      "id": "151a0506ebc8a5b91c88",
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These inv",
-      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
-      "source": "NVIDIA Blog",
-      "category": "行业应用",
-      "published": "2026-12-01T10:00:05+00:00"
-    },
-    {
-      "id": "a659648f06ee7134f955",
-      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, ",
-      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
-      "source": "NVIDIA Blog",
-      "category": "行业应用",
-      "published": "2026-12-01T10:00:04+00:00"
     }
   ]
 }
