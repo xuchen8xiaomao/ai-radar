@@ -1,8 +1,134 @@
 {
-  "updated_at": "2026-12-18T17:41:59.964933+00:00",
+  "updated_at": "2026-12-19T05:05:37.377067+00:00",
   "source_count": 19,
-  "success_count": 19,
+  "success_count": 16,
   "articles": [
+    {
+      "id": "d6aa18c5f02ff355fee8",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 191 # Comments: 117",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-19T01:45:19+00:00"
+    },
+    {
+      "id": "e2067fa334bbfdc5f85c",
+      "title": "rust-v0.180.0-alpha.9",
+      "summary": "Release 0.180.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-18T22:34:06+00:00"
+    },
+    {
+      "id": "9682c94f8f63c69d68f7",
+      "title": "0.180.0-alpha.8",
+      "summary": "Release 0.180.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-18T22:23:08+00:00"
+    },
+    {
+      "id": "908cfff2df0caa013bda",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "summary": "Machine Intelligence",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "source": "Google Research",
+      "category": "研究论文",
+      "published": "2026-12-18T22:05:00+00:00"
+    },
+    {
+      "id": "29cedc996d6b20418c3e",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-pop",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-18T21:31:00+00:00"
+    },
+    {
+      "id": "4c4897cedac81cde56a7",
+      "title": "v2.1.353",
+      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-12-18T20:34:55+00:00"
+    },
+    {
+      "id": "5865c988e0ab065d564d",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 136 # Comments: 225",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-18T20:30:37+00:00"
+    },
+    {
+      "id": "25836cce9a584c550cc7",
+      "title": "datasette-import-from-url 0.1a1",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-18T19:58:31+00:00"
+    },
+    {
+      "id": "59056a2989d41c4a322e",
+      "title": "datasette-open-data-search 0.1a0",
+      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-18T19:54:46+00:00"
+    },
+    {
+      "id": "907da1cd29727012a420",
+      "title": "Mathematical proof discovery with Gemini",
+      "summary": "Algorithms & Theory",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "source": "Google Research",
+      "category": "研究论文",
+      "published": "2026-12-18T19:40:00+00:00"
+    },
+    {
+      "id": "8e3588543d0830415f20",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-18T19:10:24+00:00"
+    },
+    {
+      "id": "66fb6d5229406270ac69",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-18T18:44:55+00:00"
+    },
+    {
+      "id": "70a519cc995f4fd5ca80",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-18T18:17:12+00:00"
+    },
+    {
+      "id": "e9a91c137ec8739227da",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 110 # Comments: 58",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-18T18:16:57+00:00"
+    },
     {
       "id": "f897ccc678125540c9a4",
       "title": "0.180.0-alpha.7",
@@ -13,6 +139,24 @@
       "published": "2026-12-18T17:40:55+00:00"
     },
     {
+      "id": "7d7402a027ce7cb36d1a",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\",",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-18T17:30:39+00:00"
+    },
+    {
+      "id": "ac559db927eedc16d213",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 157 # Co",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-18T16:59:32+00:00"
+    },
+    {
       "id": "ea2f6250042c9b3606ba",
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
       "summary": "Health & Bioscience",
@@ -20,6 +164,33 @@
       "source": "Google Research",
       "category": "研究论文",
       "published": "2026-12-18T16:53:57+00:00"
+    },
+    {
+      "id": "4f3661a5955767928c8c",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google AI",
+      "category": "AI Agent",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "id": "c8b759bbf9024fbb85df",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testi",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-18T15:33:37+00:00"
+    },
+    {
+      "id": "88f5bfc0a828ea1a25fb",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "category": "AI Agent",
+      "published": "2026-12-18T11:30:00+00:00"
     },
     {
       "id": "97a202c3112bb6587868",
@@ -32,8 +203,8 @@
     },
     {
       "id": "259b49d0f833a9c134c3",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 342 # Comments: 141",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 510 # Comments: 179",
       "url": "https://hamel.dev/blog/posts/benchmarks",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1084,6 +1255,33 @@
       "published": "2026-12-18T00:00:00+00:00"
     },
     {
+      "id": "5bd559d3620895a8d14f",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "cafa28babd98a68fd2cb",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "30bc467cf00aa22895aa",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
       "id": "fdbc306787800d204839",
       "title": "0.179.0",
       "summary": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. ( #67780 , #67667 ) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavail",
@@ -1113,7 +1311,7 @@
     {
       "id": "3fd5342efb14135dddb0",
       "title": "AI companies said the quiet part out loud",
-      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 140 # Comments: 204",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 141 # Comments: 212",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1284,7 +1482,7 @@
     {
       "id": "2d82edaf61ee47d317a7",
       "title": "If AI takes all the jobs, what will people do all day?",
-      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 162 # Comments: 450",
+      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 172 # Comments: 491",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2436,7 +2634,7 @@
     {
       "id": "07f52b38b49e41816b3e",
       "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 221 # Comments: 228",
+      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 222 # Comments: 231",
       "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2445,7 +2643,7 @@
     {
       "id": "d1d50c1b2152b1e2c1b8",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 626 # Comments: 272",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 629 # Comments: 272",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2454,7 +2652,7 @@
     {
       "id": "137ac446390a37cd3bee",
       "title": "Allstate has been attacked almost continuously by AI tools",
-      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 554 # Comments: 408",
+      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 555 # Comments: 408",
       "url": "https://www.allstate.com/serviceupdate",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2481,7 +2679,7 @@
     {
       "id": "f7f4a3d730b912835dfd",
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 624 # Comments: 264",
+      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 625 # Comments: 264",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3498,7 +3696,7 @@
     {
       "id": "54c34293906ccea5624b",
       "title": "AI attack tools are making margin calls on tech debt",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 522 # Comments: 298",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 523 # Comments: 298",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3521,6 +3719,15 @@
       "source": "Gemini CLI Releases",
       "category": "AI Agent",
       "published": "2026-12-16T01:12:04+00:00"
+    },
+    {
+      "id": "9c71f68cbb51e0decbc3",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 100 # Comments: 147",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-16T01:02:34+00:00"
     },
     {
       "id": "21f8014500f758da6189",
@@ -3597,7 +3804,7 @@
     {
       "id": "2216db65db911c610d52",
       "title": "AI was cheap until we couldn't work without it",
-      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 407 # Comments: 463",
+      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 410 # Comments: 462",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -4965,7 +5172,7 @@
     {
       "id": "68dc811e56235ea2042a",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 337 # Comments: 594",
+      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 339 # Comments: 593",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13295,213 +13502,6 @@
       "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "a86e9bc80d27bf9716fd",
-      "title": "0.175.0-alpha.15",
-      "summary": "Release 0.175.0-alpha.15",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.15",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-12-03T04:19:47+00:00"
-    },
-    {
-      "id": "db6fbce2d2282a83f9e5",
-      "title": "0.175.0-alpha.14",
-      "summary": "Release 0.175.0-alpha.14",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.14",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-12-03T02:48:35+00:00"
-    },
-    {
-      "id": "fc0557ebcfd1ed2836e0",
-      "title": "Release v0.73.0-nightly.20261203.gd2d10b90a",
-      "summary": "What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 New Contributors @sanvisasanapuri made their first contribution in #30415 Full Changelog : v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a",
-      "source": "Gemini CLI Releases",
-      "category": "AI Agent",
-      "published": "2026-12-03T01:23:03+00:00"
-    },
-    {
-      "id": "97276f5c115fb4dadad9",
-      "title": "v2.1.335",
-      "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row Added click to view: in ful",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "source": "Claude Code Releases",
-      "category": "AI Agent",
-      "published": "2026-12-03T00:17:36+00:00"
-    },
-    {
-      "id": "675c26ded30521bf3dd3",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: v",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
-      "source": "Simon Willison",
-      "category": "AI Agent",
-      "published": "2026-12-02T23:59:03+00:00"
-    },
-    {
-      "id": "ccff98609472e203e704",
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genes",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
-      "source": "NVIDIA Blog",
-      "category": "行业应用",
-      "published": "2026-12-02T21:58:18+00:00"
-    },
-    {
-      "id": "e7398d2446d88f07c83b",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1009 # Comments: 237",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-02T21:26:00+00:00"
-    },
-    {
-      "id": "9fcc5748ec26c1b3bba2",
-      "title": "datasette 1.0a47",
-      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular tab",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette",
-      "source": "Simon Willison",
-      "category": "AI Agent",
-      "published": "2026-12-02T20:09:05+00:00"
-    },
-    {
-      "id": "b29cd02dde08de0185eb",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI News",
-      "category": "大模型",
-      "published": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "id": "cb268dfcb2ffdabc133d",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI News",
-      "category": "大模型",
-      "published": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "id": "3dcb6ae8df635177e986",
-      "title": "AI adoption is an org design problem",
-      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 202 # Comments: 183",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-02T18:22:32+00:00"
-    },
-    {
-      "id": "62473773bf6914bccd6f",
-      "title": "AI 'prepping' for the medium term",
-      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 162 # Comments: 188",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-02T16:04:33+00:00"
-    },
-    {
-      "id": "b63be8ae138dbd99f726",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face",
-      "category": "AI Agent",
-      "published": "2026-12-02T15:59:23+00:00"
-    },
-    {
-      "id": "8d911eb36001a8ea18e1",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face",
-      "category": "开源生态",
-      "published": "2026-12-02T15:06:47+00:00"
-    },
-    {
-      "id": "9a9ec8024826b4f18f49",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 278",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-02T14:48:05+00:00"
-    },
-    {
-      "id": "0cf6ad0d8f69882f8727",
-      "title": "Objections to \"AI\"",
-      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 501 # Comments: 728",
-      "url": "https://eugenrochko.com/robots",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-02T14:34:39+00:00"
-    },
-    {
-      "id": "7741a74a0ba64348aa6e",
-      "title": "The bitter lesson ate your AI factory",
-      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 451 # Comments: 306",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-02T11:52:13+00:00"
-    },
-    {
-      "id": "f428fd236726746dfb2f",
-      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-      "summary": "",
-      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
-      "source": "Mistral AI",
-      "category": "大模型",
-      "published": "2026-12-02T10:46:44+00:00"
-    },
-    {
-      "id": "6ceb81f63199a4b7e8c3",
-      "title": "Content authenticity and detection tools for generative AI transparency",
-      "summary": "",
-      "url": "https://mistral.ai/news/content-authenticity",
-      "source": "Mistral AI",
-      "category": "大模型",
-      "published": "2026-12-02T10:43:32+00:00"
-    },
-    {
-      "id": "75633ffca4197294e370",
-      "title": "rust-v0.175.0-alpha.5",
-      "summary": "Release 0.175.0-alpha.5",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-12-02T10:41:57+00:00"
-    },
-    {
-      "id": "4f0b3cc745446049afb6",
-      "title": "0.175.0-alpha.4",
-      "summary": "Release 0.175.0-alpha.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.4",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-12-02T10:29:12+00:00"
-    },
-    {
-      "id": "ae54f381f016e36419ce",
-      "title": "0.175.0-alpha.3",
-      "summary": "Release 0.175.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.3",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-12-02T09:11:32+00:00"
-    },
-    {
-      "id": "5bd1befd09e03063d77c",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI News",
-      "category": "大模型",
-      "published": "2026-12-02T08:00:00+00:00"
     }
   ]
 }
