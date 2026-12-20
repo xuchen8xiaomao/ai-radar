@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-19T16:59:52.910859+00:00",
+  "updated_at": "2026-12-20T04:54:54.211708+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
+    {
+      "id": "5602dab254674f2cd187",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and ",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-19T23:56:01+00:00"
+    },
+    {
+      "id": "8033923ccfbafa08423c",
+      "title": "Quoting Maciej Cegłowski",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-19T21:53:24+00:00"
+    },
+    {
+      "id": "f7a20a189848fca7ca84",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 244 # Comments: 57",
+      "url": "https://dumpclaude.com/",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-19T21:29:21+00:00"
+    },
     {
       "id": "5327395f433a4a6c0780",
       "title": "rust-v0.180.0-alpha.10",
@@ -15,7 +42,7 @@
     {
       "id": "d6aa18c5f02ff355fee8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 635 # Comments: 670",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 769 # Comments: 785",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -69,7 +96,7 @@
     {
       "id": "5865c988e0ab065d564d",
       "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 154 # Comments: 239",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 159 # Comments: 250",
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -132,7 +159,7 @@
     {
       "id": "e9a91c137ec8739227da",
       "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 117 # Comments: 63",
+      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 121 # Comments: 64",
       "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -159,7 +186,7 @@
     {
       "id": "ac559db927eedc16d213",
       "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 186 # Co",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 194 # Co",
       "url": "https://news.ycombinator.com/item?id=50954030",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -213,7 +240,7 @@
     {
       "id": "259b49d0f833a9c134c3",
       "title": "Lies, damned lies, and AI benchmarks",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 536 # Comments: 189",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 545 # Comments: 191",
       "url": "https://hamel.dev/blog/posts/benchmarks",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1320,7 +1347,7 @@
     {
       "id": "3fd5342efb14135dddb0",
       "title": "AI companies said the quiet part out loud",
-      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 218",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 221",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1491,7 +1518,7 @@
     {
       "id": "2d82edaf61ee47d317a7",
       "title": "If AI takes all the jobs, what will people do all day?",
-      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 175 # Comments: 509",
+      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 181 # Comments: 515",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2652,7 +2679,7 @@
     {
       "id": "d1d50c1b2152b1e2c1b8",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 629 # Comments: 271",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 630 # Comments: 271",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2733,7 +2760,7 @@
     {
       "id": "b81c1160125b8f8f57a0",
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 349",
+      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 350",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3705,7 +3732,7 @@
     {
       "id": "54c34293906ccea5624b",
       "title": "AI attack tools are making margin calls on tech debt",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 524 # Comments: 298",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 525 # Comments: 298",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3732,7 +3759,7 @@
     {
       "id": "9c71f68cbb51e0decbc3",
       "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 100 # Comments: 147",
+      "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 101 # Comments: 148",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3813,7 +3840,7 @@
     {
       "id": "2216db65db911c610d52",
       "title": "AI was cheap until we couldn't work without it",
-      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 410 # Comments: 464",
+      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 411 # Comments: 465",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -5181,7 +5208,7 @@
     {
       "id": "68dc811e56235ea2042a",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 339 # Comments: 593",
+      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 339 # Comments: 597",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13472,33 +13499,6 @@
       "title": "Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds",
       "summary": "arXiv:2612.02853v1 Announce Type: new Abstract: The accuracy of moment methods for radiative transfer depends on the closure of the radiation pressure tensor. Neural closures can be more accurate than analytical ones. However, neural closures may lose hyperbolicity or produce characteristic speeds that exceed the speed of light. We propos",
       "url": "https://arxiv.org/abs/2612.02853",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "cf40e2e8a2a19f2e428d",
-      "title": "MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference",
-      "summary": "arXiv:2612.02874v1 Announce Type: new Abstract: MLPs impose substantial inference cost in Transformers by applying a full, high-capacity transformation to every token. Deployed workloads revisit recurring regions of the MLP input space, which creates an opportunity for compute reuse beyond exact-match caching. We introduce MLP Cache, a po",
-      "url": "https://arxiv.org/abs/2612.02874",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "889c1cbc650e1502b638",
-      "title": "Certify the decision, not the outcome: Bayesian experimental design on search graphs",
-      "summary": "arXiv:2612.02877v1 Announce Type: new Abstract: An initial action can be optimal without its best continuation being known. Conventional Monte Carlo tree search duplicates shared continuations when unfolding graphs into trees, while naive transposition handling can compromise convergence guarantees. Bayesian optimization typically targets",
-      "url": "https://arxiv.org/abs/2612.02877",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "c483b75b74fd2914d06e",
-      "title": "What Predicts Forgetting in LoRA Fine-Tuning Across Optimizers",
-      "summary": "arXiv:2612.02912v1 Announce Type: new Abstract: Which property of a fine-tuning update determines how much a language model forgets? Recent work argues that the KL divergence from the base model on the new task is the one consistent predictor. We test candidate predictors under a stricter protocol: we change the optimizer while holding ta",
-      "url": "https://arxiv.org/abs/2612.02912",
       "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-12-03T05:00:00+00:00"
