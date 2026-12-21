@@ -1,8 +1,89 @@
 {
-  "updated_at": "2026-12-20T17:17:51.699868+00:00",
+  "updated_at": "2026-12-21T05:33:09.732704+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
+    {
+      "id": "0c0079ffa848680b16ae",
+      "title": "rust-v0.180.0-alpha.15",
+      "summary": "Release 0.180.0-alpha.15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-21T05:18:40+00:00"
+    },
+    {
+      "id": "16a126252463b422a55b",
+      "title": "0.180.0-alpha.14",
+      "summary": "Release 0.180.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-21T05:06:54+00:00"
+    },
+    {
+      "id": "afb2377f7f434d43d4fc",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 137 # Comments: 65",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "Hacker News AI",
+      "category": "AI Agent",
+      "published": "2026-12-21T01:58:31+00:00"
+    },
+    {
+      "id": "afc6227e7b308127d609",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 122 # Comments: 72",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+      "source": "Hacker News AI",
+      "category": "AI Agent",
+      "published": "2026-12-21T01:45:19+00:00"
+    },
+    {
+      "id": "cc6ba3c13bfe226c6477",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 280 # Comments: 56",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-21T01:30:52+00:00"
+    },
+    {
+      "id": "ea645de7e1a5cd7fc7f7",
+      "title": "0.180.0-alpha.13",
+      "summary": "Release 0.180.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-21T00:42:15+00:00"
+    },
+    {
+      "id": "79d306b5c915147a468e",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 388 # Comments: 125",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-21T00:41:17+00:00"
+    },
+    {
+      "id": "13aad096794888b0e1b7",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datas",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-20T22:50:17+00:00"
+    },
+    {
+      "id": "c3196fc1f88f06daef82",
+      "title": "0.180.0-alpha.12",
+      "summary": "Release 0.180.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-20T22:34:52+00:00"
+    },
     {
       "id": "9dd70d401ee60c488f1f",
       "title": "rust-v0.180.0-alpha.11",
@@ -11,6 +92,15 @@
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
       "published": "2026-12-20T16:39:37+00:00"
+    },
+    {
+      "id": "89737bb337b12ece8559",
+      "title": "Ask HN: Future of AI?",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 167 # Comment",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-20T14:12:38+00:00"
     },
     {
       "id": "5602dab254674f2cd187",
@@ -33,7 +123,7 @@
     {
       "id": "f7a20a189848fca7ca84",
       "title": "Cancel Claude and Keep AI Research Open",
-      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 271 # Comments: 63",
+      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 279 # Comments: 63",
       "url": "https://dumpclaude.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -51,7 +141,7 @@
     {
       "id": "d6aa18c5f02ff355fee8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 797 # Comments: 812",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 812 # Comments: 823",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -105,7 +195,7 @@
     {
       "id": "5865c988e0ab065d564d",
       "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 161 # Comments: 251",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 162 # Comments: 251",
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -195,7 +285,7 @@
     {
       "id": "ac559db927eedc16d213",
       "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 199 # Co",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 200 # Co",
       "url": "https://news.ycombinator.com/item?id=50954030",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1527,7 +1617,7 @@
     {
       "id": "2d82edaf61ee47d317a7",
       "title": "If AI takes all the jobs, what will people do all day?",
-      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 184 # Comments: 519",
+      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 185 # Comments: 522",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2679,7 +2769,7 @@
     {
       "id": "07f52b38b49e41816b3e",
       "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 223 # Comments: 232",
+      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 223 # Comments: 233",
       "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2688,7 +2778,7 @@
     {
       "id": "d1d50c1b2152b1e2c1b8",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 631 # Comments: 271",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 631 # Comments: 272",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2697,7 +2787,7 @@
     {
       "id": "137ac446390a37cd3bee",
       "title": "Allstate has been attacked almost continuously by AI tools",
-      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 556 # Comments: 408",
+      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 557 # Comments: 408",
       "url": "https://www.allstate.com/serviceupdate",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13409,96 +13499,6 @@
       "title": "Electrode-level artifact simulation and corruption-aware gated reconstruction of the 12-lead ECG, with real-noise and paper-ECG external validation",
       "summary": "arXiv:2612.02736v1 Announce Type: new Abstract: Deep learning denoisers for the electrocardiogram (ECG) are trained on noise added to individual leads, whereas real artifacts arise at the electrodes and reach the leads through the lead equations. We present a simulator that generates seven artifact mechanisms, including lead-off and cable",
       "url": "https://arxiv.org/abs/2612.02736",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "50ce43d4b9cc396a8f41",
-      "title": "Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms",
-      "summary": "arXiv:2612.02739v1 Announce Type: new Abstract: Operational early-warning systems must forecast rare, high-consequence regime transitions across multi-site longitudinal panels under strict false-alarm budgets. Although chronological train-test splits are widely treated as sufficient protection against look-ahead bias, multi-table operatio",
-      "url": "https://arxiv.org/abs/2612.02739",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "2039be24708224db705f",
-      "title": "CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning",
-      "summary": "arXiv:2612.02746v1 Announce Type: new Abstract: Diffusion Policy Policy Optimization (DPPO) treats the denoising chain as an inner MDP, but its on-policy updates discard every chain after one iteration. This is costly when environment interaction is scarce: on robomimic TRANSPORT with 10 parallel environments, DPPO collapses to 0.05 succe",
-      "url": "https://arxiv.org/abs/2612.02746",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "cdbac2cb954c487b4bf6",
-      "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
-      "summary": "arXiv:2612.02766v1 Announce Type: new Abstract: As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LLMs) and small language models (SLMs), unpredictable training duration be",
-      "url": "https://arxiv.org/abs/2612.02766",
-      "source": "arXiv ML",
-      "category": "大模型",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "0b222c9a39345ddf462a",
-      "title": "Sheaf Dictionary Learning for Heterogeneous Network Signals",
-      "summary": "arXiv:2612.02783v1 Announce Type: new Abstract: Graph dictionary learning builds representation atoms from graph filters, so coding reflects the sparse superposition of localized processes and in this sense it shapes the representation task through the geometric properties of the network itself. However, graph-based models are limited to ",
-      "url": "https://arxiv.org/abs/2612.02783",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "8a70e47cc93fe6345a60",
-      "title": "Optimal Model-Free Learning in Average-Reward MDPs via Bellman Sharpness",
-      "summary": "arXiv:2612.02786v1 Announce Type: new Abstract: We study model-free policy learning in average-reward MDPs with a generative model. Our algorithm finds an $\\varepsilon$-optimal policy using $\\tilde{O} \\big(SA\\big[(\\|h^{\\star}\\|_{\\mathrm{span}}+1)\\varepsilon^{-2} + \\kappa^{2}\\varepsilon^{-1}\\big]\\big)$ samples and $O(SA)$ space, where $\\|{",
-      "url": "https://arxiv.org/abs/2612.02786",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "0cb0f23b7c67b5ab1d0e",
-      "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
-      "summary": "arXiv:2612.02795v1 Announce Type: new Abstract: When language-model agents can modify databases, hallucinations manifest as erroneous actions. Untuned, Aya Expanse 32B solves 14.5% of {\\tau} 2-bench's customer-service test tasks, and 95% of its conversations invoke an unavailable tool, fabricate an argument or repeat a failed call. We pre",
-      "url": "https://arxiv.org/abs/2612.02795",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "5cd99ff87a5163fc2cb8",
-      "title": "On the fundamentals of gradient-based SAT solvers",
-      "summary": "arXiv:2612.02804v1 Announce Type: new Abstract: Gradient-based methods have received increasing attention for Boolean satisfiability, both in neural-network-based solvers and broadly as continuous local search techniques. In this work, we provide a deeper understanding of the interplay of optimization process, problem structure, common fo",
-      "url": "https://arxiv.org/abs/2612.02804",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "45dadfcae4bbe00c353f",
-      "title": "Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching",
-      "summary": "arXiv:2612.02827v1 Announce Type: new Abstract: Heart rate (HR) forecasting during loaded ruck marching can support anticipatory physiological monitoring. However, large-scale ruck march data collection is logistically challenging, limiting robust model development. This study investigates whether physical exercise data can serve as a tra",
-      "url": "https://arxiv.org/abs/2612.02827",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "5cd264df8d98da714406",
-      "title": "Learning interpretable Schur forms of recurrent weight matrices",
-      "summary": "arXiv:2612.02840v1 Announce Type: new Abstract: Recurrent neural networks are widely used in neuroscience and machine learning, but their weight matrices often appear dense and unstructured, defying clean interpretation. The Schur decomposition expresses any recurrent weight matrix in quasi-triangular form, allowing network dynamics to be",
-      "url": "https://arxiv.org/abs/2612.02840",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "b27119875007a90f84c2",
-      "title": "Order-Marginalized Scoring for Any-Order Autoregressive Models",
-      "summary": "arXiv:2612.02848v1 Announce Type: new Abstract: Any-order autoregressive models are trained under an objective that is symmetric over decoding orders, but at sampling time a single order must be committed to. A common task with such models is to evaluate the log-probability of a candidate sequence. We show that this evaluation depends sub",
-      "url": "https://arxiv.org/abs/2612.02848",
       "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-12-03T05:00:00+00:00"
