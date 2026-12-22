@@ -1,8 +1,80 @@
 {
-  "updated_at": "2026-12-21T21:02:46.411792+00:00",
+  "updated_at": "2026-12-22T06:40:40.414757+00:00",
   "source_count": 19,
-  "success_count": 19,
+  "success_count": 16,
   "articles": [
+    {
+      "id": "694afa7f542a14270271",
+      "title": "rust-v0.180.0-alpha.23",
+      "summary": "Release 0.180.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-22T06:00:32+00:00"
+    },
+    {
+      "id": "8fbd812baa4231aec666",
+      "title": "v2.1.355",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "source": "Claude Code Releases",
+      "category": "AI Agent",
+      "published": "2026-12-22T05:55:45+00:00"
+    },
+    {
+      "id": "310ac3ea23b9ad43f577",
+      "title": "0.180.0-alpha.22",
+      "summary": "Release 0.180.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-22T05:18:53+00:00"
+    },
+    {
+      "id": "09afe14ecdd0f99a3c2b",
+      "title": "0.180.0-alpha.21",
+      "summary": "Release 0.180.0-alpha.21",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-22T03:51:01+00:00"
+    },
+    {
+      "id": "440ec67ab568f41fb29e",
+      "title": "0.180.0-alpha.20",
+      "summary": "Release 0.180.0-alpha.20",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-22T01:34:50+00:00"
+    },
+    {
+      "id": "8ebce5f7b4b9b2275b29",
+      "title": "Quoting Artificial Analysis",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It i",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-21T23:59:32+00:00"
+    },
+    {
+      "id": "96f349ad0804e67be952",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday pe",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-21T23:47:39+00:00"
+    },
+    {
+      "id": "695ac4b79f5277eca554",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standa",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-21T21:20:55+00:00"
+    },
     {
       "id": "c131f6a61fb79df76bfe",
       "title": "0.180.0-alpha.19",
@@ -10,7 +82,7 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
-      "published": "2026-12-21T21:00:53+00:00"
+      "published": "2026-12-21T21:06:42+00:00"
     },
     {
       "id": "a7b0c6bc3d1ffe1c50df",
@@ -122,7 +194,7 @@
     },
     {
       "id": "f4ae65540302e79dac62",
-      "title": "Google’s 70 most helpful tips and prompts of 2026",
+      "title": "70 of our most helpful tips and prompts of 2026",
       "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
       "source": "Google AI",
@@ -1140,7 +1212,7 @@
     {
       "id": "afb2377f7f434d43d4fc",
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 308 # Comments: 212",
+      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 322 # Comments: 221",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1149,7 +1221,7 @@
     {
       "id": "afc6227e7b308127d609",
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 190 # Comments: 134",
+      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 190 # Comments: 136",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
       "source": "Hacker News AI",
       "category": "AI Agent",
@@ -1158,7 +1230,7 @@
     {
       "id": "cc6ba3c13bfe226c6477",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 561 # Comments: 127",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 565 # Comments: 130",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1176,7 +1248,7 @@
     {
       "id": "79d306b5c915147a468e",
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 591 # Comments: 217",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 599 # Comments: 218",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1187,6 +1259,15 @@
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "category": "大模型",
+      "published": "2026-12-21T00:00:00+00:00"
+    },
+    {
+      "id": "8d12fe1fc95325c9ac77",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI News",
       "category": "大模型",
       "published": "2026-12-21T00:00:00+00:00"
@@ -1221,7 +1302,7 @@
     {
       "id": "89737bb337b12ece8559",
       "title": "Ask HN: Future of AI?",
-      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 181 # Comment",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 182 # Comment",
       "url": "https://news.ycombinator.com/item?id=50977135",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1248,7 +1329,7 @@
     {
       "id": "f7a20a189848fca7ca84",
       "title": "Cancel Claude and Keep AI Research Open",
-      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 289 # Comments: 64",
+      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 289 # Comments: 65",
       "url": "https://dumpclaude.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1266,7 +1347,7 @@
     {
       "id": "d6aa18c5f02ff355fee8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 823 # Comments: 826",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 826 # Comments: 826",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1410,7 +1491,7 @@
     {
       "id": "ac559db927eedc16d213",
       "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 200 # Co",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 201 # Co",
       "url": "https://news.ycombinator.com/item?id=50954030",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2571,7 +2652,7 @@
     {
       "id": "3fd5342efb14135dddb0",
       "title": "AI companies said the quiet part out loud",
-      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 223",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 224",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3903,7 +3984,7 @@
     {
       "id": "d1d50c1b2152b1e2c1b8",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 632 # Comments: 273",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 633 # Comments: 273",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13421,87 +13502,6 @@
       "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-12-04T05:00:00+00:00"
-    },
-    {
-      "id": "32074f17079ddfa9790e",
-      "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
-      "summary": "arXiv:2612.04890v1 Announce Type: new Abstract: Modern industrial recommender systems rely on scaling model capacity to improve performance, yet their effectiveness is fundamentally limited by embedding rank collapse, where embedding matrices lose representational capacity as models grow. Existing solutions focus mainly on width-wise scal",
-      "url": "https://arxiv.org/abs/2612.04890",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-04T05:00:00+00:00"
-    },
-    {
-      "id": "8eaa298aacb6479505e7",
-      "title": "Deterministic and Probabilistic Spatio-Temporal Interaction Order Prediction from Human Mobility",
-      "summary": "arXiv:2612.04908v1 Announce Type: new Abstract: Forecasting future interactions among moving agents--who meets whom, where, when, for how long, and in what order--supports epidemic modeling, crowd management, and urban planning. Existing mobility forecasting methods mainly model individual trajectories, while temporal link prediction ofte",
-      "url": "https://arxiv.org/abs/2612.04908",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-12-04T05:00:00+00:00"
-    },
-    {
-      "id": "eab56c5c3b716dc63425",
-      "title": "Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains",
-      "summary": "arXiv:2612.04912v1 Announce Type: new Abstract: Generative modeling aims to learn high-dimensional probability distributions. Tensor train (TT) representations provide an efficient low-rank framework for modeling such distributions. Building on the probabilistic interpretation of quantum states, discrete TT-based generative models have be",
-      "url": "https://arxiv.org/abs/2612.04912",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-04T05:00:00+00:00"
-    },
-    {
-      "id": "83e2cb6395bea1202acf",
-      "title": "Efficient Bandit Convex Optimization on the Euclidean Ball via Shared Orthogonal Basis Maintenance",
-      "summary": "arXiv:2612.04942v1 Announce Type: new Abstract: One-point bandit convex optimization against an adaptive adversary admits optimal dimension dependence in regret with second-order exploration, yet existing Newton-type methods incur high per-round computational cost due to dense matrix factorizations and constrained quadratic projections. O",
-      "url": "https://arxiv.org/abs/2612.04942",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-04T05:00:00+00:00"
-    },
-    {
-      "id": "f266ee07f1b7b9034ef0",
-      "title": "Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories",
-      "summary": "arXiv:2612.04967v1 Announce Type: new Abstract: Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory. Most benchmarks for memory in this space evaluate an agent downstream of memory, confounding memory quality with agent behavior and harness. We present PantryBenchGen, a pipeline that ",
-      "url": "https://arxiv.org/abs/2612.04967",
-      "source": "arXiv ML",
-      "category": "AI Agent",
-      "published": "2026-12-04T05:00:00+00:00"
-    },
-    {
-      "id": "90e2236efc6dc21473f3",
-      "title": "Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100",
-      "summary": "arXiv:2612.04972v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked to read and forecast markets, but most evaluations score them on history the models may have memorized. We run a prospective test instead. Five LLMs, all released before the test period, forecast the Nasdaq-100 index every trading day from ",
-      "url": "https://arxiv.org/abs/2612.04972",
-      "source": "arXiv ML",
-      "category": "大模型",
-      "published": "2026-12-04T05:00:00+00:00"
-    },
-    {
-      "id": "50a7e58e4243709680af",
-      "title": "0.174.0",
-      "summary": "New Features Start a Cloud chat with codex --cloud , or reopen one with codex resume --cloud . Use --env <ENV_ID> to choose an environment for a new chat. The terminal also remembers the environment you select for each project. ( #65063 , #65033 ) Browse local and connected Cloud tasks together in the Agent Command Center. With features.t",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-12-04T02:06:59+00:00"
-    },
-    {
-      "id": "a90417cce20b89285d58",
-      "title": "0.176.0-alpha.1",
-      "summary": "Release 0.176.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1",
-      "source": "OpenAI Codex Releases",
-      "category": "AI Agent",
-      "published": "2026-12-04T01:58:18+00:00"
-    },
-    {
-      "id": "a3b73179b548802306cb",
-      "title": "Release v0.73.0-nightly.20261204.gd2d10b90a",
-      "summary": "Full Changelog : v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a",
-      "source": "Gemini CLI Releases",
-      "category": "AI Agent",
-      "published": "2026-12-04T01:22:17+00:00"
     }
   ]
 }
