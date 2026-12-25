@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-25T05:55:42.322539+00:00",
+  "updated_at": "2026-12-25T18:41:54.171674+00:00",
   "source_count": 19,
   "success_count": 19,
   "articles": [
+    {
+      "id": "62f77d4ddf9d91aac245",
+      "title": "Inference Cooperative is AI under users' control",
+      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 118 # Comments: 38",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-25T15:49:54+00:00"
+    },
+    {
+      "id": "6808078777b577340b48",
+      "title": "Pelican brass band Christmas carols",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-25T15:45:33+00:00"
+    },
+    {
+      "id": "ab31e03bd1d23021b73e",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into ",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-25T11:31:54+00:00"
+    },
     {
       "id": "1e12594fb330e427a9dd",
       "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
@@ -1032,7 +1059,7 @@
     {
       "id": "fd9eeb21f7a3e12f1fad",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1150 # Comments: 705",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1260 # Comments: 748",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2085,7 +2112,7 @@
     {
       "id": "af2e248fe0dadfbff2cd",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 213 # Comments: 106",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 217 # Comments: 108",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2103,7 +2130,7 @@
     {
       "id": "12e8114589503195689b",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1304 # Comments: 453",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1862 # Comments: 653",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2112,7 +2139,7 @@
     {
       "id": "7c874882b5df32f6147e",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 487 # Comments: 241",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 491 # Comments: 243",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2166,7 +2193,7 @@
     {
       "id": "462a08d85d7aead4fd1d",
       "title": "The great AI freakout is coming",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 209 # Comments: 341",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 212 # Comments: 344",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2184,7 +2211,7 @@
     {
       "id": "dfcc79ca3eac0292d6b0",
       "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 187 # Comments: 132",
+      "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 191 # Comments: 135",
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3651,7 +3678,7 @@
     {
       "id": "58adffbf5c40c0cfff21",
       "title": "AI is worse for the climate than previously known",
-      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 166",
+      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 167",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3696,7 +3723,7 @@
     {
       "id": "713e9f9bd8fe9f1f1a84",
       "title": "I do not consent to be governed by AI corporations",
-      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 505 # Comments: 261",
+      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 505 # Comments: 262",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3750,7 +3777,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1583 # Comments: 335",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1589 # Comments: 335",
       "url": "https://mistral.ai/news/mistral-discovery",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3822,7 +3849,7 @@
     {
       "id": "2fff01a0f22d10594b68",
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1325 # Comments: 586",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1326 # Comments: 586",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13472,33 +13499,6 @@
       "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
       "summary": "arXiv:2612.11983v1 Announce Type: new Abstract: Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing hallucination detectors often depend on retrieval, repeated sampling, or external verification, in",
       "url": "https://arxiv.org/abs/2612.11983",
-      "source": "arXiv AI",
-      "category": "大模型",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "4b02f9dba538e0e764d5",
-      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
-      "summary": "arXiv:2612.11986v1 Announce Type: new Abstract: Thousands of benchmarks are used to evaluate AI systems and support consequential claims about capabilities and risks. Yet these capabilities and risks are often constructs (i.e., abstract concepts inferred from observable evidence), rather than well-specified criteria (i.e., explicit standa",
-      "url": "https://arxiv.org/abs/2612.11986",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "ffce6b9a7d2ddaa1db67",
-      "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
-      "summary": "arXiv:2612.12003v1 Announce Type: new Abstract: Biology is organized at nested spatial scales, from molecules to cells to multicellular neighborhoods. Imaging-based spatial transcriptomics (iST) captures all these scales in a single experiment, measuring up to billions of transcripts, each with its gene identity and sub-micrometer positio",
-      "url": "https://arxiv.org/abs/2612.12003",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "287aaa83a3ce081077f1",
-      "title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
-      "summary": "arXiv:2612.12011v1 Announce Type: new Abstract: We propose Hierarchical Capability Diagnosis (HCD), a novel exploration strategy for diagnosing the visual question answering (VQA) capabilities of multimodal large language models (MLLMs). Given an image and a target MLLM, and with no labeled data, practitioners need to know which questions",
-      "url": "https://arxiv.org/abs/2612.12011",
       "source": "arXiv AI",
       "category": "大模型",
       "published": "2026-12-09T05:00:00+00:00"
