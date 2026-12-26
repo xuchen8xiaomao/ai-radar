@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-26T05:48:45.991955+00:00",
+  "updated_at": "2026-12-26T17:39:20.573612+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
+    {
+      "id": "45cdc552181d9f317c42",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 157 # Comments: 67",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-26T16:19:19+00:00"
+    },
+    {
+      "id": "cf9494b597a39fd6ec1a",
+      "title": "0.181.0-alpha.23",
+      "summary": "Release 0.181.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-26T11:32:45+00:00"
+    },
     {
       "id": "6cd86eead6df60771d0d",
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -38,6 +56,15 @@
       "source": "Simon Willison",
       "category": "AI Agent",
       "published": "2026-12-25T11:31:54+00:00"
+    },
+    {
+      "id": "f5edce44daa7d00f9f06",
+      "title": "datasette-sparklines 0.1",
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-25T08:57:27+00:00"
     },
     {
       "id": "1e12594fb330e427a9dd",
@@ -1068,7 +1095,7 @@
     {
       "id": "fd9eeb21f7a3e12f1fad",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1271 # Comments: 749",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1279 # Comments: 752",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2121,7 +2148,7 @@
     {
       "id": "af2e248fe0dadfbff2cd",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 218 # Comments: 109",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 219 # Comments: 109",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2139,7 +2166,7 @@
     {
       "id": "12e8114589503195689b",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1907 # Comments: 690",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1990 # Comments: 713",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2148,7 +2175,7 @@
     {
       "id": "7c874882b5df32f6147e",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 493 # Comments: 245",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 494 # Comments: 247",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2202,7 +2229,7 @@
     {
       "id": "462a08d85d7aead4fd1d",
       "title": "The great AI freakout is coming",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 214 # Comments: 345",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 214 # Comments: 347",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2220,7 +2247,7 @@
     {
       "id": "dfcc79ca3eac0292d6b0",
       "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 194 # Comments: 141",
+      "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 195 # Comments: 145",
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3732,7 +3759,7 @@
     {
       "id": "713e9f9bd8fe9f1f1a84",
       "title": "I do not consent to be governed by AI corporations",
-      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 506 # Comments: 264",
+      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 506 # Comments: 265",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3858,7 +3885,7 @@
     {
       "id": "2fff01a0f22d10594b68",
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1327 # Comments: 586",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1329 # Comments: 586",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13472,33 +13499,6 @@
       "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
       "summary": "arXiv:2612.11933v1 Announce Type: new Abstract: Weight-space programming instills a capability in a trained network by executing a \\emph{weight program} that reads the current weights and returns an update to the weights. Once several programs are installed, removing an earlier one becomes ill-defined: later updates were computed from wei",
       "url": "https://arxiv.org/abs/2612.11933",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "a922b439ce4577f75820",
-      "title": "Debugging Tools for Reward Misalignment",
-      "summary": "arXiv:2612.11961v1 Announce Type: new Abstract: Training a reinforcement learning (RL) agent with a misspecified reward function can induce undesirable behavior, and writing a reward function that fully captures a designer's true objectives is difficult. In a survey of 38 RL practitioners, we find that reward design remains largely manual",
-      "url": "https://arxiv.org/abs/2612.11961",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "3aa01960301245b2c6de",
-      "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
-      "summary": "arXiv:2612.11965v1 Announce Type: new Abstract: Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question answering, not this workflow. Mortgage-Bench is a synthetic benchmark of 150 cases across FHA,",
-      "url": "https://arxiv.org/abs/2612.11965",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "ba422de02158c25c53dc",
-      "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
-      "summary": "arXiv:2612.11970v1 Announce Type: new Abstract: A contact world model can predict each action's outcomes and still give a touch too much weight when forecasting an untried action. SWAP (Shared World, Alternate Patch) tests that update using one observed touch and two replays of the same target action. Sharing or redrawing the local fricti",
-      "url": "https://arxiv.org/abs/2612.11970",
       "source": "arXiv AI",
       "category": "研究论文",
       "published": "2026-12-09T05:00:00+00:00"
