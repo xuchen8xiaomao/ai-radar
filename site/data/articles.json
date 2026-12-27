@@ -1,16 +1,106 @@
 {
-  "updated_at": "2026-12-27T05:39:40.666825+00:00",
+  "updated_at": "2026-12-27T18:02:28.879809+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
     {
+      "id": "1586da95983c3f9ad672",
+      "title": "rust-v0.181.0-alpha.31",
+      "summary": "Release 0.181.0-alpha.31",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-27T16:13:47+00:00"
+    },
+    {
+      "id": "626a9cf1fa76876d35b8",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source": "Google DeepMind",
+      "category": "大模型",
+      "published": "2026-12-27T14:50:31+00:00"
+    },
+    {
+      "id": "28d0c374a529f4d0225a",
+      "title": "0.181.0-alpha.30",
+      "summary": "Release 0.181.0-alpha.30",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-27T14:23:32+00:00"
+    },
+    {
+      "id": "460595537776b91b563a",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 190 # Comments: 114",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-27T13:29:24+00:00"
+    },
+    {
+      "id": "bd28c6e529969bc79216",
+      "title": "Publishing Git repos with a static site generator",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "source": "Simon Willison",
+      "category": "开源生态",
+      "published": "2026-12-27T12:25:25+00:00"
+    },
+    {
+      "id": "e47576676425218ae7ec",
+      "title": "Endings and Beginnings",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the ri",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-27T11:54:04+00:00"
+    },
+    {
+      "id": "57aa2403c8e75b79c011",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-27T10:05:56+00:00"
+    },
+    {
+      "id": "7b3de99414c3cc952595",
+      "title": "0.181.0-alpha.29",
+      "summary": "Release 0.181.0-alpha.29",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-27T10:03:08+00:00"
+    },
+    {
+      "id": "eff8738410548677860a",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 376 # Comments: 213",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-27T09:16:39+00:00"
+    },
+    {
+      "id": "9fb040c4a18a390d77ea",
+      "title": "0.181.0-alpha.28",
+      "summary": "Release 0.181.0-alpha.28",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-27T08:26:00+00:00"
+    },
+    {
       "id": "2a4fe77fd5fa9a05d1f7",
-      "title": "rust-v0.181.0-alpha.27",
+      "title": "0.181.0-alpha.27",
       "summary": "Release 0.181.0-alpha.27",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27",
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
-      "published": "2026-12-27T05:22:16+00:00"
+      "published": "2026-12-27T06:40:01+00:00"
     },
     {
       "id": "42f1ba3a72098c4a953f",
@@ -20,6 +110,15 @@
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
       "published": "2026-12-27T04:57:17+00:00"
+    },
+    {
+      "id": "5233420ebe3f11ceed25",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 114 # Comments: 57",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-27T04:46:00+00:00"
     },
     {
       "id": "bced184c3a253ec41c9d",
@@ -42,7 +141,7 @@
     {
       "id": "efdd5b455868ebf7a53b",
       "title": "US bill would require identity checks to download certain AI models",
-      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 118 # Comments: 57",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 133 # Comments: 73",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -51,7 +150,7 @@
     {
       "id": "a1b953cc9c440dc02fe2",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 170 # Comments: 232",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 209 # Comments: 335",
       "url": "https://news.ycombinator.com/item?id=51063812",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -60,7 +159,7 @@
     {
       "id": "45cdc552181d9f317c42",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 911 # Comments: 369",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1141 # Comments: 447",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1149,7 +1248,7 @@
     {
       "id": "fd9eeb21f7a3e12f1fad",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1281 # Comments: 756",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1283 # Comments: 757",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2202,7 +2301,7 @@
     {
       "id": "af2e248fe0dadfbff2cd",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 220 # Comments: 109",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 220 # Comments: 110",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2220,7 +2319,7 @@
     {
       "id": "12e8114589503195689b",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1998 # Comments: 731",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2003 # Comments: 736",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2229,7 +2328,7 @@
     {
       "id": "7c874882b5df32f6147e",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 494 # Comments: 247",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 494 # Comments: 246",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2283,7 +2382,7 @@
     {
       "id": "462a08d85d7aead4fd1d",
       "title": "The great AI freakout is coming",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 216 # Comments: 347",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 218 # Comments: 347",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2301,7 +2400,7 @@
     {
       "id": "dfcc79ca3eac0292d6b0",
       "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 195 # Comments: 145",
+      "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 195 # Comments: 146",
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3768,7 +3867,7 @@
     {
       "id": "58adffbf5c40c0cfff21",
       "title": "AI is worse for the climate than previously known",
-      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 167",
+      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 169",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3813,7 +3912,7 @@
     {
       "id": "713e9f9bd8fe9f1f1a84",
       "title": "I do not consent to be governed by AI corporations",
-      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 507 # Comments: 265",
+      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 507 # Comments: 264",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3867,7 +3966,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1592 # Comments: 335",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1594 # Comments: 337",
       "url": "https://mistral.ai/news/mistral-discovery",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3939,7 +4038,7 @@
     {
       "id": "2fff01a0f22d10594b68",
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1332 # Comments: 586",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1333 # Comments: 586",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13402,105 +13501,6 @@
       "url": "https://arxiv.org/abs/2612.12385",
       "source": "arXiv NLP",
       "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "f381a4499870fe47057f",
-      "title": "Constraint Lifecycle Tracking for Multi-Turn Instruction Following in Large Language Models",
-      "summary": "arXiv:2612.12404v1 Announce Type: new Abstract: Multi-turn instruction following is essential for reliable LLM-based assistants. However, when user requirements persist, change, or cease to apply across dialogue turns and topics, an assistant must determine which historical constraints remain valid for the current response. Existing metho",
-      "url": "https://arxiv.org/abs/2612.12404",
-      "source": "arXiv NLP",
-      "category": "大模型",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "07a412525b1ed019f2b5",
-      "title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
-      "summary": "arXiv:2612.12407v1 Announce Type: new Abstract: Given an input $X$, a large language model (LLM) outputs the probability $P(Y \\mid X)$ that an output $Y$ will follow. An LLM uses such probabilities to generate text, and a user may interpret a high probability as confidence that the output is correct. Yet $P(Y \\mid X)$ can be high even whe",
-      "url": "https://arxiv.org/abs/2612.12407",
-      "source": "arXiv NLP",
-      "category": "大模型",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "a410759fd1ccabc526e7",
-      "title": "Does Bias Jump at the Modality Boundary in LLM-based ASR?",
-      "summary": "arXiv:2612.12426v1 Announce Type: new Abstract: Speech recognition performs unevenly across speaker groups, but it is unclear how these disparities change when speech representations enter a language model. We study this transition in LLM-based ASR, where a trainable projector connects a frozen speech encoder to a frozen language model, b",
-      "url": "https://arxiv.org/abs/2612.12426",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "98c23da5b57dceec8520",
-      "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
-      "summary": "arXiv:2612.12439v1 Announce Type: new Abstract: Constrained by memory, Internet of Things (IoT) edge hubs and smart home gateways typically host a single 2B-4B small language model (SLM) process for both interactive queries and background memory maintenance. This setting faces three bottlenecks: compact models drop details and conflate pe",
-      "url": "https://arxiv.org/abs/2612.12439",
-      "source": "arXiv NLP",
-      "category": "AI Agent",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "f99e8398d9a1211b0199",
-      "title": "ReCAT: Recalibrating LLM Confidence on African-Language Tasks",
-      "summary": "arXiv:2612.12449v1 Announce Type: new Abstract: Large language models (LLMs) often exhibit high confidence in incorrect answers, highlighting the need for reliable confidence estimation, particularly across diverse tasks and underrepresented languages. We introduce \\textsc{ReCAT} (Recalibrating LLM Confidence on African-Language Tasks), a",
-      "url": "https://arxiv.org/abs/2612.12449",
-      "source": "arXiv NLP",
-      "category": "大模型",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "3c44cc258ee7864219ed",
-      "title": "Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents",
-      "summary": "arXiv:2612.12515v1 Announce Type: new Abstract: We present Stockmark-OCR, a 0.8B-parameter end-to-end structured OCR model for complex Japanese documents. Mixed vertical and horizontal writing, non-local reading orders induced by multi-column layouts and two-page spreads, a very large mixed character set, and handwriting make Japanese doc",
-      "url": "https://arxiv.org/abs/2612.12515",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "da48207bdce5b0597aee",
-      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
-      "summary": "arXiv:2612.12517v1 Announce Type: new Abstract: A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conc",
-      "url": "https://arxiv.org/abs/2612.12517",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "9400d80eceb99f944179",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "source": "arXiv AI",
-      "category": "大模型",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "ab7ed530c897d3b8cd61",
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing th",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "source": "arXiv AI",
-      "category": "大模型",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "54a20a79616969e9a933",
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "954a0509d9fa92d44ac3",
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the sear",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "source": "arXiv AI",
-      "category": "AI Agent",
       "published": "2026-12-09T05:00:00+00:00"
     }
   ]
