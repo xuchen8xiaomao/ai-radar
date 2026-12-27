@@ -1,12 +1,66 @@
 {
-  "updated_at": "2026-12-26T17:39:20.573612+00:00",
+  "updated_at": "2026-12-27T05:39:40.666825+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
     {
+      "id": "2a4fe77fd5fa9a05d1f7",
+      "title": "rust-v0.181.0-alpha.27",
+      "summary": "Release 0.181.0-alpha.27",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-27T05:22:16+00:00"
+    },
+    {
+      "id": "42f1ba3a72098c4a953f",
+      "title": "0.181.0-alpha.26",
+      "summary": "Release 0.181.0-alpha.26",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-27T04:57:17+00:00"
+    },
+    {
+      "id": "bced184c3a253ec41c9d",
+      "title": "0.181.0-alpha.25",
+      "summary": "Release 0.181.0-alpha.25",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-27T03:01:15+00:00"
+    },
+    {
+      "id": "9c7c312deb2028d06cf1",
+      "title": "0.181.0-alpha.24",
+      "summary": "Release 0.181.0-alpha.24",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-27T01:14:50+00:00"
+    },
+    {
+      "id": "efdd5b455868ebf7a53b",
+      "title": "US bill would require identity checks to download certain AI models",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 118 # Comments: 57",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-26T23:38:35+00:00"
+    },
+    {
+      "id": "a1b953cc9c440dc02fe2",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 170 # Comments: 232",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-26T17:23:59+00:00"
+    },
+    {
       "id": "45cdc552181d9f317c42",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 157 # Comments: 67",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 911 # Comments: 369",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1095,7 +1149,7 @@
     {
       "id": "fd9eeb21f7a3e12f1fad",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1279 # Comments: 752",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1281 # Comments: 756",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2148,7 +2202,7 @@
     {
       "id": "af2e248fe0dadfbff2cd",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 219 # Comments: 109",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 220 # Comments: 109",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2166,7 +2220,7 @@
     {
       "id": "12e8114589503195689b",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1990 # Comments: 713",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1998 # Comments: 731",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2229,7 +2283,7 @@
     {
       "id": "462a08d85d7aead4fd1d",
       "title": "The great AI freakout is coming",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 214 # Comments: 347",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 216 # Comments: 347",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3759,7 +3813,7 @@
     {
       "id": "713e9f9bd8fe9f1f1a84",
       "title": "I do not consent to be governed by AI corporations",
-      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 506 # Comments: 265",
+      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 507 # Comments: 265",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3885,7 +3939,7 @@
     {
       "id": "2fff01a0f22d10594b68",
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1329 # Comments: 586",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1332 # Comments: 586",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13447,60 +13501,6 @@
       "url": "https://arxiv.org/abs/2612.11771",
       "source": "arXiv AI",
       "category": "AI Agent",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "bf44ed649eacec2f5177",
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model to reduce severe failures while preserving",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "0f24df051b04a4303fe4",
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we ",
-      "url": "https://arxiv.org/abs/2612.11826",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "3cd325284465c7a0a4bc",
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "summary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy",
-      "url": "https://arxiv.org/abs/2612.11856",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "34bbde911c95a43afa9d",
-      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "summary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-aware benchmark spanning bridge inspection",
-      "url": "https://arxiv.org/abs/2612.11870",
-      "source": "arXiv AI",
-      "category": "AI Agent",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "d0463e6c86606f8868f2",
-      "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
-      "summary": "arXiv:2612.11929v1 Announce Type: new Abstract: Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems is inherently challenging, especially with dynamic conditions such as leakages, bursts, and demand uncertainties. Sparse sensors ar",
-      "url": "https://arxiv.org/abs/2612.11929",
-      "source": "arXiv AI",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "380035e44924080d99f4",
-      "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
-      "summary": "arXiv:2612.11933v1 Announce Type: new Abstract: Weight-space programming instills a capability in a trained network by executing a \\emph{weight program} that reads the current weights and returns an update to the weights. Once several programs are installed, removing an earlier one becomes ill-defined: later updates were computed from wei",
-      "url": "https://arxiv.org/abs/2612.11933",
-      "source": "arXiv AI",
-      "category": "研究论文",
       "published": "2026-12-09T05:00:00+00:00"
     }
   ]
