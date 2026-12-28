@@ -1,16 +1,88 @@
 {
-  "updated_at": "2026-12-28T06:20:03.700785+00:00",
+  "updated_at": "2026-12-28T22:24:05.256758+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
     {
+      "id": "26bdf62190383578cced",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 128 # Comments: 22",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-28T18:06:20+00:00"
+    },
+    {
+      "id": "9d21573280f4457b3c9a",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-28T18:05:17+00:00"
+    },
+    {
+      "id": "76e1e44733a618738064",
+      "title": "0.181.0-alpha.34",
+      "summary": "Release 0.181.0-alpha.34",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+      "source": "OpenAI Codex Releases",
+      "category": "AI Agent",
+      "published": "2026-12-28T18:03:38+00:00"
+    },
+    {
+      "id": "5a65675dce8cfc5e80bd",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and sessio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-28T17:08:11+00:00"
+    },
+    {
+      "id": "fe812e200199a8362d19",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and ",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-28T16:30:45+00:00"
+    },
+    {
+      "id": "2962f1a0774c099d51eb",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "source": "Google AI",
+      "category": "AI 产品",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "d221217932351ee07be4",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 368 # Comments: 175",
+      "url": "https://somebodygpt.com/",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-28T12:39:41+00:00"
+    },
+    {
       "id": "3f31ccf034caa3c059b7",
-      "title": "rust-v0.181.0-alpha.33",
+      "title": "0.181.0-alpha.33",
       "summary": "Release 0.181.0-alpha.33",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
       "source": "OpenAI Codex Releases",
       "category": "AI Agent",
-      "published": "2026-12-28T05:47:03+00:00"
+      "published": "2026-12-28T07:01:10+00:00"
+    },
+    {
+      "id": "72209a6e923f295fd9a8",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 180 # Comments: 146",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-28T00:19:36+00:00"
     },
     {
       "id": "4325d4e9d4ae5224ac5f",
@@ -24,7 +96,7 @@
     {
       "id": "3cfe295f23021aa834e6",
       "title": "AI debt insurance cost surges to record level",
-      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 213 # Comments: 150",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 236 # Comments: 164",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -33,7 +105,7 @@
     {
       "id": "6a91f453d22cfea2c8c0",
       "title": "Things AI won't do in 2027",
-      "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 107 # Comments: 98",
+      "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 115 # Comments: 101",
       "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -69,7 +141,7 @@
     {
       "id": "460595537776b91b563a",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 390 # Comments: 302",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 431 # Comments: 340",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -114,7 +186,7 @@
     {
       "id": "eff8738410548677860a",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 541 # Comments: 266",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 567 # Comments: 276",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -150,7 +222,7 @@
     {
       "id": "5233420ebe3f11ceed25",
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 143 # Comments: 73",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 147 # Comments: 80",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -177,7 +249,7 @@
     {
       "id": "efdd5b455868ebf7a53b",
       "title": "US bill would require identity checks to download certain AI models",
-      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 136 # Comments: 75",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 136 # Comments: 76",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -186,7 +258,7 @@
     {
       "id": "a1b953cc9c440dc02fe2",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 219 # Comments: 359",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 230 # Comments: 381",
       "url": "https://news.ycombinator.com/item?id=51063812",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -195,7 +267,7 @@
     {
       "id": "45cdc552181d9f317c42",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1179 # Comments: 467",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1198 # Comments: 474",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1284,7 +1356,7 @@
     {
       "id": "fd9eeb21f7a3e12f1fad",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1285 # Comments: 758",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1287 # Comments: 760",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2355,7 +2427,7 @@
     {
       "id": "12e8114589503195689b",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2006 # Comments: 737",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2013 # Comments: 738",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2364,7 +2436,7 @@
     {
       "id": "7c874882b5df32f6147e",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 497 # Comments: 246",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 498 # Comments: 246",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2413,12 +2485,12 @@
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
       "source": "Google Research",
       "category": "研究论文",
-      "published": "2026-12-23T15:21:10+00:00"
+      "published": "2026-12-23T15:21:00+00:00"
     },
     {
       "id": "462a08d85d7aead4fd1d",
       "title": "The great AI freakout is coming",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 218 # Comments: 348",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 219 # Comments: 348",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13427,78 +13499,6 @@
       "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination",
       "summary": "arXiv:2612.11997v1 Announce Type: new Abstract: Compressed reasoning models are usually validated by one accuracy value at one generation budget, which hides how long chain-of-thought breaks. We study 84 compressed variant-task combinations of six reasoning models from three families, on math, science, general reasoning and code. Severe c",
       "url": "https://arxiv.org/abs/2612.11997",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "b8535d5322e609686876",
-      "title": "BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection",
-      "summary": "arXiv:2612.12091v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly being used to identify discriminatory or harmful language in institutional settings, where text is often formal, legalistic, and policy-oriented. However, existing bias evaluation frameworks for LLMs largely rely on informal, synthetic, crowd-sou",
-      "url": "https://arxiv.org/abs/2612.12091",
-      "source": "arXiv NLP",
-      "category": "大模型",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "1d6ba78f1d77dfb05d00",
-      "title": "How robust are MedGemma 2's medical gains? An independent, contamination-aware audit against its own base model",
-      "summary": "arXiv:2612.12130v1 Announce Type: new Abstract: MedGemma 2 is a medically post-trained version of Gemma 4 with an unchanged architecture. Its developer reports an 8.3-point MedQA gain over Gemma 4, and its model card names MedQA, MedMCQA and PubMedQA among its training data. We audited MedGemma 2 against its own base model, which shares i",
-      "url": "https://arxiv.org/abs/2612.12130",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "a54761a4b6a441e95e70",
-      "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
-      "summary": "arXiv:2612.12131v1 Announce Type: new Abstract: Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone line a model that completes a call four times in five is not usable, and",
-      "url": "https://arxiv.org/abs/2612.12131",
-      "source": "arXiv NLP",
-      "category": "AI Agent",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "23af99d657018fee1b3a",
-      "title": "LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints",
-      "summary": "arXiv:2612.12138v1 Announce Type: new Abstract: Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. But this number is a lossy projection: it collapses how a model produces an answer down to whether its first attempt is correct, discarding information that bears directly on deploymen",
-      "url": "https://arxiv.org/abs/2612.12138",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "1835cd2181a0bafe1461",
-      "title": "Discourse Boundaries Shape Context Retrieval in Language Models",
-      "summary": "arXiv:2612.12193v1 Announce Type: new Abstract: How do discourse boundaries influence which information language models retrieve from context? We study punctuation and chat-template delimiters using controlled random-token sequences and natural-language prompts. Across tasks, boundary placement strengthens induction and changes the relati",
-      "url": "https://arxiv.org/abs/2612.12193",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "5e4e21ff9ddc3c325fc7",
-      "title": "Label-Free Crosslingual Alignment for Visual Question Answering",
-      "summary": "arXiv:2612.12195v1 Announce Type: new Abstract: Vision-language models show crosslingual disparities on visual question answering (VQA) tasks, even when the model is allowed to reason in a high-resource language like English. We find that these disparities are largely predicted by differences in hidden-state representations of image token",
-      "url": "https://arxiv.org/abs/2612.12195",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "76c881c23e1bb0979d46",
-      "title": "Constraining Autoregressive Language Models to Attested Token Transitions with a Corpus-Built Graph",
-      "summary": "arXiv:2612.12206v1 Announce Type: new Abstract: Finite-corpus language modeling offers an opportunity to make local generation constraints explicit rather than learn them entirely through model parameters. We integrate Token-Merged Graphs (TMGs), deterministic transition memories that merge all occurrences of a token and retain attested d",
-      "url": "https://arxiv.org/abs/2612.12206",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "712855cd90d6c6795ac2",
-      "title": "DepMem: Reusable Dependency Memory for Syntax-Conditioned Lexical Reconstruction",
-      "summary": "arXiv:2612.12212v1 Announce Type: new Abstract: Explicit graph memory turns recurring dependency relationships into a reusable resource for lexical prediction. We introduce DepMem, a persistent directed graph over training-corpus lemma--part-of-speech types, and DepMem-MLM, which couples graph-neighborhood candidate intersections with dir",
-      "url": "https://arxiv.org/abs/2612.12212",
       "source": "arXiv NLP",
       "category": "研究论文",
       "published": "2026-12-09T05:00:00+00:00"
