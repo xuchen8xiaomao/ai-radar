@@ -1,12 +1,21 @@
 {
-  "updated_at": "2026-12-28T22:24:05.256758+00:00",
+  "updated_at": "2026-12-29T07:00:21.922302+00:00",
   "source_count": 19,
   "success_count": 16,
   "articles": [
     {
+      "id": "b212315160103eca21bb",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 231 # Comments: 121",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-29T04:13:21+00:00"
+    },
+    {
       "id": "26bdf62190383578cced",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 128 # Comments: 22",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 155 # Comments: 26",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -60,7 +69,7 @@
     {
       "id": "d221217932351ee07be4",
       "title": "SomebodyGPT – Humans Replace AI",
-      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 368 # Comments: 175",
+      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 387 # Comments: 176",
       "url": "https://somebodygpt.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -78,7 +87,7 @@
     {
       "id": "72209a6e923f295fd9a8",
       "title": "AI in 2050: Three obsessions and a utopia",
-      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 180 # Comments: 146",
+      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 182 # Comments: 153",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -96,7 +105,7 @@
     {
       "id": "3cfe295f23021aa834e6",
       "title": "AI debt insurance cost surges to record level",
-      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 236 # Comments: 164",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 236 # Comments: 166",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -141,7 +150,7 @@
     {
       "id": "460595537776b91b563a",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 431 # Comments: 340",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 434 # Comments: 341",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -186,7 +195,7 @@
     {
       "id": "eff8738410548677860a",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 567 # Comments: 276",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 569 # Comments: 277",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -222,7 +231,7 @@
     {
       "id": "5233420ebe3f11ceed25",
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 147 # Comments: 80",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 149 # Comments: 81",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -249,16 +258,25 @@
     {
       "id": "efdd5b455868ebf7a53b",
       "title": "US bill would require identity checks to download certain AI models",
-      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 136 # Comments: 76",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 137 # Comments: 76",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "source": "Hacker News AI",
       "category": "AI 产品",
       "published": "2026-12-26T23:38:35+00:00"
     },
     {
+      "id": "b8020693907f85456c95",
+      "title": "Biology won't fall to AI the way math did",
+      "summary": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 139 # Comments: 226",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-26T19:49:28+00:00"
+    },
+    {
       "id": "a1b953cc9c440dc02fe2",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 230 # Comments: 381",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 235 # Comments: 385",
       "url": "https://news.ycombinator.com/item?id=51063812",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -267,7 +285,7 @@
     {
       "id": "45cdc552181d9f317c42",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1198 # Comments: 474",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1201 # Comments: 476",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2427,7 +2445,7 @@
     {
       "id": "12e8114589503195689b",
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2013 # Comments: 738",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2014 # Comments: 740",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13481,24 +13499,6 @@
       "title": "Beyond Reduction: Formalizing Undecidability Via Effective Inseparability",
       "summary": "arXiv:2612.11972v1 Announce Type: new Abstract: Proving the undecidability of a problem is often most easily accomplished by the method of reduction: provide a computable translation from a known undecidable problem into the one of interest. Some problems resist proof by this traditional technique and allow much cleaner proof by the techn",
       "url": "https://arxiv.org/abs/2612.11972",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "ddab0985ba56950db952",
-      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
-      "summary": "arXiv:2612.11982v1 Announce Type: new Abstract: LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to ",
-      "url": "https://arxiv.org/abs/2612.11982",
-      "source": "arXiv NLP",
-      "category": "AI Agent",
-      "published": "2026-12-09T05:00:00+00:00"
-    },
-    {
-      "id": "3f9b7b89853ced9cc755",
-      "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination",
-      "summary": "arXiv:2612.11997v1 Announce Type: new Abstract: Compressed reasoning models are usually validated by one accuracy value at one generation budget, which hides how long chain-of-thought breaks. We study 84 compressed variant-task combinations of six reasoning models from three families, on math, science, general reasoning and code. Severe c",
-      "url": "https://arxiv.org/abs/2612.11997",
       "source": "arXiv NLP",
       "category": "研究论文",
       "published": "2026-12-09T05:00:00+00:00"
