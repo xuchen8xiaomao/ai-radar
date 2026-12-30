@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-30T06:15:40.033208+00:00",
+  "updated_at": "2026-12-30T19:28:44.496473+00:00",
   "source_count": 19,
   "success_count": 19,
   "articles": [
+    {
+      "id": "6e70aac713bf980f6c4b",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-30T19:26:23+00:00"
+    },
+    {
+      "id": "79d711bb4ae6711515fc",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-30T16:32:47+00:00"
+    },
+    {
+      "id": "ecb7c70eb7b62725f9b6",
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+      "source": "AWS Machine Learning",
+      "category": "AI Agent",
+      "published": "2026-12-30T16:30:52+00:00"
+    },
+    {
+      "id": "a9672faeed382c7ebf79",
+      "title": "Quoting Helen Toner",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthoriz",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2026-12-30T12:44:22+00:00"
+    },
     {
       "id": "4217f0b66a0bdeba2ccd",
       "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
@@ -949,6 +985,15 @@
       "published": "2026-12-30T05:00:00+00:00"
     },
     {
+      "id": "ff4476206bc50de60f5c",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 106 # Comments: 124",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-30T02:47:06+00:00"
+    },
+    {
       "id": "7576effde48e39524747",
       "title": "Jarvis",
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
@@ -1014,16 +1059,25 @@
     {
       "id": "8b9d52501178ccbe4732",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 704 # Comments: 405",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 718 # Comments: 421",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
       "published": "2026-12-29T11:37:46+00:00"
     },
     {
+      "id": "ed9098a7bc84453f3ed5",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then ",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "Hacker News AI",
+      "category": "AI Agent",
+      "published": "2026-12-29T11:30:35+00:00"
+    },
+    {
       "id": "72fa526c7d36970bf123",
       "title": "AI is making everything sound the same",
-      "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 155 # Comments: 81",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 155 # Comments: 82",
       "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1977,11 +2031,20 @@
     {
       "id": "b212315160103eca21bb",
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 464 # Comments: 237",
+      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 470 # Comments: 239",
       "url": "https://emeraldbook.org/news/dec-2526-2",
       "source": "Hacker News AI",
       "category": "AI 产品",
       "published": "2026-12-29T04:13:21+00:00"
+    },
+    {
+      "id": "aee40ad89eeb7dd8fd30",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "summary": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 100 # Comments: 2",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-28T23:38:45+00:00"
     },
     {
       "id": "26bdf62190383578cced",
@@ -2040,7 +2103,7 @@
     {
       "id": "d221217932351ee07be4",
       "title": "SomebodyGPT – Humans Replace AI",
-      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 399 # Comments: 181",
+      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 401 # Comments: 182",
       "url": "https://somebodygpt.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2058,7 +2121,7 @@
     {
       "id": "72209a6e923f295fd9a8",
       "title": "AI in 2050: Three obsessions and a utopia",
-      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 186 # Comments: 161",
+      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 186 # Comments: 160",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2202,7 +2265,7 @@
     {
       "id": "5233420ebe3f11ceed25",
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 151 # Comments: 82",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 151 # Comments: 83",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2238,7 +2301,7 @@
     {
       "id": "b8020693907f85456c95",
       "title": "Biology won't fall to AI the way math did",
-      "summary": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 156 # Comments: 271",
+      "summary": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 156 # Comments: 274",
       "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2247,7 +2310,7 @@
     {
       "id": "a1b953cc9c440dc02fe2",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 241 # Comments: 395",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 241 # Comments: 397",
       "url": "https://news.ycombinator.com/item?id=51063812",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2256,7 +2319,7 @@
     {
       "id": "45cdc552181d9f317c42",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1206 # Comments: 476",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1207 # Comments: 476",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13439,69 +13502,6 @@
       "source": "OpenAI News",
       "category": "大模型",
       "published": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "5410625b4f9dcddccce5",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI News",
-      "category": "大模型",
-      "published": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "cf43bdf1328935a67eb6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI News",
-      "category": "AI Agent",
-      "published": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "c080168af43115891d8f",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a w",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "source": "Simon Willison",
-      "category": "AI Agent",
-      "published": "2026-12-13T23:45:15+00:00"
-    },
-    {
-      "id": "36f69b9bba569b8009a0",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman s",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "source": "Simon Willison",
-      "category": "AI Agent",
-      "published": "2026-12-13T22:16:51+00:00"
-    },
-    {
-      "id": "85dbfcb0f4a8a0032b12",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 452 # Comments: 297",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "source": "Hacker News AI",
-      "category": "AI 产品",
-      "published": "2026-12-13T19:06:06+00:00"
-    },
-    {
-      "id": "d5827ccf0e7b05c35956",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 108 # Comments: 76",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "source": "Hacker News AI",
-      "category": "AI Agent",
-      "published": "2026-12-13T18:47:49+00:00"
-    },
-    {
-      "id": "0576741ce87bead7f5c4",
-      "title": "Release v0.75.0-nightly.20261213.g2ecf9dce4",
-      "summary": "Full Changelog : v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
-      "source": "Gemini CLI Releases",
-      "category": "AI Agent",
-      "published": "2026-12-13T01:28:47+00:00"
     }
   ]
 }
