@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-31T06:13:27.602767+00:00",
+  "updated_at": "2026-12-31T19:48:13.617996+00:00",
   "source_count": 19,
   "success_count": 19,
   "articles": [
+    {
+      "id": "40c085c69cc0605bf7cb",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
+      "source": "AWS Machine Learning",
+      "category": "行业应用",
+      "published": "2026-12-31T17:56:15+00:00"
+    },
+    {
+      "id": "e1ff8df9af7965d31e31",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 457 # Comments: 458",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-31T09:16:33+00:00"
+    },
+    {
+      "id": "df776ae752ff0ccc8ca1",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 180 # Comments: 96",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-31T08:00:01+00:00"
+    },
     {
       "id": "a687e02050296bf7405d",
       "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
@@ -969,7 +996,7 @@
     {
       "id": "0e93454cb2159b50d474",
       "title": "Nobody asked for this AI future",
-      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 185 # Comments: 201",
+      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 199 # Comments: 223",
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -987,7 +1014,7 @@
     {
       "id": "45196804f947b1376746",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 498 # Comments: 408",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 553 # Comments: 437",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1968,7 +1995,7 @@
     {
       "id": "ff4476206bc50de60f5c",
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 111 # Comments: 127",
+      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 116 # Comments: 132",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1991,6 +2018,15 @@
       "source": "Simon Willison",
       "category": "AI Agent",
       "published": "2026-12-30T01:19:23+00:00"
+    },
+    {
+      "id": "bd9980bea6647d2dc4f8",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "AI Agent",
+      "published": "2026-12-30T00:00:00+00:00"
     },
     {
       "id": "b43fb694a8894f0715bc",
@@ -2040,7 +2076,7 @@
     {
       "id": "8b9d52501178ccbe4732",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 722 # Comments: 423",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 725 # Comments: 423",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3012,7 +3048,7 @@
     {
       "id": "b212315160103eca21bb",
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 474 # Comments: 246",
+      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 474 # Comments: 248",
       "url": "https://emeraldbook.org/news/dec-2526-2",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3084,7 +3120,7 @@
     {
       "id": "d221217932351ee07be4",
       "title": "SomebodyGPT – Humans Replace AI",
-      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 401 # Comments: 184",
+      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 402 # Comments: 184",
       "url": "https://somebodygpt.com/",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3120,7 +3156,7 @@
     {
       "id": "3cfe295f23021aa834e6",
       "title": "AI debt insurance cost surges to record level",
-      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 238 # Comments: 166",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 239 # Comments: 166",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3210,7 +3246,7 @@
     {
       "id": "eff8738410548677860a",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 580 # Comments: 280",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 580 # Comments: 282",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3282,7 +3318,7 @@
     {
       "id": "b8020693907f85456c95",
       "title": "Biology won't fall to AI the way math did",
-      "summary": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 156 # Comments: 275",
+      "summary": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 156 # Comments: 276",
       "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13465,42 +13501,6 @@
       "url": "https://arxiv.org/abs/2612.19764",
       "source": "arXiv NLP",
       "category": "大模型",
-      "published": "2026-12-15T05:00:00+00:00"
-    },
-    {
-      "id": "374a659cfaeb8a61e380",
-      "title": "Near-Miss Context Contamination and Language-Asymmetric Evidence Arbitration in LLMs",
-      "summary": "arXiv:2612.19806v1 Announce Type: new Abstract: Retrieval-augmented generation assumes that language models can use relevant context while rejecting semantically related but non-evidential context. Further, multilingual retrieval adds a second assumption that when evidence appears in different languages, models arbitrate by factual conten",
-      "url": "https://arxiv.org/abs/2612.19806",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-15T05:00:00+00:00"
-    },
-    {
-      "id": "ec14f232a03cc1a37166",
-      "title": "Tracking Evolving Needs: Discovering and Naming Dynamic Intents in Customer Service Dialogues",
-      "summary": "arXiv:2612.19824v1 Announce Type: new Abstract: Open-world dialogue systems must handle utterances with unseen intents, making new intent discovery (NID) an essential task. We propose a novel NID framework that integrates contrastive learning with frozen large language model (LLM) embeddings to produce discriminative representations while",
-      "url": "https://arxiv.org/abs/2612.19824",
-      "source": "arXiv NLP",
-      "category": "大模型",
-      "published": "2026-12-15T05:00:00+00:00"
-    },
-    {
-      "id": "c67486e2374b820cb6cf",
-      "title": "Similar but Not Asserted: RELEVER, a Benchmark for Relation Evidence Retrieval",
-      "summary": "arXiv:2612.19826v1 Announce Type: new Abstract: High-stakes applications demand retrieving textual evidence for specific relational facts rather than broad topical similarity. However, standard retrieval benchmarks focus on general semantic relevance, masking dense models' inability to filter out superficially similar distractors. To addr",
-      "url": "https://arxiv.org/abs/2612.19826",
-      "source": "arXiv NLP",
-      "category": "研究论文",
-      "published": "2026-12-15T05:00:00+00:00"
-    },
-    {
-      "id": "b77d76eb9b21b71b067a",
-      "title": "DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention",
-      "summary": "arXiv:2612.19852v1 Announce Type: new Abstract: Block diffusion drafters propose several tokens in parallel, but reading the full history on every draft pass becomes expensive as the context grows. Dynamic sparse attention can reduce these reads, yet retrieving history independently for each draft position repeats the search and limits ke",
-      "url": "https://arxiv.org/abs/2612.19852",
-      "source": "arXiv NLP",
-      "category": "研究论文",
       "published": "2026-12-15T05:00:00+00:00"
     }
   ]
