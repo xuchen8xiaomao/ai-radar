@@ -1,8 +1,35 @@
 {
-  "updated_at": "2027-01-01T06:47:39.018837+00:00",
+  "updated_at": "2027-01-01T19:48:08.567087+00:00",
   "source_count": 19,
   "success_count": 19,
   "articles": [
+    {
+      "id": "4db3c5b9931897c7165a",
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 183 # Comments: 126",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2027-01-01T15:42:20+00:00"
+    },
+    {
+      "id": "76827ba187889bec73b4",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 362 # Comments: 303",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2027-01-01T15:04:49+00:00"
+    },
+    {
+      "id": "6eb3248358fcd894eff6",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 176 # Comments: 401",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2027-01-01T13:04:49+00:00"
+    },
     {
       "id": "485af53fde999bc47125",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
@@ -969,7 +996,7 @@
     {
       "id": "b6778c55dd7a2b251bdf",
       "title": "AI isn't out of control. Its CEOs are",
-      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 156 # Comments: 38",
+      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 188 # Comments: 49",
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -996,11 +1023,20 @@
     {
       "id": "6503424f519c35ec7463",
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 176 # Comments: 124",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 208 # Comments: 170",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News AI",
       "category": "AI 产品",
       "published": "2026-12-31T22:05:10+00:00"
+    },
+    {
+      "id": "bb1429515c277ff4fa3e",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 103 # Comments: 36",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2026-12-31T19:27:22+00:00"
     },
     {
       "id": "40c085c69cc0605bf7cb",
@@ -1014,7 +1050,7 @@
     {
       "id": "e1ff8df9af7965d31e31",
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 507 # Comments: 514",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 527 # Comments: 543",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1023,7 +1059,7 @@
     {
       "id": "df776ae752ff0ccc8ca1",
       "title": "California outlaws free AI tools that won't tag your pictures",
-      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 190 # Comments: 99",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 194 # Comments: 102",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1984,6 +2020,15 @@
       "published": "2026-12-31T00:15:33+00:00"
     },
     {
+      "id": "bd9980bea6647d2dc4f8",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "AI Agent",
+      "published": "2026-12-31T00:00:00+00:00"
+    },
+    {
       "id": "7383b16ce4cbe0b32e7a",
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
       "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
@@ -1995,7 +2040,7 @@
     {
       "id": "0e93454cb2159b50d474",
       "title": "Nobody asked for this AI future",
-      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 200 # Comments: 227",
+      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 201 # Comments: 227",
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2013,7 +2058,7 @@
     {
       "id": "45196804f947b1376746",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 562 # Comments: 446",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 569 # Comments: 447",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3019,15 +3064,6 @@
       "published": "2026-12-30T01:19:23+00:00"
     },
     {
-      "id": "bd9980bea6647d2dc4f8",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face",
-      "category": "AI Agent",
-      "published": "2026-12-30T00:00:00+00:00"
-    },
-    {
       "id": "b43fb694a8894f0715bc",
       "title": "Datasette video advent calendar retrospective",
       "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garci",
@@ -3075,7 +3111,7 @@
     {
       "id": "de418aee9d67366f4be9",
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "summary": "Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 136 # Comments: 101",
+      "summary": "Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 143 # Comments: 104",
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3084,7 +3120,7 @@
     {
       "id": "8b9d52501178ccbe4732",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 726 # Comments: 423",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 727 # Comments: 423",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -4056,7 +4092,7 @@
     {
       "id": "b212315160103eca21bb",
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 476 # Comments: 248",
+      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 478 # Comments: 248",
       "url": "https://emeraldbook.org/news/dec-2526-2",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -4146,7 +4182,7 @@
     {
       "id": "72209a6e923f295fd9a8",
       "title": "AI in 2050: Three obsessions and a utopia",
-      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 187 # Comments: 160",
+      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 187 # Comments: 161",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13463,42 +13499,6 @@
       "title": "BCG-FM 2: Poly-Window Contrastive Learning for Estimating Biological Age from Ambient Cardiac Health Sensing",
       "summary": "arXiv:2612.23270v1 Announce Type: new Abstract: Ambient bed ballistocardiography (BCG) captures mechanical signals from heartbeats, breathing, and body movements during sleep. A foundation model for bed BCG (BCG-FM) showed that frozen features learned from pairs of windows can be used to estimate age. We introduce BCG-FM 2, which extends ",
       "url": "https://arxiv.org/abs/2612.23270",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-      "id": "c4b953c74558e4d60b59",
-      "title": "Meta-Learning Adaptations for Pretrained Language Models",
-      "summary": "arXiv:2612.23287v1 Announce Type: new Abstract: Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regr",
-      "url": "https://arxiv.org/abs/2612.23287",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-      "id": "4d8168db416798e2bcd4",
-      "title": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
-      "summary": "arXiv:2612.23293v1 Announce Type: new Abstract: LLMs are pre-trained on third-party data collected from sources that are difficult and costly to filter. This creates opportunities for malicious actors to influence model behavior. Prior work has shown that web-scale training datasets can be poisoned and that poisoning-induced behaviors oft",
-      "url": "https://arxiv.org/abs/2612.23293",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-      "id": "e91b6687f08077cc18a7",
-      "title": "Ask Twice: Turning a Frozen Quantile Forecaster into a Path Generator",
-      "summary": "arXiv:2612.23306v1 Announce Type: new Abstract: Time-series foundation models forecast each future step separately, as a set of quantiles, but many decisions depend on the whole path: whether a peak crosses a limit or when it comes. Training-free methods couple the steps with a dependence estimated from the history, which ignores what the",
-      "url": "https://arxiv.org/abs/2612.23306",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-      "id": "74f3eee77c6461b8c4b0",
-      "title": "Global Geometry Hides Local Conflict: Coordinate-Level Control of Preference Drift Under Continual Learning",
-      "summary": "arXiv:2612.23314v1 Announce Type: new Abstract: Later post-training can change a language model's learned preferences, but geometric controls typically summarize interference through a global norm or inner product. We test whether aggregation hides preference-conflicting structure in realized updates. Starting from preference-tuned Qwen3-",
-      "url": "https://arxiv.org/abs/2612.23314",
       "source": "arXiv ML",
       "category": "研究论文",
       "published": "2026-12-16T05:00:00+00:00"
