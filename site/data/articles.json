@@ -1,8 +1,26 @@
 {
-  "updated_at": "2027-01-02T06:03:20.575334+00:00",
+  "updated_at": "2027-01-02T18:20:32.677520+00:00",
   "source_count": 19,
   "success_count": 18,
   "articles": [
+    {
+      "id": "8758e5adc9edd506e659",
+      "title": "AI doesn't seem to have lifted productivity",
+      "summary": "Article URL: https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity Comments URL: https://news.ycombinator.com/item?id=51161766 Points: 189 # Comments: 259",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "source": "Hacker News AI",
+      "category": "AI 产品",
+      "published": "2027-01-02T16:32:42+00:00"
+    },
+    {
+      "id": "8b77aa5fb04a71cb7076",
+      "title": "No more trivial problems",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial",
+      "source": "Simon Willison",
+      "category": "AI Agent",
+      "published": "2027-01-02T09:01:52+00:00"
+    },
     {
       "id": "485af53fde999bc47125",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
@@ -654,7 +672,7 @@
     {
       "id": "0869366599d4b2be7335",
       "title": "Detecting speech without AI in just 18 KiB of C",
-      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 191 # Comments: 32",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 287 # Comments: 53",
       "url": "https://arxiv.org/abs/2612.49265",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -663,7 +681,7 @@
     {
       "id": "9f820c21494a961e1c1a",
       "title": "Crusader Kings III and AI Use",
-      "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 106 # Comments: 147",
+      "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 122 # Comments: 165",
       "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -672,7 +690,7 @@
     {
       "id": "4db3c5b9931897c7165a",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 343 # Comments: 210",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 450 # Comments: 259",
       "url": "https://timjansen.id/p/feed/post/21",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -681,7 +699,7 @@
     {
       "id": "76827ba187889bec73b4",
       "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 446 # Comments: 391",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 472 # Comments: 444",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -699,7 +717,7 @@
     {
       "id": "6eb3248358fcd894eff6",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 484 # Comments: 979",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 597 # Comments: 1155",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1041,7 +1059,7 @@
     {
       "id": "b6778c55dd7a2b251bdf",
       "title": "AI isn't out of control. Its CEOs are",
-      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 194 # Comments: 49",
+      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 196 # Comments: 50",
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1068,7 +1086,7 @@
     {
       "id": "6503424f519c35ec7463",
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 212 # Comments: 178",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 216 # Comments: 183",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1095,7 +1113,7 @@
     {
       "id": "e1ff8df9af7965d31e31",
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 530 # Comments: 549",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 537 # Comments: 551",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -1104,7 +1122,7 @@
     {
       "id": "df776ae752ff0ccc8ca1",
       "title": "California outlaws free AI tools that won't tag your pictures",
-      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 194 # Comments: 103",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 196 # Comments: 103",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2085,7 +2103,7 @@
     {
       "id": "0e93454cb2159b50d474",
       "title": "Nobody asked for this AI future",
-      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 201 # Comments: 227",
+      "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 202 # Comments: 227",
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -2103,7 +2121,7 @@
     {
       "id": "45196804f947b1376746",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 571 # Comments: 447",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 574 # Comments: 447",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3156,7 +3174,7 @@
     {
       "id": "de418aee9d67366f4be9",
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "summary": "Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 145 # Comments: 107",
+      "summary": "Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 147 # Comments: 107",
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -3165,7 +3183,7 @@
     {
       "id": "8b9d52501178ccbe4732",
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 729 # Comments: 423",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 730 # Comments: 424",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -4137,7 +4155,7 @@
     {
       "id": "b212315160103eca21bb",
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 478 # Comments: 248",
+      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 482 # Comments: 248",
       "url": "https://emeraldbook.org/news/dec-2526-2",
       "source": "Hacker News AI",
       "category": "AI 产品",
@@ -13483,24 +13501,6 @@
       "url": "https://arxiv.org/abs/2612.23184",
       "source": "arXiv ML",
       "category": "研究论文",
-      "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-      "id": "583fa862f2f86237dfcf",
-      "title": "Prompt Optimization for Decision Models",
-      "summary": "arXiv:2612.23206v1 Announce Type: new Abstract: Decision models are LLM APIs that take a list of options, each a name and a short description, and return a probability for every option. With the model fixed, the option texts are what a user can change. We show how to adapt open prompt optimizers to this setting and what to expect from the",
-      "url": "https://arxiv.org/abs/2612.23206",
-      "source": "arXiv ML",
-      "category": "研究论文",
-      "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-      "id": "0d36bb70e687890825ae",
-      "title": "Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization",
-      "summary": "arXiv:2612.23217v1 Announce Type: new Abstract: LLM agents can now write GPU kernels, but each of their optimization steps is judged only by a single measured speedup, and the decisions of the optimization have no clear owners. Free-scope agents mix several changes in one edit, so it is unclear which change helped, and the edit history of",
-      "url": "https://arxiv.org/abs/2612.23217",
-      "source": "arXiv ML",
-      "category": "AI Agent",
       "published": "2026-12-16T05:00:00+00:00"
     }
   ]
